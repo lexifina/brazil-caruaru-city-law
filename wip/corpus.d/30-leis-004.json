@@ -1,0 +1,1291 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "25 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-07425": {
+   "label": "Lei nº 7.425, de 19 de novembro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua dos Talentos.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10134",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07424": {
+   "label": "Lei nº 7.424, de 19 de novembro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua das Canções.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10133",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07423": {
+   "label": "Lei nº 7.423, de 19 de novembro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Dança.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10132",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07422": {
+   "label": "Lei nº 7.422, de 19 de novembro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua dos Sonhos.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10131",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07421": {
+   "label": "Lei nº 7.421, de 19 de novembro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Avenida Maria Afonso de Moura.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10130",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07420": {
+   "label": "Lei nº 7.420, de 19 de novembro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Ademário Casé Porto.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10129",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07419": {
+   "label": "Lei nº 7.419, de 19 de novembro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua Canindé.",
+   "kind": "law",
+   "enacted": "2025-11-19",
+   "published": "2025-11-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10128",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07418": {
+   "label": "Lei nº 7.418, de 14 de novembro de 2025",
+   "title": "Denomina logradouro público, nesta cidade, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-14",
+   "published": "2025-11-14",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10126",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07415": {
+   "label": "Lei nº 7.415, de 5 de novembro de 2025",
+   "title": "Denomina nome de Logradouro Púbico, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-11-05",
+   "published": "2025-11-05",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10106",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07409": {
+   "label": "Lei nº 7.409, de 22 de outubro de 2025",
+   "title": "Altera os artigos 1º e 4º da Lei Municipal nº 5.510, de 08 de dezembro de 2014, que dispõe sobre a criação do Fundo Especial da Câmara Municipal de Caruaru.",
+   "kind": "law",
+   "enacted": "2025-10-22",
+   "published": "2025-10-22",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10104",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07408": {
+   "label": "Lei nº 7.408, de 20 de outubro de 2025",
+   "title": "Institui no Calendário Oficial de Eventos do Município de Caruaru o \"Junho Vermelho\", destinado à campanha de incentivar a doação de sangue e conscientizar a população sobre a importância dessa prática para salvar vidas, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-10-20",
+   "published": "2025-10-20",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07407": {
+   "label": "Lei nº 7.407, de 20 de outubro de 2025",
+   "title": "Institui no Calendário Oficial de Eventos do Município de Caruaru o \"Dia Municipal de Conscientização sobre as Experiências Adversas na Infância\".",
+   "kind": "law",
+   "enacted": "2025-10-20",
+   "published": "2025-10-20",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07401": {
+   "label": "Lei nº 7.401, de 10 de outubro de 2025",
+   "title": "Denomina Praça no Município de Caruaru e dá outras providências. - Praça José Antônio dos Santos.",
+   "kind": "law",
+   "enacted": "2025-10-10",
+   "published": "2025-10-10",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10101",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07400": {
+   "label": "Lei nº 7.400, de 10 de outubro de 2025",
+   "title": "Denomina Praça no Município de Caruaru e dá outras providências. - Praça Mário Florêncio do Nascimento.",
+   "kind": "law",
+   "enacted": "2025-10-10",
+   "published": "2025-10-10",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10100",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07399": {
+   "label": "Lei nº 7.399, de 2 de outubro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua do Concriz Vermelho.",
+   "kind": "law",
+   "enacted": "2025-10-02",
+   "published": "2025-10-02",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10082",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07398": {
+   "label": "Lei nº 7.398, de 2 de outubro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua do Canário-do-Mato Verde.",
+   "kind": "law",
+   "enacted": "2025-10-02",
+   "published": "2025-10-02",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10081",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07397": {
+   "label": "Lei nº 7.397, de 2 de outubro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Coruja-Negra do Mato.",
+   "kind": "law",
+   "enacted": "2025-10-02",
+   "published": "2025-10-02",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10080",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07396": {
+   "label": "Lei nº 7.396, de 2 de outubro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Cacatua Amarela.",
+   "kind": "law",
+   "enacted": "2025-10-02",
+   "published": "2025-10-02",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07395": {
+   "label": "Lei nº 7.395, de 2 de outubro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Arara-Vermelha-Grande.",
+   "kind": "law",
+   "enacted": "2025-10-02",
+   "published": "2025-10-02",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10078",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07394": {
+   "label": "Lei nº 7.394, de 2 de outubro de 2025",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua do Mergulhão Aquático.",
+   "kind": "law",
+   "enacted": "2025-10-02",
+   "published": "2025-10-02",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10077",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07392": {
+   "label": "Lei nº 7.392, de 29 de setembro de 2025",
+   "title": "Projeto de Lei que institui o Startup Day no município de Caruaru, a ser comemorado anualmente no dia 22 de março, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-29",
+   "published": "2025-09-29",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10055",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07391": {
+   "label": "Lei nº 7.391, de 29 de setembro de 2025",
+   "title": "Estabelece o direito ao nome em logradouro público, todo servidor público, das esferas municipal, estadual e federal, que venha a falecer, no estrito cumprimento do dever funcional no território do Município.",
+   "kind": "law",
+   "enacted": "2025-09-29",
+   "published": "2025-09-29",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10054",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07389": {
+   "label": "Lei nº 7.389, de 23 de setembro de 2025",
+   "title": "Institui o \"Agosto Lilás\" no Município de Caruaru, como mês dedicado à conscientização e enfrentamento à violência contra a mulher, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-09-23",
+   "published": "2025-09-23",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10042",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07388": {
+   "label": "Lei nº 7.388, de 23 de setembro de 2025",
+   "title": "Institui a campanha \"Quebrando o Silêncio\", da igreja Adventista do Sétimo Dia no Calendário Cívico e Cultural do município de Caruaru.",
+   "kind": "law",
+   "enacted": "2025-09-23",
+   "published": "2025-09-23",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10041",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07384": {
+   "label": "Lei nº 7.384, de 4 de julho de 2025",
+   "title": "Institui no Município de Caruaru a \"Semana Municipal de Conscientização da Síndrome de Wolfhirschhorn\", conhecida como \"Lei Maria Eduarda,\" a ser realizada, anualmente, na segunda semana do mês de Abril.",
+   "kind": "law",
+   "enacted": "2025-07-04",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9976",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-07425",
+   "short": "Lei 7425/2025",
+   "title": "Lei nº 7.425, de 19 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10134",
+   "first_law": "lei-2025-07425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10134/lei_7425-2025__pl10102-2025_-_promulgada.pdf",
+     "sha256": "e3177d7832f606bc781b021cca4f342f3860f90fce8aff8bb564a4c9923264ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.425, DE 19 DE NOVEMBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua dos Talentos.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua dos Talentos, a artéria anteriormente denominada de Rua Projetada 07 com início entre o Lote 07 da Quadra H2 e o Lote 17 da Quadra G e o seu término entre o Lote 01 da Quadra H2 e o Lote 12 da Quadra G, constantes no empreendimento Arú Clube Residencial, localizado no Loteamento Maurício de Nassau (Planta 279), situado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 19 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.425, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07424",
+   "short": "Lei 7424/2025",
+   "title": "Lei nº 7.424, de 19 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10133",
+   "first_law": "lei-2025-07424",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10133/lei_7424-2025__pl10103-2025_-_promulgada.pdf",
+     "sha256": "7ff1b7c8e10951be8cc4c2e312adfa70a8360c35110951058e02a9cb67d40378",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.424, DE 19 DE NOVEMBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua das Canções.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua das Canções, a artéria anteriormente denominada de Rua Projetada 09 com início entre o Lote 07 da Quadra I2 e o Lote 16 da Quadra H2 e o seu término entre o Lote 01 da Quadra I2 e o Lote 09 da Quadra H2, constantes no empreendimento Arú Clube Residencial, localizado no Loteamento Maurício de Nassau (Planta 279), situado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 19 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.424, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07423",
+   "short": "Lei 7423/2025",
+   "title": "Lei nº 7.423, de 19 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10132",
+   "first_law": "lei-2025-07423",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10132/lei_7423-2025__pl10106-2025_-_promulgada.pdf",
+     "sha256": "894767478edc959501b4c3aceddb4077ad4591724a713fff0727a1a933666f20",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.423, DE 19 DE NOVEMBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Dança.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua da Dança, a artéria anteriormente denominada de Rua Projetada 10 com início entre o Lote 07 da Quadra J2 e o Lote 13 da Quadra I2 e o seu término entre o Lote 01 da Quadra J2 e o Lote 08 da Quadra I2, constantes no empreendimento Arú Clube Residencial, localizado no Loteamento Maurício de Nassau (Planta 279), situado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 19 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.423, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07422",
+   "short": "Lei 7422/2025",
+   "title": "Lei nº 7.422, de 19 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10131",
+   "first_law": "lei-2025-07422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10131/lei_7422-2025__pl10108-2025_-_promulgada.pdf",
+     "sha256": "c15b9fd9d1e02e1650b8d07d227b241d7dfb85fbb17237bb1f460b9cc55dcaec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.422, DE 19 DE NOVEMBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua dos Sonhos.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua dos Sonhos, a artéria anteriormente denominada de Rua Projetada 11, com início entre o Lote 04 da Quadra K2 e o Lote 23 da Quadra J2 e o seu término entre o Lote 01 da Quadra K2 e o Lote 18 da Quadra J2, constantes no empreendimento Arú Clube Residencial, localizado no Loteamento Maurício de Nassau (Planta 279), situado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 19 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.422, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07421",
+   "short": "Lei 7421/2025",
+   "title": "Lei nº 7.421, de 19 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10130",
+   "first_law": "lei-2025-07421",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10130/lei_7421-2025__pl10135-2025_-_promulgada.pdf",
+     "sha256": "23f3cf301821086061e2bcce8b0e4bf562a44e46359b0c6c1853f2207e0d48ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.421, DE 19 DE NOVEMBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Avenida Maria Afonso de Moura.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Avenida Maria Afonso de Moura, a artéria anteriormente conhecida como Via de Contorno, com início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e Datum SIRGAS 2000) no Ponto A de Longitude (E) UTM 827651.44778824m e Latitude (N) UTM 9082953.0425389m (Meridiano Central= -39/// Fuso UTM= 24) e término no Ponto B de Longitude (E) UTM 826883.12108037m e Latitude (N) UTM 9082987.5706615m (Meridiano Central= -39/// Fuso UTM= 24) , constante nos Loteamentos Residencial Mestre Vitalino (Planta 291), Alto do Moura Village (Planta 273) e Alto das Sete Luas (Planta 37), situado no bairro Alto do Moura, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 19 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.421, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07420",
+   "short": "Lei 7420/2025",
+   "title": "Lei nº 7.420, de 19 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10129",
+   "first_law": "lei-2025-07420",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10129/lei_7420-2025__pl10190-2025_-_promulgada.pdf",
+     "sha256": "0a5374d60e34d9305f571f15e571d348d5df091a8b72d5c543f69945b87447f8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.420, DE 19 DE NOVEMBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Ademário Casé Porto.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Ademário Casé Porto, as artérias anteriormente identificadas como Rua Projetada R-02 e Rua Projetada R-14, a qual tem início entre o Lote 1 da Quadra C e o Lote 14 da Quadra A, e término entre o Lote 1 da Quadra E e a lateral do Lote 13 da Quadra B, todos integrantes do Loteamento Jardim Ocidental (Planta nº 164), localizado no Bairro Universitário, neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 19 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.420, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07419",
+   "short": "Lei 7419/2025",
+   "title": "Lei nº 7.419, de 19 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10128",
+   "first_law": "lei-2025-07419",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10128/lei_7419-2025__pl10193-2025_-_promulgada.pdf",
+     "sha256": "3f08a85276442e9e1e91e555f63121abd34e65ed38c7d9f9825221134fb3cf24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.419, DE 19 DE NOVEMBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua Canindé.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Canindé a Rua Projetada sem nomenclatura anterior, com início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM, Datum SIRGAS 2000) no Ponto A, de coordenadas Longitude (E) UTM 170881.21002761m e Latitude (N) UTM 9082757.1558158m (Meridiano Central = 33 /// Fuso UTM = 25), e término no Ponto B, de coordenadas Longitude (E) UTM 170871.6608566m e Latitude (N) UTM 9082707.2669474m (Meridiano Central = 33 /// Fuso UTM = 25), e localizada no bairro Caiucá, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 19 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.419, de 19 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07418",
+   "short": "Lei 7418/2025",
+   "title": "Lei nº 7.418, de 14 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10126",
+   "first_law": "lei-2025-07418",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-14",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10126/lei_7418-2025__pl10284-2025_-_promulgada.pdf",
+     "sha256": "cd623c109078f66bd5e210249097357dd381d10adf35f53a62de86be0e673f5d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.418, DE 14 DE NOVEMBRO DE 2025 PROMULGADA Denomina logradouro público, nesta cidade, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Praça Nossa Senhora Aparecida, a praça do Bairro Rendeiras, localizada à Avenida Major João Coelho, na Quadra 47, no Loteamento COHAB III (Parque Residencial do Cedro 1ª e 2ª Etapas), bairro Rendeiras, nesta cidade de Caruaru-PE, a qual fica delimitada, conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), dentre os pontos P1 com Longitude (X) UTM 176881.51715446 e Latitude (Y) UTM 9083604.7771706 (Meridiano Central= -33/// Fuso UTM= 25); P2 com Longitude (X) UTM 176906.52373639 e Latitude (Y) UTM 9083533.3394178 (Meridiano Central= - 33/// Fuso UTM= 25);\nP3 com Longitude (X) UTM 176940.76637185 e Latitude (Y) UTM 9083629.9001366 (Meridiano Central= - 33/// Fuso UTM= 25); P4 com Longitude (X) UTM 176992.04726262 e Latitude (Y) UTM 9083629.0606884 (Meridiano Central= 33/// Fuso UTM= 25); e P5 com Longitude (X) 177001.98943622 e Latitude (Y) UTM 9083566.8105338 (Meridiano Central= -33/// Fuso UTM= 25).\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa e monumento alusivo à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica revogada a Lei Municipal nº 6.926, de 02 de dezembro de 2022.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 14 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.418, de 14 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07415",
+   "short": "Lei 7415/2025",
+   "title": "Lei nº 7.415, de 5 de novembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10106",
+   "first_law": "lei-2025-07415",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-11-05",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10106/lei_7415-2025__pl10286-2025_-_promulgada.pdf",
+     "sha256": "3a7d9e68a0b7f61aa11f623c64240038a51b73c481bd248ce878848728798f66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.415, DE 05 DE NOVEMBRO DE 2025 PROMULGADA Denomina nome de Logradouro Púbico, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Distrito Industrial Dorgival Melo o complexo de Distritos Industriais situado no Município de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo de Caruaru, oficializará ao Órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 05 de novembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.415, de 5 de novembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07409",
+   "short": "Lei 7409/2025",
+   "title": "Lei nº 7.409, de 22 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10104",
+   "first_law": "lei-2025-07409",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-22",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10104/lei_7409-2025__pl10221-2025_-_promulgada.pdf",
+     "sha256": "46c724c76989bfc30e266579d5dc0c6ba7058d8d9589b1f8a567bd7463aae091",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.409, DE 22 DE OUTUBRO DE 2025 PROMULGADA Altera os artigos 1º e 4º da Lei Municipal nº 5.510, de 08 de dezembro de 2014, que dispõe sobre a criação do Fundo Especial da Câmara Municipal de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os artigos 1º e 4º da Lei Municipal nº 5.510, de 08 de dezembro de 2014, passam a vigorar com as seguintes redações:\n\"Art. 1º Fica instituído, no âmbito do Poder Legislativo o Fundo Especial da Câmara Municipal com o objetivo específico de construção de edifício, aquisição do mobiliário, bem como de equipamentos necessários ao funcionamento da sede do Poder Legislativo. NR.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os recursos do Fundo criado por esta Lei somente poderão, única e exclusivamente, ser utilizados para realização de despesas de capital inerentes à construção e aquisição de mobiliário destinado especificamente ao seu funcionamento, bem como à aquisição de equipamentos destinados às atividades legislativas e administrativas.\" N.R\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 22 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.409, de 22 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07408",
+   "short": "Lei 7408/2025",
+   "title": "Lei nº 7.408, de 20 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10103",
+   "first_law": "lei-2025-07408",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-20",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10103/lei_7408-2025__pl10132-2025_-_promulgada.pdf",
+     "sha256": "5cf498a33e9bf58d7354b800ec924b5e1c0c68fcd4466671d394ce811d4df946",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.408, DE 20 DE OUTUBRO DE 2025 PROMULGADA Institui no Calendário Oficial de Eventos do Município de Caruaru o \"Junho Vermelho\", destinado à campanha de incentivar a doação de sangue e conscientizar a população sobre a importância dessa prática para salvar vidas, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Calendário Oficial de Eventos do Município de Caruaru o \"Junho Vermelho\", que será celebrado anualmente.\nParágrafo único - O símbolo da Campanha será um laço na cor vermelha.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O mês \"Junho Vermelho\" será destinado à campanha de conscientização e incentivo à doação voluntária de sangue.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 20 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.408, de 20 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07407",
+   "short": "Lei 7407/2025",
+   "title": "Lei nº 7.407, de 20 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10102",
+   "first_law": "lei-2025-07407",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-20",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10102/lei_7407-2025__pl10118-2025_-_promulgada.pdf",
+     "sha256": "6d0c54fe8769dbdcae02f5673a661bb35257a71d68f0c34538a9291b542bc372",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.407, DE 20 DE OUTUBRO DE 2025 PROMULGADA Institui no Calendário Oficial de Eventos do Município de Caruaru o \"Dia Municipal de Conscientização sobre as Experiências Adversas na Infância\".\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Calendário Oficial de Eventos do Município de Caruaru o \"Dia Municipal de Conscientização sobre as Experiências Adversas na Infância (ACEs)\", a ser celebrado anualmente no dia 20 de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Dia Municipal de Conscientização sobre as Experiências Adversas na Infância\" tem como objetivos:\nI - Sensibilizar a população e os agentes públicos acerca dos impactos das ACEs no desenvolvimento infantil;\nII - Promover ações educativas, palestras e campanhas que estimulem a prevenção e a atenção precoce às situações de risco;\nIII - Fortalecer as redes de apoio às crianças e famílias em situação de vulnerabilidade;\nIV - Integrar órgãos de saúde, educação, assistência social e organizações da sociedade civil em iniciativas de proteção à infância.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 20 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.407, de 20 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07401",
+   "short": "Lei 7401/2025",
+   "title": "Lei nº 7.401, de 10 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10101",
+   "first_law": "lei-2025-07401",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10101/lei_7401-2025__pl10022-2025_-_promulgada.pdf",
+     "sha256": "9d7f91449b7928f9fa2cd9d6a667bd1b855ffc160999d80c9f3ab28ab4d3cda5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.401, DE 10 DE OUTUBRO DE 2025 PROMULGADA Denomina Praça no Município de Caruaru e dá outras providências. - Praça José Antônio dos Santos.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça José Antônio dos Santos, conhecido como \"Zé de Mitoin\", a praça pública em frente à Igreja Católica de Serra Verde, às margens da PE95, localizada no terceiro distrito deste Município, delimitada conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM, Datum SIRGAS 2000), nos seguintes pontos: ● P1: Longitude (E) UTM 178446.87655005m / Latitude (N) UTM 9092485.69657894m (Meridiano Central = -33 /// Fuso UTM = 25); ● P2: Longitude (E) UTM 178460.36922202m / Latitude (N) UTM 9092483.32898776m (Meridiano Central = -33 /// Fuso UTM = 25); ● P3: Longitude (E) UTM 178462.10783704m / Latitude (N) UTM 9092524.13776313m (Meridiano Central = -33 /// Fuso UTM = 25); ● P4: Longitude (E) UTM 178458.31823607m / Latitude (N) UTM 9092524.52666375m (Meridiano Central = -33 /// Fuso UTM = 25); ● P5: Longitude (E) UTM 178446.87655005m / Latitude (N) UTM 9092485.69657894m (Meridiano Central = -33 /// Fuso UTM = 25).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 10 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.401, de 10 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07400",
+   "short": "Lei 7400/2025",
+   "title": "Lei nº 7.400, de 10 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10100",
+   "first_law": "lei-2025-07400",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10100/lei_7400-2025__pl10037-2025_-_promulgada.pdf",
+     "sha256": "1cf8fd20ba63458249cdc00431c2a5893a71eae83d84074b28aa507327ad9c39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.400, DE 10 DE OUTUBRO DE 2025 PROMULGADA Denomina Praça no Município de Caruaru e dá outras providências. - Praça Mário Florêncio do Nascimento.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Praça Mario Florencio do Nascimento, conhecido como \"Mario de Zé de Dé\", a praça pública em frente à Igreja Católica no Sítio Serra Velha, localizada no terceiro distrito deste Município, delimitada conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM, Datum SIRGAS 2000), nos seguintes pontos: ● P1: Longitude (E) UTM 180449.94077776m / Latitude (N) UTM 9088855.67217667m (Meridiano Central = -33 /// Fuso UTM = 25); ● P2: Longitude (E) UTM 180482.73992718m / Latitude (N) UTM 9088874.93729483m (Meridiano Central = -33 /// Fuso UTM = 25); ● P3: Longitude (E) UTM 180482.71858630m / Latitude (N) UTM 9088877.47579643m (Meridiano Central = -33 /// Fuso UTM = 25); ● P4: Longitude (E) UTM 180479.59977033m / Latitude (N) UTM 9088881.06359547m (Meridiano Central = -33 /// Fuso UTM = 25); ● P5: Longitude (E) UTM 180437.82313011m / Latitude (N) UTM 9088880.72952348m (Meridiano Central = -33 /// Fuso UTM = 25); ● P6: Longitude (E) UTM 180449.94077776m / Latitude (N) UTM 9088855.67217667m (Meridiano Central = -33 /// Fuso UTM = 25).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 10 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.400, de 10 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07399",
+   "short": "Lei 7399/2025",
+   "title": "Lei nº 7.399, de 2 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10082",
+   "first_law": "lei-2025-07399",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10082/lei_7399-2025__pl10212-2025_-_promulgada.pdf",
+     "sha256": "5ee6c0be45f51bda8806056533a6e7f9a3b81544a6d6a172fa169c49f95c4f8c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.399, DE 02 DE OUTUBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua do Concriz Vermelho.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua do Concriz Vermelho, a artéria anteriormente identificada como Rua Projetada R-01, a qual tem início entre o Lote 02 da Quadra 2 e o Lote 01 da Quadra 8, e término entre o Lote 16 da Quadra 4 e o Lote 07 da Quadra 9, todos integrantes do Loteamento Residencial Carlota Ferreira de Souza (Planta nº 370), localizado no Bairro São José, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 02 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.399, de 2 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07398",
+   "short": "Lei 7398/2025",
+   "title": "Lei nº 7.398, de 2 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10081",
+   "first_law": "lei-2025-07398",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10081/lei_7398-2025__pl10213-2025_-_promulgada_1.pdf",
+     "sha256": "51d389cb1864748b448a49b6c1fb43b3a6327d1dabd865d70b8a6c9972210ed9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.398, DE 02 DE OUTUBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua do Canário-do-Mato Verde.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua do Canário-do-Mato Verde, a artéria anteriormente identificada como Rua Projetada R-05, a qual tem início entre a lateral do Lote 01 da Quadra 3 e a lateral do Lote 28 da Quadra 1, e término entre a lateral do Lote 01 da Quadra 9 e a lateral do Lote 11 da Quadra 8, todos integrantes do Loteamento Residencial Carlota Ferreira de Souza (Planta nº 370), localizado no Bairro São José, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 02 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.398, de 2 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07397",
+   "short": "Lei 7397/2025",
+   "title": "Lei nº 7.397, de 2 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10080",
+   "first_law": "lei-2025-07397",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10080/lei_7397-2025__pl10215-2025_-_promulgada.pdf",
+     "sha256": "9be0628b59aa74d5f21e49b34c5c1b3a6093d2b2841cab2f8e6539d2e0688bd4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.397, DE 02 DE OUTUBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Coruja-Negra do Mato.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua da Coruja-Negra do Mato, a artéria anteriormente identificada como Rua Projetada R-07, a qual tem início entre o Lote 13 da Quadra 6 e o Lote 14 da Quadra 5, e término entre o Lote 01 da Quadra 6 e o Lote 02 da Quadra 5, todos integrantes do Loteamento Residencial Carlota Ferreira de Souza (Planta nº 370), localizado no Bairro São José, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 02 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.397, de 2 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07396",
+   "short": "Lei 7396/2025",
+   "title": "Lei nº 7.396, de 2 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10079",
+   "first_law": "lei-2025-07396",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10079/lei_7396-2025__pl10216-2025_-_promulgada.pdf",
+     "sha256": "a047def8066b177d2e479611437e9f49754b7564a7cb86c460b9852e163c1f1a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.396, DE 02 DE OUTUBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Cacatua Amarela.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua da Cacatua Amarela, a artéria anteriormente identificada como Rua Projetada R-02, a qual tem início entre o Lote 02 da Quadra 1 e o Lote 01 da Quadra 2, e término entre a lateral do Lote 16 da Quadra 3 e o Lote 15 da Quadra 4, todos integrantes do Loteamento Residencial Carlota Ferreira de Souza (Planta nº 370), localizado no Bairro São José, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 02 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.396, de 2 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07395",
+   "short": "Lei 7395/2025",
+   "title": "Lei nº 7.395, de 2 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10078",
+   "first_law": "lei-2025-07395",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10078/lei_7395-2025__pl10217-2025_-_promulgada.pdf",
+     "sha256": "418b5ac77bd77d7be89b84014f0f2b7f7e62ec99db39c81ac3705cf972609568",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.395, DE 02 DE OUTUBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Arara-Vermelha-Grande.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua da Arara-Vermelha-Grande a artéria anteriormente identificada como Via de Contorno 02, a qual tem início entre a lateral do Lote 01 da Quadra 1 e a Área Verde 01, e término entre a lateral do Lote 02 da Quadra 2 e a Área Verde 01, todos integrantes do Loteamento Residencial Carlota Ferreira de Souza (Planta nº 370), localizado no Bairro São José, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 02 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.395, de 2 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07394",
+   "short": "Lei 7394/2025",
+   "title": "Lei nº 7.394, de 2 de outubro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10077",
+   "first_law": "lei-2025-07394",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10077/lei_7394-2025__pl10218-2025_-_promulgada.pdf",
+     "sha256": "9483d49968fef3ec5845a5874d9a87e6a007615cbf786282c8196d56def065bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.394, DE 02 DE OUTUBRO DE 2025 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua do Mergulhão Aquático.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua do Mergulhão Aquático a artéria anteriormente identificada como Rua Projetada R-08, a qual tem início entre o Lote 08 da Quadra 7 e o Lote 14 da Quadra 6, e término entre o Lote 01 da Quadra 7 e o Lote 02 da Quadra 6, todos integrantes do Loteamento Residencial Carlota Ferreira de Souza (Planta nº 370), localizado no Bairro São José, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 02 de outubro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.394, de 2 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07392",
+   "short": "Lei 7392/2025",
+   "title": "Lei nº 7.392, de 29 de setembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10055",
+   "first_law": "lei-2025-07392",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10055/lei_7392-2025__pl10096-2025_-_promulgada.pdf",
+     "sha256": "018ec4be071975a85de3099227a808d69661e17dcaa5687ed60c7715efef204f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.392, DE 29 DE SETEMBRO DE 2025 PROMULGADA Projeto de Lei que institui o Startup Day no município de Caruaru, a ser comemorado anualmente no dia 22 de março, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no município de Caruaru o \"Startup Day\", a ser comemorado anualmente no dia 22 de março.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Startup Day tem como objetivo:\nI - Promover a cultura de inovação e empreendedorismo no município;\nII - Incentivar a integração entre startups, empresas, universidades, e órgãos públicos;\nIII - Fomentar o desenvolvimento de tecnologias que contribuam para o crescimento econômico e social da região;\nIV - Divulgar e valorizar iniciativas de startups locais;\nV - Estabelecer um ambiente de networking e aprendizado entre os empreendedores locais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Na data estipulada, poderão ser realizadas ações como:\nI - Workshops, palestras, e mentorias sobre empreendedorismo e tecnologia;\nII - Feiras de negócios e exposições de startups locais;\nIII - Premiações para iniciativas inovadoras;\nIV - Rodadas de negócios e apresentação de pitchs de startups;\nV - Atividades educacionais para sensibilizar a população sobre a importância das startups.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 29 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.392, de 29 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07391",
+   "short": "Lei 7391/2025",
+   "title": "Lei nº 7.391, de 29 de setembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10054",
+   "first_law": "lei-2025-07391",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10054/lei_7391-2025__pl10123-2025_-_promulgada.pdf",
+     "sha256": "6102aa43c75de7715a8aff95b40610a5dc1dda060c86f3c7ec1a21f6d6f41833",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.391, DE 29 DE SETEMBRO DE 2025 PROMULGADA Estabelece o direito ao nome em logradouro público, todo servidor público, das esferas municipal, estadual e federal, que venha a falecer, no estrito cumprimento do dever funcional no território do Município.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecido que todo servidor público, das esferas municipal, estadual e federal, que vier a falecer no estrito cumprimento do dever funcional no território do Município, terá seu nome dado a um logradouro público municipal ainda inominado, sem prejuízo da legislação em vigor sobre a matéria.\nParágrafo Primeiro. Para fins desta Lei, considera-se ocorrida a morte em 'estrito cumprimento do dever funcional' aquela que decorrer, comprovadamente, de:\nI - confronto direto ou ato de risco inerente ao exercício de atribuições de segurança pública;\nII - operações de resgate, salvamento ou defesa civil;\nIII - fiscalizações, inspeções ou diligências de risco elevado diretamente vinculadas à execução das funções públicas; ou\nIV - outras situações de risco excepcional e comprovado, diretamente relacionadas à natureza da atividade pública desempenhada.\nParágrafo Segundo. A configuração do óbito como decorrente do estrito cumprimento do dever funcional será verificada mediante processo administrativo específico, assegurado o contraditório e ampla defesa, observadas as competências legais do Poder Executivo para aplicação da normativa e a preservação da legalidade, impessoalidade e moralidade administrativas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A presente Lei será regulamentada por ato do Chefe do Poder Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 29 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.391, de 29 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07389",
+   "short": "Lei 7389/2025",
+   "title": "Lei nº 7.389, de 23 de setembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10042",
+   "first_law": "lei-2025-07389",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10042/lei_7389-2025__pl10143-2025_-_promulgada.pdf",
+     "sha256": "10bc6557923ee1093357382e539f251d570ad72dc42e9d224fcb88dc9a976615",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.389, DE 23 DE SETEMBRO DE 2025 PROMULGADA Institui o \"Agosto Lilás\" no Município de Caruaru, como mês dedicado à conscientização e enfrentamento à violência contra a mulher, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Caruaru, o \"Agosto Lilás\", a ser realizado anualmente durante o mês de agosto, com o objetivo de promover ações voltadas à conscientização, prevenção e combate à violência contra a mulher.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante o \"Agosto Lilás\", poderão ser realizadas, a critério do Poder Executivo Municipal, ações de natureza educativa, preventiva e de orientação, que contribuam para a reflexão e o enfrentamento da violência contra a mulher, incluindo, entre outras:\nI - Atividades de conscientização em escolas, espaços comunitários, órgãos públicos e outros locais acessíveis ao público;\nII - Divulgação da Lei Maria da Penha (Lei Federal nº 11.340/2006), dos canais de denúncia e dos serviços de proteção à mulher disponíveis no município;\nIII - Iluminação de prédios públicos com a cor lilás, como forma simbólica de adesão à campanha;\nIV - Promoção de palestras, eventos ou ações conjuntas com a sociedade civil, conforme disponibilidade do Executivo;\nV - Estímulo à cooperação entre órgãos públicos, entidades sociais e setores da sociedade civil para apoio às vítimas;\nVI - Valorização de boas práticas de acolhimento e atendimento às mulheres em situação de violência, em articulação com políticas públicas já existentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A inclusão do \"Agosto Lilás\" no calendário oficial do Município de Caruaru tem caráter educativo e simbólico, visando à promoção da conscientização sobre a violência contra a mulher, sendo as ações decorrentes de sua implementação de responsabilidade do Poder Executivo, condicionadas à conveniência administrativa, disponibilidade orçamentária e regulamentação própria.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar, no que couber, mediante Decreto, a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 23 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.389, de 23 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07388",
+   "short": "Lei 7388/2025",
+   "title": "Lei nº 7.388, de 23 de setembro de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10041",
+   "first_law": "lei-2025-07388",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/10041/lei_7388-2025__pl10152-2025_-_promulgada.pdf",
+     "sha256": "824f8219f1186e120303f5325fcfc551c331f84abe95076e31c412d20496bc24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.388, DE 23 DE SETEMBRO DE 2025 PROMULGADA Institui a campanha \"Quebrando o Silêncio\", da igreja Adventista do Sétimo Dia no Calendário Cívico e Cultural do município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o quarto sábado do mês de agosto como dia para realização da campanha de rua quebrando o silencio, promovida pela igreja Adventista do Sétimo Dia, como mais uma forma de valorizar e proteger as mulheres, crianças, adolescente, idosos e deficientes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia \"Quebrando o Silêncio\" terá por finalidade:\nI - Criar um ciclo virtuoso e esclarecer a população sobre as formas de violência doméstica praticada contra as mulheres, crianças, adolescentes, idosos e deficientes;\nII - Criar Soluções e fortalecer as vítimas ao enfrentamento das circunstancias adversas que se encontra, visando o rompimento dos ciclos de violências, denunciando os fatos;\nIII - Incentivar a comunicação de violência ocorrida contra mulheres, crianças, adolescentes e idosos, através dos canais correto e estudar novas estratégias para proteger as vitimas e coagir os violentadores e deixar abomináveis práticas;\nIV - Orientar as vítimas, familiares e a sociedade quanto aos direitos, deveres e indicação aos órgãos competentes para as providências cabíveis e o necessário apoio;\nV - Propagar a harmonia e a paz, contribuindo para a cultura da não violência, criando uma condição possível para resgatar violentados e violentadores do ciclo de violência e horror físico e psicológico;\nVI - Desenvolver a consciência coletiva e contribuir para o resgate do amor e respeito ao próximo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 23 de setembro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.388, de 23 de setembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07384",
+   "short": "Lei 7384/2025",
+   "title": "Lei nº 7.384, de 4 de julho de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9976",
+   "first_law": "lei-2025-07384",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-04",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9976/lei_7384-2025__pl10105-2025_-_promulgada.pdf",
+     "sha256": "8b40c0faa929c3c6c43574e0dcb4cbdd27100fb5a8c4eaa844aa1da4b8bc4adb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.384, DE 4 DE JULHO DE 2025 PROMULGADA Institui no Município de Caruaru a \"Semana Municipal de Conscientização da Síndrome de Wolfhirschhorn\", conhecida como \"Lei Maria Eduarda,\" a ser realizada, anualmente, na segunda semana do mês de Abril.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no Calendário Oficial do Município de Caruaru a \"Semana Municipal de Conscientização da Síndrome de Wolf-Hirschhorn\", conhecida como Lei Maria Eduarda, a ser realizada, anualmente, na segunda semana do mês de abril, passando a integrar o Calendário Oficial da Cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A \"Semana Municipal de Conscientização da Síndrome de Wolf-Hirschhorn\" poderá ensejar o desenvolvimento de ações, convênios e/ou parcerias entre a população, órgãos públicos, instituições públicas e privadas, e organizações não governamentais, visando à realização de campanhas, eventos, palestras, seminários, treinamentos profissionais e cursos para a difusão de informações sobre a referida síndrome.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A decoração na cor verde, durante a segunda semana do mês de abril, em fachadas ou edificações, é considerada como manifestação de apoio e menção a data.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei, no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 4 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.384, de 4 de julho de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

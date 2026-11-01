@@ -1,0 +1,1517 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "29 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-07505": {
+   "label": "Lei nº 7.505, de 18 de junho de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Centro de Atenção Psicossocial Infantil - Caps Infantil Martha de Vasconcelos Melo Siqueira.",
+   "kind": "law",
+   "enacted": "2026-06-18",
+   "published": "2026-06-18",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10369",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07504": {
+   "label": "Lei nº 7.504, de 8 de junho de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - PRAÇA CICLISTA WENDEL MARCOS FERREIRA DA SILVA (BÊBÊ).",
+   "kind": "law",
+   "enacted": "2026-06-08",
+   "published": "2026-06-08",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10368",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07501": {
+   "label": "Lei nº 7.501, de 27 de maio de 2026",
+   "title": "Institui, no Município de Caruaru, a \"Semana Municipal da Liberdade de Imprensa\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-27",
+   "published": "2026-05-27",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10360",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07500": {
+   "label": "Lei nº 7.500, de 25 de maio de 2026",
+   "title": "Institui o \"Dia S de valorização e reconhecimento do Serviço Social do Comércio (Sesc) e do Serviço Nacional de Aprendizagem Comercial (Senac)\" no Calendário Oficial de Eventos do Município de Caruaru.",
+   "kind": "law",
+   "enacted": "2026-05-25",
+   "published": "2026-05-25",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10359",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07499": {
+   "label": "Lei nº 7.499, de 25 de maio de 2026",
+   "title": "Institui o Dia Municipal da Costureira no âmbito do Município de Caruaru e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-25",
+   "published": "2026-05-25",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10358",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07498": {
+   "label": "Lei nº 7.498, de 19 de maio de 2026",
+   "title": "DIG. PROJ. LEI 2019, AVENIDA MARCOS ANTONIO DE OLIVEIRA. MARCOS MEU GRANDE",
+   "kind": "law",
+   "enacted": "2026-05-19",
+   "published": "2026-05-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10351",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07497": {
+   "label": "Lei nº 7.497, de 13 de maio de 2026",
+   "title": "Denomina o CEMEI - Centro Municipal de Educação Infantil a ser construído na comunidade da Vila Cipó, 1º Distrito do Município de Caruaru, de José Milton da Silva.",
+   "kind": "law",
+   "enacted": "2026-05-13",
+   "published": "2026-05-13",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10343",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07496": {
+   "label": "Lei nº 7.496, de 13 de maio de 2026",
+   "title": "Denomina o Velório Municipal implantado na comunidade de Itaúna, zona rural do Município de Caruaru, de Josefa Alves de Carvalho (Zefinha).",
+   "kind": "law",
+   "enacted": "2026-05-13",
+   "published": "2026-05-13",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10342",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07495": {
+   "label": "Lei nº 7.495, de 12 de maio de 2026",
+   "title": "Denomina o centro de referência da mulher implantado em Cachoeira Seca, zona rural do Município de Caruaru, de Jackeline Maria de Souza Lima.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": "2026-05-12",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10331",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07492": {
+   "label": "Lei nº 7.492, de 15 de abril de 2026",
+   "title": "Institui o Dia Municipal da Prevenção de Acidentes na Construção Civil no âmbito do Município de Caruaru e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10307",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07491": {
+   "label": "Lei nº 7.491, de 15 de abril de 2026",
+   "title": "Dispõe sobre o pagamento de décimo terceiro salário e férias ao Prefeito e Vice-Prefeito do Município de Caruaru, Estado de Pernambuco e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10306",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07490": {
+   "label": "Lei nº 7.490, de 15 de abril de 2026",
+   "title": "Dispõe sobre o pagamento de décimo terceiro salário e férias aos Secretários Municipais e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10305",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07489": {
+   "label": "Lei nº 7.489, de 15 de abril de 2026",
+   "title": "Dispõe sobre o pagamento de décimo terceiro salário e do terço constitucional dos Vereadores do Município de Caruaru, Estado de Pernambuco e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-15",
+   "published": "2026-04-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10304",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07487": {
+   "label": "Lei nº 7.487, de 6 de abril de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua dos Artistas.",
+   "kind": "law",
+   "enacted": "2026-04-06",
+   "published": "2026-04-06",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10300",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07486": {
+   "label": "Lei nº 7.486, de 6 de abril de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Harmonia.",
+   "kind": "law",
+   "enacted": "2026-04-06",
+   "published": "2026-04-06",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07485": {
+   "label": "Lei nº 7.485, de 6 de abril de 2026",
+   "title": "Altera os arts. 10 e 11 da Lei Municipal nº 6.013, de 08 de janeiro de 2018, que institui o Código Municipal de Bem-Estar Animal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-06",
+   "published": "2026-04-06",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10298",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07484": {
+   "label": "Lei nº 7.484, de 1 de abril de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua Aveloz",
+   "kind": "law",
+   "enacted": "2026-04-01",
+   "published": "2026-04-01",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10297",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07480": {
+   "label": "Lei nº 7.480, de 20 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Avenida Laboratorista João Barbosa da Silva",
+   "kind": "law",
+   "enacted": "2026-01-20",
+   "published": "2026-01-20",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10251",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07479": {
+   "label": "Lei nº 7.479, de 19 de janeiro de 2026",
+   "title": "Altera a Lei Municipal nº 6.750, de 13 de setembro de 2021, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-01-19",
+   "published": "2026-01-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10250",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07478": {
+   "label": "Lei nº 7.478, de 19 de janeiro de 2026",
+   "title": "Institui o \"Dia Municipal do Feirante da Feira da Moda de Caruaru (antiga Feira da Sulanca)\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-01-19",
+   "published": "2026-01-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10249",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07477": {
+   "label": "Lei nº 7.477, de 19 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua Clemilda Villa Nova",
+   "kind": "law",
+   "enacted": "2026-01-19",
+   "published": "2026-01-19",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10248",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07475": {
+   "label": "Lei nº 7.475, de 15 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - RUA JOSÉ ANTÔNIO DO NASCIMENTO FILHO (DADAI)",
+   "kind": "law",
+   "enacted": "2026-01-15",
+   "published": "2026-01-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10247",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07474": {
+   "label": "Lei nº 7.474, de 15 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - COMPLEXO MUNICIPAL DE SAÚDE DO VASSOURAL - DR JOÃO MIRANDA CAVALCANTE",
+   "kind": "law",
+   "enacted": "2026-01-15",
+   "published": "2026-01-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10246",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07473": {
+   "label": "Lei nº 7.473, de 15 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Avenida Pacovã",
+   "kind": "law",
+   "enacted": "2026-01-15",
+   "published": "2026-01-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10245",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07472": {
+   "label": "Lei nº 7.472, de 15 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua Rosa do Deserto",
+   "kind": "law",
+   "enacted": "2026-01-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10244",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07471": {
+   "label": "Lei nº 7.471, de 15 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua dos Ipês",
+   "kind": "law",
+   "enacted": "2026-01-15",
+   "published": "2026-01-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10243",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07470": {
+   "label": "Lei nº 7.470, de 15 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua Palmeira Imperial",
+   "kind": "law",
+   "enacted": "2026-01-15",
+   "published": "2026-01-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07469": {
+   "label": "Lei nº 7.469, de 15 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Avenida Peônia",
+   "kind": "law",
+   "enacted": "2026-01-15",
+   "published": "2026-01-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-07468": {
+   "label": "Lei nº 7.468, de 15 de janeiro de 2026",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - Rua das Bougainvillea",
+   "kind": "law",
+   "enacted": "2026-01-15",
+   "published": "2026-01-15",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10240",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-07505",
+   "short": "Lei 7505/2026",
+   "title": "Lei nº 7.505, de 18 de junho de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10369",
+   "first_law": "lei-2026-07505",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10369/lei_7505-2026__pl10425-2026_-_promulgada.pdf",
+     "sha256": "48d98fb785ac2e9a297b033a02a555b3fc6517a16feaf6f628e6f563261526b7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.505, DE 18 DE JUNHO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Centro de Atenção Psicossocial Infantil - Caps Infantil Martha de Vasconcelos Melo Siqueira.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Centro de Atenção Psicossocial Infantil - Caps Infantil Martha de Vasconcelos Melo Siqueira, o equipamento público instalado na área de Equipamentos Comunitários da Quadra 24 constante no Loteamento Colinas do Itacuã, situada entre as artérias: Rua Maria Clemente da Soledade (Dona Cota), Rua Maria Auxiliadora de Oliveira e Rua Djalma Francelino da Silva, localizada no bairro Indianópolis, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 18 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.505, de 18 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07504",
+   "short": "Lei 7504/2026",
+   "title": "Lei nº 7.504, de 8 de junho de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10368",
+   "first_law": "lei-2026-07504",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-06-08",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10368/lei_7504-2026__pl10268-2025_-_promulgada.pdf",
+     "sha256": "e7136fedb72c0c57a01d60fbfbcf186a75a326a2b4e20079f60db34854aaf1d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.504, DE 08 DE JUNHO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - PRAÇA CICLISTA WENDEL MARCOS FERREIRA DA SILVA (BÊBÊ).\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Praça Ciclista Wendel Marcos Ferreira da Silva (BÊBÊ), o logradouro público constante na quadra destinada à Área Verde 5B do Loteamento Adalgisa Nunes (Planta nº 505), situada entre as artérias Rua Fausto Justino dos Santos, Rua Maria José de Souza e Avenida Carlos Gardel, ambas localizadas no Bairro Cidade Alta, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 08 de junho de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.504, de 8 de junho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07501",
+   "short": "Lei 7501/2026",
+   "title": "Lei nº 7.501, de 27 de maio de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10360",
+   "first_law": "lei-2026-07501",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-27",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10360/lei_7501-2026__pl10136-2025_-_promulgada.pdf",
+     "sha256": "43c13ce4f69cdc9eaeb83008c1ef8aeea818a63ff83f920ba978746ed641bfca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.501, DE 27 DE MAIO DE 2026 PROMULGADA Institui, no Município de Caruaru, a \"Semana Municipal da Liberdade de Imprensa\" e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Caruaru, a Semana Municipal da Liberdade de Imprensa, a ser comemorada, anualmente, na semana que incluir o dia 7 de junho, em alusão ao Dia Nacional da Liberdade de Imprensa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal da Liberdade de Imprensa terá como objetivos:\nI - Incentivar a reflexão sobre a importância da liberdade de expressão e do jornalismo independente;\nII - Valorizar o trabalho dos profissionais de imprensa locais, reconhecendo sua contribuição para a cidadania, a transparência e o controle social;\nIII - Estimular o acesso à informação de interesse público por parte dos cidadãos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá regulamentar, no que couber, mediante Decreto, a presente Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 27 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.501, de 27 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07500",
+   "short": "Lei 7500/2026",
+   "title": "Lei nº 7.500, de 25 de maio de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10359",
+   "first_law": "lei-2026-07500",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-25",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10359/lei_7500-2026__pl10371-2026_-_promulgada.pdf",
+     "sha256": "1b24da2710be9a6f5b8ab3889019eb964638c872991df95f8be9f53618e96ccf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.500, DE 25 DE MAIO DE 2026 PROMULGADA Institui o \"Dia S de valorização e reconhecimento do Serviço Social do Comércio (Sesc) e do Serviço Nacional de Aprendizagem Comercial (Senac)\" no Calendário Oficial de Eventos do Município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Dia S de valorização e reconhecimento do Serviço Social do Comércio (Sesc) e do Serviço Nacional de Aprendizagem Comercial (Senac)\", a ser comemorado, anualmente, no dia 16 de maio, no Calendário Oficial de Eventos do Município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Dia S\" tem por objetivo destacar a importância das atividades desenvolvidas pelo Sesc e pelo Senac em prol do desenvolvimento social, cultural e educacional da população caruaruense, promovendo o acesso aos serviços e aos programas de qualidade nas áreas de cultura, saúde, educação, esporte, lazer e qualificação profissional.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Na referida data, poderão ser promovidas, em parceria com as unidades do Sesc e do Senac, instituições públicas e privadas, atividades educativas, culturais, esportivas, sociais e de qualificação profissional, com o objetivo de divulgar os serviços prestados à população caruaruense.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 25 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.500, de 25 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07499",
+   "short": "Lei 7499/2026",
+   "title": "Lei nº 7.499, de 25 de maio de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10358",
+   "first_law": "lei-2026-07499",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-25",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10358/lei_7499-2026__pl10409-2026_-_promulgada.pdf",
+     "sha256": "b34d46d7bce20046768b519964869588b1829eda783abc5ce54defed8063574d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.499, DE 25 DE MAIO DE 2026 PROMULGADA Institui o Dia Municipal da Costureira no âmbito do Município de Caruaru e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Caruaru, o Dia Municipal da Costureira, a ser comemorado anualmente no dia 25 de Maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A data passa a integrar o Calendário Oficial de Eventos do Município de Caruaru.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Por ocasião da data comemorativa, poderão ser promovidas atividades alusivas, como eventos, campanhas, palestras e ações de valorização da profissão de costureira, com a participação da sociedade civil, entidades representativas e instituições relacionadas ao setor têxtil e de confecções.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 25 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.499, de 25 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07498",
+   "short": "Lei 7498/2026",
+   "title": "Lei nº 7.498, de 19 de maio de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10351",
+   "first_law": "lei-2026-07498",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10351/lei_7498-2026__pl8233-2029_-_promulgada.pdf",
+     "sha256": "ca9fed90786399e571859d1c3931cea8108de2012a26038e7a37dd5a4ebaf940",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.498, DE 19 DE MAIO DE 2026 PROMULGADA DIG. PROJ. LEI 2019, AVENIDA MARCOS ANTONIO DE OLIVEIRA. MARCOS MEU GRANDE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Avenida Marcos Antonio De Oliveira \"Marcos, Meu Grande\", avenida conhecida popularmente por Avenida Projetada 01, a qual tem início entre o lote único comercial da quadra A1 e o lote único comercial da quadra B1 e terminando entre a área pública destinada para área verde 10 e a área pública destinada para equipamento comunitário 03, constante no loteamento CAVILLE (PLANTA 379), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 19 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.498, de 19 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07497",
+   "short": "Lei 7497/2026",
+   "title": "Lei nº 7.497, de 13 de maio de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10343",
+   "first_law": "lei-2026-07497",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10343/lei_7497-2026__pl10367-2026_-_promulgada.pdf",
+     "sha256": "95772b95bd9efeef98a7da9e98949b9d184fee2e8c904134b4092a1e742ddb41",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.497, DE 13 DE MAIO DE 2026 PROMULGADA Denomina o CEMEI - Centro Municipal de Educação Infantil a ser construído na comunidade da Vila Cipó, 1º Distrito do Município de Caruaru, de José Milton da Silva.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado CEMEI - Centro Municipal de Educação Infantil José Milton da Silva o CEMEI a ser construído na comunidade da Vila Cipó, 1º Distrito do Município de Caruaru, nas coordenadas geográficas 8°18'03.7\"S 35°59'45.1\"W, em homenagem ao senhor José Milton da Silva, nascido em 10 de setembro de 1949, falecido em 19 de março de 2023, como forma de reconhecimento e preservação de sua memória.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 13 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.497, de 13 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07496",
+   "short": "Lei 7496/2026",
+   "title": "Lei nº 7.496, de 13 de maio de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10342",
+   "first_law": "lei-2026-07496",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10342/lei_7496-2026__pl10370-2026_-_promulgada.pdf",
+     "sha256": "6efd4f68a9567d9b91abe1d778a4585d54b8128a356a370c36b9727fc525c22b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.496, DE 13 DE MAIO DE 2026 PROMULGADA Denomina o Velório Municipal implantado na comunidade de Itaúna, zona rural do Município de Caruaru, de Josefa Alves de Carvalho (Zefinha).\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Velório Municipal Josefa Alves de Carvalho (Zefinha) o velório implantado na comunidade de Itaúna, zona rural do Município de Caruaru, em homenagem à senhora Josefa Alves de Carvalho, conhecida como Zefinha, nascida em 14 de agosto de 1939 e falecida em 20 de fevereiro de 2022, como forma de reconhecimento e preservação de sua memória.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo Municipal autorizado a providenciar a confecção e instalação das placas indicativas com a denominação ora instituída, bem como a comunicar aos órgãos e concessionárias competentes, inclusive à Empresa Brasileira de Correios e Telégrafos, para fins de atualização cadastral, se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 13 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.496, de 13 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07495",
+   "short": "Lei 7495/2026",
+   "title": "Lei nº 7.495, de 12 de maio de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10331",
+   "first_law": "lei-2026-07495",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10331/lei_7495-2026__pl10385-2026_-_promulgada.pdf",
+     "sha256": "51b22d7a39cfb8e4b94cad3a1409c5d10b2fe45c473c54f8f33a1d2e9bbdb769",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.495, DE 12 DE MAIO DE 2026 PROMULGADA Denomina o centro de referência da mulher implantado em Cachoeira Seca, zona rural do Município de Caruaru, de Jackeline Maria de Souza Lima.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Centro de Referência da Mulher Jackeline Maria de Souza Lima\" o equipamento público implantado na comunidade de Cachoeira Seca, zona rural do Município de Caruaru, Estado de Pernambuco, situado nas coordenadas geográficas 8°06'41.6\"S e 36°01'17.6\"W, em homenagem à senhora Jackeline Maria de Souza Lima, nascida em 29 de maio de 1967 e falecida em 16 de junho de 2025, como forma de reconhecimento e preservação de sua memória.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.495, de 12 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07492",
+   "short": "Lei 7492/2026",
+   "title": "Lei nº 7.492, de 15 de abril de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10307",
+   "first_law": "lei-2026-07492",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10307/lei_7492-2026__pl10344-2025_-_promulgada.pdf",
+     "sha256": "91d6e4d6b76ee3659b1906358a20e76f195525911bc2f32897645546f7a8a9f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.492, DE 15 DE ABRIL DE 2026 PROMULGADA Institui o Dia Municipal da Prevenção de Acidentes na Construção Civil no âmbito do Município de Caruaru e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Caruaru, o Dia Municipal da Prevenção de Acidentes na Construção Civil, a ser celebrado anualmente no dia 27 de julho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Municipal da Prevenção de Acidentes na Construção Civil tem como objetivos:\nI - promover a conscientização sobre a importância da segurança e da saúde no ambiente de trabalho da construção civil;\nII - estimular a adoção de práticas preventivas que reduzam acidentes e doenças ocupacionais;\nIII - incentivar o cumprimento das normas de segurança do trabalho;\nIV - fomentar ações educativas, palestras, campanhas e atividades informativas voltadas a trabalhadores, empregadores e à sociedade em geral.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 15 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.492, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07491",
+   "short": "Lei 7491/2026",
+   "title": "Lei nº 7.491, de 15 de abril de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10306",
+   "first_law": "lei-2026-07491",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10306/lei_7491-2026__pl10361-2026_-_promulgada.pdf",
+     "sha256": "eb69879a8e4274ff31029838f49717f36d8e53f2a78794da0d3f97c158046dd1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.491, DE 15 DE ABRIL DE 2026 PROMULGADA Dispõe sobre o pagamento de décimo terceiro salário e férias ao Prefeito e Vice-Prefeito do Município de Caruaru, Estado de Pernambuco e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurado ao Prefeito e ao Vice-Prefeito do Município de Caruaru o direito à percepção de décimo terceiro salário e férias anuais remuneradas, nos termos desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O décimo terceiro salário corresponderá a 1/12 (um doze avos) da remuneração mensal percebida pelo Prefeito e pelo Vice-Prefeito no mês de dezembro, por mês de efetivo exercício no respectivo ano.\n§1º O pagamento do décimo terceiro salário observará as regras aplicáveis aos servidores públicos municipais, no que couber.\n§2º O pagamento poderá ser realizado em parcela única ou de forma proporcional, conforme regulamentação do Poder Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As férias anuais serão de 30 (trinta) dias, assegurado o pagamento do adicional constitucional de 1/3 (um terço) sobre a remuneração.\n§1º As férias poderão ser gozadas de forma contínua ou fracionada, conforme conveniência da Administração Pública.\n§2º É facultado o pagamento das férias não gozadas ao final do mandato, desde que devidamente comprovado o efetivo exercício do cargo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os valores relativos ao décimo terceiro salário e às férias de que trata esta Lei não possuem natureza indenizatória, integrando a remuneração para os fins legais.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 15 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.491, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07490",
+   "short": "Lei 7490/2026",
+   "title": "Lei nº 7.490, de 15 de abril de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10305",
+   "first_law": "lei-2026-07490",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10305/lei_7490-2026__pl10362-2026_-_promulgada.pdf",
+     "sha256": "5ada6d5cdcf400884de7b5056e6d1bfe8047ab004d31f020ba342fe23562f4cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.490, DE 15 DE ABRIL DE 2026 PROMULGADA Dispõe sobre o pagamento de décimo terceiro salário e férias aos Secretários Municipais e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurado aos Secretários Municipais do Município de Caruaru, o direito à percepção de décimo terceiro salário e férias anuais remuneradas, nos termos desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O décimo terceiro salário corresponderá a 1/12 (um doze avos) da remuneração mensal percebida pelo Secretário Municipal no mês de dezembro, por mês de efetivo exercício no respectivo ano.\n§1º O pagamento do décimo terceiro salário observará, no que couber, as normas aplicáveis aos servidores públicos municipais.\n§2º O pagamento poderá ocorrer em parcela única ou de forma proporcional, conforme regulamentação do Poder Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os Secretários Municipais farão jus a férias anuais de 30 (trinta) dias, com o pagamento do adicional constitucional de 1/3 (um terço) sobre a remuneração.\n§1º As férias poderão ser gozadas de forma contínua ou fracionada, de acordo com a conveniência e o interesse da Administração Pública.\n§2º Em razão da natureza das atribuições do cargo, poderá haver interrupção ou adiamento das férias, devidamente justificado.\n§3º É facultado o pagamento das férias não gozadas ao término do vínculo, desde que comprovado o efetivo exercício do cargo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O disposto nesta Lei aplica-se exclusivamente aos ocupantes do cargo de Secretário Municipal, não se estendendo a cargos equiparados ou a outras funções de confiança.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento vigente, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 15 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.490, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07489",
+   "short": "Lei 7489/2026",
+   "title": "Lei nº 7.489, de 15 de abril de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10304",
+   "first_law": "lei-2026-07489",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10304/lei_7489-2026__pl10363-2026_-_promulgada.pdf",
+     "sha256": "2c65db4b9b4ca31c1b17d1407e80ba40753c719e8a0b67f31dda7696b78343b9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.489, DE 15 DE ABRIL DE 2026 PROMULGADA Dispõe sobre o pagamento de décimo terceiro salário e do terço constitucional dos Vereadores do Município de Caruaru, Estado de Pernambuco e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurado aos Vereadores do Município de Caruaru, Estado de Pernambuco, nos termos do art. 7º, VIII, da Constituição Federal, á percepção de décimo terceiro salário, de natureza remuneratória e periodicidade anual.\n§1º O décimo terceiro salário corresponderá a 1/12 (um doze avos) do subsídio mensal por mês de efetivo exercício do mandato no respectivo exercício financeiro.\n§2º O pagamento será efetuado em parcela única, até o mês de dezembro de cada ano.\n§3º No exercício de início da vigência desta Lei, bem como nos casos de posse no curso do ano, o décimo terceiro salário será devido de forma proporcional ao tempo de efetivo exercício, considerando se como mês integral apenas a fração igual ou superior a 15 (quinze) dias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Após cada período de 12 (doze) meses de efetivo exercício do mandato, o Vereador terá direito a 30 (trinta) dias de férias remuneradas, acrescidas do adicional de um terço constitucional, nos termos do art. 7º, inciso XVII, da Constituição Federal.\n§1º O gozo das férias deverá ocorrer, por força do princípio da supremacia do interesse público, durante os períodos de recesso parlamentar da Câmara Municipal, podendo ser usufruído de forma contínua ou fracionado em até 2 (dois) períodos de 15 (quinze) dias, dentro do mesmo exercício.\n§2º O Vereador comunicará por escrito à Mesa Diretora o período pretendido para o gozo das férias, com antecedência mínima de 15 (quinze) dias, para fins de autorização e programação administrativa.\n§3º As férias poderão ser interrompidas por convocação extraordinária da Câmara Municipal ou por motivo de interesse público relevante, devidamente justificado pela Mesa Diretora, assegurado o gozo posterior do período remanescente.\n§4º É vedada a acumulação de períodos de férias relativos a exercícios distintos durante o mandato.\n§5º Fica proibida a conversão das férias em indenização pecuniária, ressalvada a hipótese de término, extinção ou cessação definitiva do mandato sem o gozo do período já adquirido.\n§6º Na hipótese prevista no § 5º, as férias adquiridas e não gozadas poderão ser indenizadas de forma proporcional, acrescidas do adicional de um terço.\n§7º É vedada a convocação de suplente de parlamentar para substituição de vereador titular do mandado em gozo de férias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Vereador que assumir o mandato no curso do exercício financeiro fará jus ao décimo terceiro salário e ao terço constitucional de férias de forma proporcional ao tempo de efetivo exercício, observadas as disposições desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias do Poder Legislativo Municipal, devendo constar da Lei Orçamentária Anual a respectiva previsão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 15 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.489, de 15 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07487",
+   "short": "Lei 7487/2026",
+   "title": "Lei nº 7.487, de 6 de abril de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10300",
+   "first_law": "lei-2026-07487",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10300/lei_7487-2026__pl10301-2025_-_promulgada.pdf",
+     "sha256": "56ad9e68fb09749b9b6bd808163287ea2d6e5468329c65d57b1d0034d09f947b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.487, DE 06 DE ABRIL DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua dos Artistas.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua dos Artistas, a artéria anteriormente denominada de Rua Projetada 03, com início entre o Lote 01 da Quadra D2 e o Lote 16 da Quadra C2 e o seu término entre o Lote 07 da Quadra D2 e o Lote 09 da Quadra C2, constantes no empreendimento Arú Clube Residencial, localizado no Loteamento Maurício de Nassau (Planta 279), situado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 06 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.487, de 6 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07486",
+   "short": "Lei 7486/2026",
+   "title": "Lei nº 7.486, de 6 de abril de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10299",
+   "first_law": "lei-2026-07486",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10299/lei_7486-2026__pl10302-2025_-_promulgada.pdf",
+     "sha256": "1f75f2a893e5ca72bcade9043693e10e19a581fc9b5728e01ee347d98ddd41e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.486, DE 06 DE ABRIL DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua da Harmonia.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua da Harmonia, a artéria anteriormente denominada de Rua Projetada 08, com início entre o Lote 17 da Quadra G e o Lote 07 da Quadra H2 e o seu término entre o Lote 08 da Quadra J2 e o Lote 13 da Quadra I2, constantes no empreendimento Arú Clube Residencial, localizado no Loteamento Maurício de Nassau (Planta 279), situado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 06 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.486, de 6 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07485",
+   "short": "Lei 7485/2026",
+   "title": "Lei nº 7.485, de 6 de abril de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10298",
+   "first_law": "lei-2026-07485",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10298/lei_7485-2026__pl10355-2026_-_promulgada.pdf",
+     "sha256": "8daa839aceb10ec45cc7ef9a656da47f35d8811180d93878f287b6545586f539",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.485, DE 06 DE ABRIL DE 2026 PROMULGADA Altera os arts. 10 e 11 da Lei Municipal nº 6.013, de 08 de janeiro de 2018, que institui o Código Municipal de Bem-Estar Animal, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os arts. 10 e 11 da Lei Municipal nº 6.013, de 08 de janeiro de 2018, passam a vigorar com a seguinte redação:\n\"Art. 10. É vedado submeter animais de carga a esforço físico excessivo, trabalho extenuante ou a quaisquer condições incompatíveis com sua saúde, integridade ou bem-estar.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Presumem-se práticas incompatíveis com a saúde e o bem-estar do animal de carga:\nI - atrelar animais de diferentes espécies no mesmo veículo;\nII - utilizar animal cego, enfermo, extenuado ou desferrado em serviço, bem como castigá-lo;\nIII - fazer viajar animal a pé por mais de 10 (dez) quilômetros sem lhe dar descanso;\nIV - fazer o animal trabalhar por mais de 6 (seis) horas seguidas sem lhe dar água e alimento.\"\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 06 de abril de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.485, de 6 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07484",
+   "short": "Lei 7484/2026",
+   "title": "Lei nº 7.484, de 1 de abril de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10297",
+   "first_law": "lei-2026-07484",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10297/lei_7484-2026__pl10235-2025_-_promulgada.pdf",
+     "sha256": "08136b9bdb30b4391f45ba661c11954d169f4889b3dac265a7eaf0515ead1a40",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.484, DE 01 DE ABRIL DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua Aveloz O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Aveloz, a artéria anteriormente identificada como RUA 19, a qual tem início entre a lateral do Lote 15 da Quadra O e a lateral do Lote 14 da Quadra P, e término entre a lateral do Lote 1 da Quadra O e o Lote 28 da Quadra P, todos integrantes do Conjunto Residencial Ramiro Miguel de Souza (Planta nº 265), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 01 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.484, de 1 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07480",
+   "short": "Lei 7480/2026",
+   "title": "Lei nº 7.480, de 20 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10251",
+   "first_law": "lei-2026-07480",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-20",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10251/lei_7480-2026__pl10023-2025_-_promulgada.pdf",
+     "sha256": "5c519637bd278ae858a792552a8e4245008920731df8052799637cfb35fcd749",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.480, DE 20 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Avenida Laboratorista João Barbosa da Silva O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Avenida Laboratorista João Barbosa da Silva, as artérias anteriormente conhecidas como AVENIDA DO COMÉRCIO E VIA LOCAL 21, com início entre o Lote 22 da Quadra 17 do seu lado par e o Lote 13 da Quadra 18 do seu lado ímpar, constantes no Loteamento Reserva Harmonia (Planta nº 522), e o seu término entre a lateral do Lote 24 da Quadra I2 do seu lado par e a lateral do Lote 13 da Quadra J2, constantes no Residencial Itamaraty (Planta nº 312), localizada no bairro Kennedy, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 20 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.480, de 20 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07479",
+   "short": "Lei 7479/2026",
+   "title": "Lei nº 7.479, de 19 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10250",
+   "first_law": "lei-2026-07479",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10250/lei_7479-2026__pl10153-2025_-_promulgada.pdf",
+     "sha256": "9f27c0424ca9809c654acbfb884d7752df44412acb0c0f4ab1856ab837c42077",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.479, DE 19 DE JANEIRO DE 2026 PROMULGADA Altera a Lei Municipal nº 6.750, de 13 de setembro de 2021, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Municipal nº 6.750, de 13 de setembro de 2021, passará a vigorar acrescido do artigo 24-A, caput, e de seu parágrafo único, com a seguinte redação:\n"
+      },
+      "art-0024-a": {
+       "label": "Art. 24-A",
+       "kind": "article",
+       "text": "Art. 24-A. O Poder Executivo poderá promover, no âmbito dos contratos de concessão ou permissão do serviço de transporte público, ações educativas que viabilizem a divulgação de campanhas de conscientização para a proteção e o bem-estar animal, bem como contra a crueldade e os maustratos a animais.\nParágrafo único. O Poder Executivo regulamentará esta disposição no que couber, inclusive quanto aos critérios de seleção das campanhas e periodicidade da veiculação.\nArt. 2° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 19 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.479, de 19 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07478",
+   "short": "Lei 7478/2026",
+   "title": "Lei nº 7.478, de 19 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10249",
+   "first_law": "lei-2026-07478",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10249/lei_7478-2026__pl10222-2025_-_promulgada.pdf",
+     "sha256": "4d04d346fef893986c1b43ccec9ebdd5100ff67861d65e3dff0b4c99853c1dd4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.478, DE 19 DE JANEIRO DE 2026 PROMULGADA Institui o \"Dia Municipal do Feirante da Feira da Moda de Caruaru (antiga Feira da Sulanca)\" e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Município de Caruaru, o 'Dia Municipal do Confeccionista de Caruaru (antiga Feira da Sulanca)', a ser celebrado, anualmente, na segunda terçafeira do mês de abril.\n§1º A data ora instituída passará a integrar o Calendário Oficial de Eventos do Município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Dia Municipal do Feirante da Feira da Moda de Caruaru\" tem caráter exclusivamente comemorativo, cultural e educativo, vedada a criação de despesas adicionais ao Poder Executivo Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As ações alusivas à data poderão ser promovidas em articulação com associações de feirantes, entidades civis organizadas, instituições de ensino, núcleos de pesquisa e entidades de fomento (como o SEBRAE), sem comprometer recursos orçamentários obrigatórios do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo poderá regulamentar, no que couber, a presente Lei, respeitados os princípios da responsabilidade fiscal e da conveniência administrativa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 19 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.478, de 19 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07477",
+   "short": "Lei 7477/2026",
+   "title": "Lei nº 7.477, de 19 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10248",
+   "first_law": "lei-2026-07477",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10248/lei_7477-2026__pl10275-2025_-_promulgada.pdf",
+     "sha256": "f637e316f62eb5f01bfff2d9770e6b59c44afb52960e55f0ab3ca0bd9646b629",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.477, DE 19 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua Clemilda Villa Nova O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Clemilda Villa Nova, a artéria anteriormente conhecida como RUA PROJETADA 09, com início entre o Lote 32 da Quadra B do seu lado par e o Lote Único Comercial da Quadra A1 do seu lado ímpar, e o seu término entre o Lote 23 da Quadra T e o Lote 22 da Quadra S, constantes no Loteamento Caville(Planta nº 379), localizada no bairro Jardim Boa Vista, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 19 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.477, de 19 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07475",
+   "short": "Lei 7475/2026",
+   "title": "Lei nº 7.475, de 15 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10247",
+   "first_law": "lei-2026-07475",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10247/lei_7475-2026__pl10133-2025_-_promulgada.pdf",
+     "sha256": "ecf4fe38f384a345cb41fb72830e79785e1e342ea5818d82c1b839eca69df895",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.475, DE 15 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - RUA JOSÉ ANTÔNIO DO NASCIMENTO FILHO (DADAI) O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua José Antônio Do Nascimento Filho (Dadai), a artéria popularmente conhecida como RUA FEIRA DE SANTANA, com início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e Datum SIRGAS 2000) no Ponto A de Longitude (E) UTM 173879.19949713m e Latitude (N) UTM 9081756.7185968m (Meridiano Central= -33/// Fuso UTM= 25) e término entre a lateral do Lote 4 da Quadra A e a lateral do Lote 15 da Quadra F, localizado no Loteamento José da Silva Dantas (Planta 25), situado no bairro Santa Rosa, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 15 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.475, de 15 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07474",
+   "short": "Lei 7474/2026",
+   "title": "Lei nº 7.474, de 15 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10246",
+   "first_law": "lei-2026-07474",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10246/lei_7474-2026__pl10204-2025_-_promulgada.pdf",
+     "sha256": "e611f78f04768cbdbb73ac7e95597e2e4504ed08064980d865a503b5ab140b4b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.474, DE 15 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - COMPLEXO MUNICIPAL DE SAÚDE DO VASSOURAL - DR JOÃO MIRANDA CAVALCANTE O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Complexo Municipal De Saúde Do Vassoural - Dr João Miranda Cavalcante, o logradouro público constante na quadra destinada à equipamento público do Loteamento Vila Pitombeira I (Planta nº 38), registrado no Cadastro Imobiliário deste município sob inscrição reduzida nº 644808 e inscrição imobiliária nº 2.50.043.01.0055.0000.0001. O imóvel está situado entre as artérias Rua Luiz Serafim de Souza, Rua Projetada, Rua João Cordeiro de Souza do Vassoural e Rua Ivanildo Cordeiro de Souza, ambas localizadas no Bairro Vassoural, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 15 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.474, de 15 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07473",
+   "short": "Lei 7473/2026",
+   "title": "Lei nº 7.473, de 15 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10245",
+   "first_law": "lei-2026-07473",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10245/lei_7473-2026__pl10232-2025_-_promulgada.pdf",
+     "sha256": "aecfe1cbf10b82815edcc609ef379a3618662948dfb326c4523645db5a20ad9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.473, DE 15 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Avenida Pacovã O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Pacovã, a artéria anteriormente identificada como AVENIDA PROJETADA 3, a qual tem início entre a Área Verde 01 do seu lado direito e a lateral do Lote 20 da Quadra G no seu lado esquerdo, e término entre a lateral do Lote 13 da Quadra P do seu lado direito e a lateral do Lote 15 da Quadra E do seu lado esquerdo, todos integrantes do Conjunto Residencial Ramiro Miguel de Souza (Planta nº 265), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 15 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.473, de 15 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07472",
+   "short": "Lei 7472/2026",
+   "title": "Lei nº 7.472, de 15 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10244",
+   "first_law": "lei-2026-07472",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10244/lei_7472-2026__pl10234-2025_-_promulgada.pdf",
+     "sha256": "e357c660949de523ba1dfa57ca0965bbce98664ca07e9777112df2e9fd155669",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.472, DE 15 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua Rosa do Deserto O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Rosa do Deserto, a artéria anteriormente identificada como RUA 7, a qual tem início entre a Área Verde 05 e a lateral do Lote 5 da Quadra Q, e término entre o Lote 1 da Quadra E e o Lote 6 da Quadra Q, todos integrantes do Conjunto Residencial Ramiro Miguel de Souza (Planta nº 265), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 15 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.472, de 15 de janeiro de 2026; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07471",
+   "short": "Lei 7471/2026",
+   "title": "Lei nº 7.471, de 15 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10243",
+   "first_law": "lei-2026-07471",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10243/lei_7471-2026__pl10236-2025_-_promulgada.pdf",
+     "sha256": "4633b55990875e3ec795a32c0002762be5923666c4aee788c135ff655a7d1c7c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.471, DE 15 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua dos Ipês O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua dos Ipês, a artéria anteriormente identificada como RUA 16, a qual tem início entre o Lote 19 da Quadra L e o Lote 20 da Quadra M, e término entre o Lote 1 da Quadra L e o Lote 39 da Quadra M, todos integrantes do Conjunto Residencial Ramiro Miguel de Souza (Planta nº 265), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 15 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.471, de 15 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07470",
+   "short": "Lei 7470/2026",
+   "title": "Lei nº 7.470, de 15 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10242",
+   "first_law": "lei-2026-07470",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10242/lei_7470-2026__pl10237-2025_-_promulgada.pdf",
+     "sha256": "5d07d14f07896e1ede2f7c58f06080c7eb90105a98d6566d78ea04d9e273b362",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.470, DE 15 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua Palmeira Imperial O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Palmeira Imperial, a artéria anteriormente identificada como RUA 2, a qual tem início entre a lateral do Lote 2 da Quadra F e a lateral do Lote 26 da Quadra B, e término entre o Lote 19 da Quadra G e o Lote 15 da Quadra H, todos integrantes do Conjunto Residencial Ramiro Miguel de Souza (Planta nº 265), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 15 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.470, de 15 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07469",
+   "short": "Lei 7469/2026",
+   "title": "Lei nº 7.469, de 15 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10241",
+   "first_law": "lei-2026-07469",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10241/lei_7469-2026__pl10238-2025_-_promulgada.pdf",
+     "sha256": "408c754fd8edff1bf6220186d042e534bb4a3d521d660034df55a30cc981125d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.469, DE 15 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Avenida Peônia O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Peônia, a artéria anteriormente identificada como AVENIDA PROJETADA 1, a qual tem início entre a lateral do Lote 1 da Quadra B e o Lote 1 da Quadra AD, e término entre o Lote 14 da Quadra H e o Lote 1 da Quadra AC, todos integrantes do Conjunto Residencial Ramiro Miguel de Souza (Planta nº 265), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 15 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.469, de 15 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-07468",
+   "short": "Lei 7468/2026",
+   "title": "Lei nº 7.468, de 15 de janeiro de 2026",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/10240",
+   "first_law": "lei-2026-07468",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-01-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2026/10240/lei_7468-2026__pl10239-2025_-_promulgada.pdf",
+     "sha256": "c62a781ebc6b4dfc5e1c16d846ac7bf115f6ea164e246a6176350360ec1d4ba3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.468, DE 15 DE JANEIRO DE 2026 PROMULGADA Denomina artéria no Município de Caruaru e dá outras providências. - Rua das Bougainvillea O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua das Bougainvillea, a artéria anteriormente identificada como RUA 15, a qual tem início entre o Lote 17 da Quadra K e o Lote 20 da Quadra L, e término entre o Lote 1 da Quadra K e o Lote 37 da Quadra L, todos integrantes do Conjunto Residencial Ramiro Miguel de Souza (Planta nº 265), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 15 de janeiro de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.468, de 15 de janeiro de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
