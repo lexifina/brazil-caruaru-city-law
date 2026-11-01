@@ -1,0 +1,630 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "11 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-07383": {
+   "label": "Lei nº 7.383, de 1 de julho de 2025",
+   "title": "Dispões sobre a denominação de lavandeira pública, no Município de Caruaru.",
+   "kind": "law",
+   "enacted": "2025-07-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9975",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07382": {
+   "label": "Lei nº 7.382, de 26 de junho de 2025",
+   "title": "Institui a Semana Municipal de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes no Calendário Oficial de Eventos do Município e estabelece diretrizes para sua promoção.",
+   "kind": "law",
+   "enacted": "2025-06-26",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9974",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07366": {
+   "label": "Lei nº 7.366, de 23 de maio de 2025",
+   "title": "Dispõe sobre a implementação do método CED (Capturar-Esterilizar-Devolver) para controle populacional de cães e gatos em situação de abandono no Município de Caruaru e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-05-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9969",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07365": {
+   "label": "Lei nº 7.365, de 19 de maio de 2025",
+   "title": "Retifica a Lei nº 7.026, de 06 de junho de 2023, para corrigir a delimitação da extensão e localização da Avenida Flora do Brasil, situada entre os bairros Luiz Gonzaga e Universitário, nesta cidade de Caruaru-PE.",
+   "kind": "law",
+   "enacted": "2025-05-19",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9964",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07362": {
+   "label": "Lei nº 7.362, de 25 de abril de 2025",
+   "title": "Institui a Semana Municipal de Conscientização e Prevenção da Endometriose no Calendário Oficial de Eventos do Município e estabelece diretrizes para a promoção de campanhas educativas, palestras e ações de conscientização.",
+   "kind": "law",
+   "enacted": "2025-04-25",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9946",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07361": {
+   "label": "Lei nº 7.361, de 23 de abril de 2025",
+   "title": "Institui o mês Abril Azul, para dar visibilidade à conscientização ao Transtorno De Espectro Autista (TEA) e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9944",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07360": {
+   "label": "Lei nº 7.360, de 23 de abril de 2025",
+   "title": "Dispõe sobre a prioridade de matrícula para alunos com Transtorno do Espectro Autista (TEA) em escolas municipais próximas à sua residência ou ao local de trabalho de seus responsáveis no Município de Caruaru.",
+   "kind": "law",
+   "enacted": "2025-04-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9943",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07359": {
+   "label": "Lei nº 7.359, de 23 de abril de 2025",
+   "title": "Declara de Utilidade Pública, a Associação de Desportos Aquáticos do Interior de Pernambuco (ADAIP), e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9942",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07355": {
+   "label": "Lei nº 7.355, de 15 de abril de 2025",
+   "title": "Dispõe sobre a proibição de contratação de pessoas condenadas por crimes hediondos, por parte do Poder Público Municipal, bem como impede a nomeação e dá outras providencias.",
+   "kind": "law",
+   "enacted": "2025-04-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9936",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07353": {
+   "label": "Lei nº 7.353, de 2 de abril de 2025",
+   "title": "Declara de Utilidade Pública, o Instituto Santa Augusta de Saúde Popular e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-04-02",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9934",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-07352": {
+   "label": "Lei nº 7.352, de 26 de março de 2025",
+   "title": "Denomina a Avenida Arnaldo Oliveira Mélo, localizada no Loteamento Residencial Shopping (Colinas do Itacuã), no bairro Indianópolis, neste município de Caruaru-PE, e providências.",
+   "kind": "law",
+   "enacted": "2025-03-26",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9906",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-07383",
+   "short": "Lei 7383/2025",
+   "title": "Lei nº 7.383, de 1 de julho de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9975",
+   "first_law": "lei-2025-07383",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9975/lei_7383-2025__pl10128-2025_-_promulgada.pdf",
+     "sha256": "e1209951d548613c235238bb0b6935ba3112acc9ac11196c72440fae6a188e50",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.383, DE 1 DE JULHO DE 2025 PROMULGADA Dispões sobre a denominação de lavandeira pública, no Município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Lavanderia Maria Eunice de Albuquerque, a nova lavandeira pública que será inaugurada no dia 29 de maio no presente ano, localizado no Residencial Luiz Bezerra Torres, na Rua: Estrada do Alto do Moura, 1054 - no Bairro do Alto do Moura - Distrito Industrial, 55040-120, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada ao Poder Executivo do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo anterior desta lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Essa lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 1 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.383, de 1 de julho de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07382",
+   "short": "Lei 7382/2025",
+   "title": "Lei nº 7.382, de 26 de junho de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9974",
+   "first_law": "lei-2025-07382",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-06-26",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9974/lei_7382-2025__pl10107-2025_-_promulgada.pdf",
+     "sha256": "a5447b65b99b0d7c2c773cc53b5fc187b86686b65095e1be8dbc0d0452e6b5d4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.382, DE 26 DE JUNHO DE 2025 PROMULGADA Institui a Semana Municipal de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes no Calendário Oficial de Eventos do Município e estabelece diretrizes para sua promoção.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no Calendário Oficial de Eventos do Município de Caruaru, a \"Semana Municipal de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes\", a ser realizada anualmente, sendo realizada na última semana no mês de maio. Representando o dia 18 de maio, data reconhecida nacionalmente pelo Dia Nacional de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes (Lei Federal nº 9.970/2000).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana de que trata esta Lei passa a integrar o Calendário Oficial de Eventos do Município, com os seguintes objetivos gerais:\nI - promover a conscientização da sociedade sobre as diversas formas de Abuso e Exploração Sexual contra crianças e adolescentes, divulgando sinais de alerta e mecanismos de proteção;\nII - disseminar informações sobre os canais oficiais de denúncia a exemplo dos Conselhos Tutelares, incentivando a participação cidadã no enfrentamento dessas violações;\nIII - estimular a realização de palestras, campanhas educativas, capacitações e atividades de sensibilização em escolas, unidades de saúde, CRAS, CREAS e demais equipamentos públicos ou espaços comunitários.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Compete ao Poder Executivo Municipal, no exercício de sua conveniência e oportunidade administrativa, coordenar as ações da Semana, podendo firmar parcerias com instituições públicas e privadas para o cumprimento desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 26 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.382, de 26 de junho de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07366",
+   "short": "Lei 7366/2025",
+   "title": "Lei nº 7.366, de 23 de maio de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9969",
+   "first_law": "lei-2025-07366",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9969/lei_7366-2025__pl10067-2025_-_promulgada.pdf",
+     "sha256": "2c7bda2710ad444aadb5c864a5c6d3af84c9370a3df71e7f15001d341228e9da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.366, DE 23 DE MAIO DE 2025.\nPROMULGADA Dispõe sobre a implementação do método CED (Capturar-Esterilizar-Devolver) para controle populacional de cães e gatos em situação de abandono no Município de Caruaru e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui a prática do método CED (Capturar-Esterilizar-Devolver) como política de controle populacional de cães e gatos em situação de abandono no Município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei, entende-se por:\nI - CED (Capturar-Esterilizar-Devolver): método não letal de controle populacional de cães e gatos em situação de abandono, incluindo animais ferais ou ariscos;\nII - Captura: ato de recolhimento temporário do animal, realizado por profissionais capacitados ou cidadãos previamente autorizados, utilizando equipamentos adequados para minimizar o estresse animal;\nIII - Esterilização: procedimento cirúrgico realizado por profissional veterinário devidamente habilitado, visando o controle populacional e prevenção de doenças;\nIV - Devolução: retorno do animal ao local de origem após a devida recuperação do procedimento cirúrgico, devidamente identificado para evitar recaptura.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A prática do método CED no Município de Caruaru deverá observar, obrigatoriamente, os seguintes princípios e parâmetros, em consonância com as normas aplicáveis:\nI - Princípio da proteção e bem-estar animal, vedando quaisquer práticas que submetam os animais à crueldade ou maus-tratos;\nII - Princípio da dignidade da vida animal, reconhecendo os direitos fundamentais à integridade física e psicológica dos animais;\nIII - Princípio da prevenção e precaução ambiental, adotando medidas que evitem o crescimento descontrolado da população de animais abandonados e a propagação de zoonoses;\nIV - Responsabilidade social e transparência, assegurando controle, fiscalização e participação de entidades autorizadas e capacitadas;\nV - Identificação e rastreabilidade dos animais submetidos ao CED, garantindo eficácia no controle populacional e evitando duplicidade de procedimentos;\nVI - Articulação com políticas públicas de educação ambiental, saúde pública e proteção animal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A prática do método CED no Município de Caruaru somente poderá ser executada por órgãos públicos competentes ou por pessoas físicas ou jurídicas previamente autorizadas pelo Poder Executivo, mediante cadastro específico, obedecendo aos critérios definidos em regulamento.\n§1° A esterilização deverá ser realizada exclusivamente em clínicas veterinárias ou unidades móveis devidamente regularizadas e fiscalizadas pelo órgão competente, sob responsabilidade técnica de médico-veterinário.\n§2° Fica vedada a execução do método CED por cidadãos ou entidades que não estejam devidamente cadastrados e autorizados, sob pena de sanções administrativas e legais, conforme regulamentação e legislação vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A exigência de cadastro e autorização prevista no artigo anterior aplica-se apenas à execução do método CED ora instituído, não impedindo que cidadãos, protetores independentes ou organizações da sociedade civil realizem outras ações de manejo, resgate, adoção, vacinação ou tratamento de cães e gatos, desde que tais práticas sejam humanitárias, observem a legislação federal, estadual e municipal de proteção animal e não contrariem os princípios desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para os fins desta Lei, e observada a legislação federal de proteção animal, o retorno do animal devidamente esterilizado ao local de captura, após cumprimento dos cuidados pós-operatórios e identificação prevista, configura medida sanitária de manejo populacional, não caracterizando abandono ou maus-tratos por parte dos responsáveis pela execução do método CED.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O descumprimento desta Lei por parte de estabelecimentos ou profissionais envolvidos na execução do CED sujeitará os infratores a penalidades administrativas e sanções cabíveis, conforme legislação municipal vigente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo municipal regulamentará esta Lei, definindo os procedimentos técnicos e administrativos necessários à plena execução do método CED, bem como as formas de participação da sociedade civil. Parágrafo único. As disposições desta Lei só produzirão efeitos após a entrada em vigor do regulamento referido no caput.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 23 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.366, de 23 de maio de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07365",
+   "short": "Lei 7365/2025",
+   "title": "Lei nº 7.365, de 19 de maio de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9964",
+   "first_law": "lei-2025-07365",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9964/lei_7365-2025__pl10078-2025_-_promulgada.pdf",
+     "sha256": "1a509be3252120be9d826de81395d3601c6f663ea965047317f846deae8f7572",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.365, DE 19 DE MAIO DE 2025.\nPROMULGADA Retifica a Lei nº 7.026, de 06 de junho de 2023, para corrigir a delimitação da extensão e localização da Avenida Flora do Brasil, situada entre os bairros Luiz Gonzaga e Universitário, nesta cidade de Caruaru-PE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 1º da Lei nº 7.026, de 06 de junho de 2023, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica denominada de AVENIDA FLORA DO BRASIL, a Avenida Projetada anteriormente conhecida como ESTRADA DO CAJÁ, situada entre os bairros Luiz Gonzaga e Universitário, nesta cidade de Caruaru-PE, georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e Datum SIRGAS 2000), tendo seu início no Ponto A de Longitude (E) UTM 173572.67290511m e Latitude (N) UTM 9087085.8369136m (Meridiano Central= -33/// Fuso UTM= 25) e seu término no Ponto B de Longitude (E) UTM 175400.98832698m e Latitude (N) UTM 9089344.3713062m (Meridiano Central= -33/// Fuso UTM= 25).\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda com a sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 19 de maio de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.365, de 19 de maio de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07362",
+   "short": "Lei 7362/2025",
+   "title": "Lei nº 7.362, de 25 de abril de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9946",
+   "first_law": "lei-2025-07362",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-25",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9946/lei_7362-2025__pl10070-2025_-_promulgada.pdf",
+     "sha256": "a562f89a79e381b91a08444f3feb6eb802d317a3cb9b3eb0982a1abefb346297",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.362, DE 25 DE ABRIL DE 2025.\nPROMULGADA Institui a Semana Municipal de Conscientização e Prevenção da Endometriose no Calendário Oficial de Eventos do Município e estabelece diretrizes para a promoção de campanhas educativas, palestras e ações de conscientização.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no Calendário Oficial de Eventos do Município, a \"Semana Municipal de Conscientização e Prevenção da Endometriose\", a ser realizada anualmente na semana que incluir o dia 13 de março, data reconhecida nacionalmente como o Dia da Luta Contra a Endometriose.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Conscientização e Prevenção da Endometriose passará a integrar o Calendário Oficial de Eventos do Município.\n§1º Seus objetivos serão:\nI - promover a conscientização e a disseminação de informações sobre a endometriose, incluindo sinais e sintomas da doença;\nII - incentivar hábitos saudáveis e a adoção de medidas preventivas e terapêuticas relacionadas à endometriose;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo Municipal autorizado a firmar parcerias e cooperações com universidades, instituições privadas e demais entidades afins, com o objetivo de ampliar o acesso à informação, diagnóstico e tratamento da endometriose.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Compete ao Município a organização e a coordenação da Semana Municipal de Conscientização e Prevenção da Endometriose, podendo estabelecer diretrizes e metas para sua realização.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 25 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.362, de 25 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07361",
+   "short": "Lei 7361/2025",
+   "title": "Lei nº 7.361, de 23 de abril de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9944",
+   "first_law": "lei-2025-07361",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9944/lei_7361-2025__pl10039-2025_-_promulgada.pdf",
+     "sha256": "965cbfe314d77ce10c96a5606ffd5cd39067d83a9779fce5c16caec9033a8226",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.361, DE 23 DE ABRIL DE 2025.\nPROMULGADA Institui o mês Abril Azul, para dar visibilidade à conscientização ao Transtorno De Espectro Autista (TEA) e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o mês de abril como o Mês \"Abril Azul\", com o objetivo de dar visibilidade à conscientização ao Transtorno de Espectro Autista (TEA).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Executivo Municipal poderá, na forma de sua conveniência e disponibilidade orçamentária, promover ações educativas voltadas à conscientização sobre o TEA durante o mês de abril.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 23 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.361, de 23 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07360",
+   "short": "Lei 7360/2025",
+   "title": "Lei nº 7.360, de 23 de abril de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9943",
+   "first_law": "lei-2025-07360",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9943/lei_7360-2025__pl10040-2025_-_promulgada.pdf",
+     "sha256": "3bbe2d515a7e525116afd67d5875ac2d48f45af22dffac19156e707d363bde83",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.360, DE 23 DE ABRIL DE 2025.\nPROMULGADA Dispõe sobre a prioridade de matrícula para alunos com Transtorno do Espectro Autista (TEA) em escolas municipais próximas à sua residência ou ao local de trabalho de seus responsáveis no Município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurado ao aluno com Transtorno do Espectro Autista (TEA) a prioridade na matrícula em escola municipal próxima à sua residência ou ao local de trabalho de seu responsável.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os efeitos desta Lei, considera-se autista todo indivíduo com distúrbio do neurodesenvolvimento caracterizado por um desenvolvimento atípico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º No ato da matrícula, o aluno com Transtorno do Espectro Autista, pessoalmente ou por intermédio de seu representante legal, deverá apresentar documento comprobatório de residência no Município de Caruaru.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As escolas municipais garantirão a permanência dos alunos com Transtorno do Espectro Autista, adequando seus espaços físicos para proporcionar um ambiente de acolhimento e respeito às necessidades desses alunos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará a presente Lei, definindo normas e procedimentos necessários para sua implementação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 23 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.360, de 23 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07359",
+   "short": "Lei 7359/2025",
+   "title": "Lei nº 7.359, de 23 de abril de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9942",
+   "first_law": "lei-2025-07359",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9942/lei_7359-2025__pl9965-2024_-_promulgada.pdf",
+     "sha256": "5f42d92ffdbb6f8405c23c61bc992ccd3cb2870d91d5750dd1d71309357797db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.359, DE 23 DE ABRIL DE 2025.\nPROMULGADA Declara de Utilidade Pública, a Associação de Desportos Aquáticos do Interior de Pernambuco (ADAIP), e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de Utilidade Pública, a Associação de Desportos Aquáticos do Interior de Pernambuco (ADAIP), entidade sem fins lucrativos, sediada à Rua Radialista Cordovil Dantas, bairro Deputado José Antônio Liberato, nº 316, CEP: 55.027-540, CaruaruPE, inscrita no CNPJ sob o nº 40.794.770/0001-78, regida por estatuto e pelos diplomas legais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 23 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.359, de 23 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07355",
+   "short": "Lei 7355/2025",
+   "title": "Lei nº 7.355, de 15 de abril de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9936",
+   "first_law": "lei-2025-07355",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9936/lei_7355-2025__pl10021-2025_-_promulgada.pdf",
+     "sha256": "0b4c98dec9a3b93537a3a92611e4beda672360d855cfc7a51e8253aabb4cdede",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.355, DE 15 DE ABRIL DE 2025.\nPROMULGADA Dispõe sobre a proibição de contratação de pessoas condenadas por crimes hediondos, por parte do Poder Público Municipal, bem como impede a nomeação e dá outras providencias.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica vedada a nomeação, no âmbito da Administração Pública Direta e Indireta do Município de Caruaru, para todos os cargos em comissão de livre nomeação e exoneração e/ou de provimento efetivo mediante concurso público e/ou seleção simplificada de pessoas que tenham sido condenadas por hediondos com trânsito em julgado, criando neste momento a Lei da Ficha Limpa Para Crimes Hediondos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Faz parte do rol os crimes hediondos, nos termos do art. 5º, inciso XLIII, da Constituição Federal, e de acordo com a Lei nº 8.072, de 25 de Julho de 1990 e suas atualizações.\n§1º Eventuais nomeações em discordância com o previsto na presente Lei serão declaradas nulas.\n§2º A vedação de que trata a presente lei, se inicia com a condenação em decisão em segunda instância.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 15 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.355, de 15 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07353",
+   "short": "Lei 7353/2025",
+   "title": "Lei nº 7.353, de 2 de abril de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9934",
+   "first_law": "lei-2025-07353",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9934/lei_7353-2025__pl10045-2025_-_promulgada.pdf",
+     "sha256": "449c31fde816a13dd6195300466a5dd79ecab59c78f4b09f47b11f076db63c44",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.353, DE 2 DE ABRIL DE 2025.\nPROMULGADA Declara de Utilidade Pública, o Instituto Santa Augusta de Saúde Popular e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado de Utilidade Pública Municipal o Instituto Santa Augusta De Saúde Popular, inscrito no CNPJ sob o nº 02.766.495/0001-90, com sede na Rua General Estilac Leal, nº 752, 2º andar, bairro Salgado, na cidade de Caruaru, Estado de Pernambuco.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 2 de abril de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.353, de 2 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-07352",
+   "short": "Lei 7352/2025",
+   "title": "Lei nº 7.352, de 26 de março de 2025",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9906",
+   "first_law": "lei-2025-07352",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-26",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9906/lei_7352-2025__pl10041-2025_-_promulgada.pdf",
+     "sha256": "e5e2ca09827b15efdf048f4b87ae09007edf95d72ac7ea3a4a16a0fd08ec1194",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.352, DE 26 DE MARÇO DE 2025.\nPROMULGADA Denomina a Avenida Arnaldo Oliveira Mélo, localizada no Loteamento Residencial Shopping (Colinas do Itacuã), no bairro Indianópolis, neste município de Caruaru-PE, e providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Avenida Arnaldo Oliveira Mélo a atual Avenida Projetada 02, localizada no Loteamento Residencial Shopping (Colinas do Itacuã), no bairro Indianópolis, neste município de Caruaru-PE, com início na lateral do Lote 01, da Quadra 07, ao lado da Avenida Adjar da Silva Casé, estendendo-se ao longo da lateral dos Lotes 01 e 31, da Quadra 06, até o término na lateral do Lote 27, da Quadra 05, também em interseção com a mencionada avenida.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda com a sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 26 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.352, de 26 de março de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
