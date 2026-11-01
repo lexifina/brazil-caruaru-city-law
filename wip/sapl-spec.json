@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-caruaru-city-law",
+ "host": "sapl.caruaru.pe.leg.br",
+ "city": "Caruaru",
+ "uf": "PE",
+ "code": "BR-PE-CARUARU",
+ "slug": "brazil-caruaru-city",
+ "tz": "America/Recife",
+ "email_domain": "caruaru.pe.leg.br",
+ "laws": true
+}
