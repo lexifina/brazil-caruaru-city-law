@@ -1,0 +1,1516 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "30 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2024-07303": {
+   "label": "Lei nº 7.303, de 29 de agosto de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA PARARU AZUL ALEGRE.",
+   "kind": "law",
+   "enacted": "2024-08-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9807",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07302": {
+   "label": "Lei nº 7.302, de 29 de agosto de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA PARDAL ALEGRE.",
+   "kind": "law",
+   "enacted": "2024-08-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9806",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07301": {
+   "label": "Lei nº 7.301, de 29 de agosto de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA PICA-PAU ALEGRE.",
+   "kind": "law",
+   "enacted": "2024-08-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9805",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07300": {
+   "label": "Lei nº 7.300, de 29 de agosto de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA QUERO-QUERO ALEGRE.",
+   "kind": "law",
+   "enacted": "2024-08-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9804",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07299": {
+   "label": "Lei nº 7.299, de 29 de agosto de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA SABIÁ ALEGRE.",
+   "kind": "law",
+   "enacted": "2024-08-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9803",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07298": {
+   "label": "Lei nº 7.298, de 29 de agosto de 2024",
+   "title": "Altera a Lei nº 6.013, de 08 de janeiro de 2018, que institui o Código Municipal de Proteção aos Animais, para dispor sobre a proibição de manter animais acorrentados no Município de Caruaru e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-08-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9802",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07289": {
+   "label": "Lei nº 7.289, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA UMBURANAS.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9778",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07288": {
+   "label": "Lei nº 7.288, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DO LAGO.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9777",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07287": {
+   "label": "Lei nº 7.287, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA JUAZEIRO.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9776",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07286": {
+   "label": "Lei nº 7.286, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DAS AMORAS.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9775",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07285": {
+   "label": "Lei nº 7.285, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA JACARANDÁ.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9774",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07284": {
+   "label": "Lei nº 7.284, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA FLAMBOYANT.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9773",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07283": {
+   "label": "Lei nº 7.283, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA IVANISE MARIA FRANÇA DOS SANTOS.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9772",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07282": {
+   "label": "Lei nº 7.282, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA MANOEL ENÉIAS DE LIMA.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9771",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07281": {
+   "label": "Lei nº 7.281, de 15 de julho de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA FABIANA OLIVEIRA CARDOSO REIS.",
+   "kind": "law",
+   "enacted": "2024-07-15",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9770",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-00141": {
+   "label": "Lei Complementar nº 141, de 3 de julho de 2024",
+   "title": "Altera a Lei Complementar nº 044, de 08 de janeiro de 2014, para extinguir as funções de Membro de Comissão de Licitação, Presidente da Comissão de Licitação e Pregoeiro, e incluir as funções de Agente de Contratação e Equipe de Apoio no quadro de gratificações, dentre outras providências.",
+   "kind": "law",
+   "enacted": "2024-07-03",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9769",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07278": {
+   "label": "Lei nº 7.278, de 20 de junho de 2024",
+   "title": "Inclui no calendário de eventos do município a Semana Municipal de Conscientização sobre as Doenças Raras, a ser realizada na semana em que constar o dia 28 de fevereiro (Dia Mundial das Doenças Raras).",
+   "kind": "law",
+   "enacted": "2024-06-20",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9763",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07277": {
+   "label": "Lei nº 7.277, de 20 de junho de 2024",
+   "title": "Dá nova redação ao art. 1º da Lei Municipal nº 5.799 de 23 de dezembro de 2016, que denomina a Avenida Mestre Osvaldo., para corrigir a descrição de sua extensão e localização.",
+   "kind": "law",
+   "enacted": "2024-06-20",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9762",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07276": {
+   "label": "Lei nº 7.276, de 20 de junho de 2024",
+   "title": "Denomina CMEI - Centro Municipal de Educação Infantil, neste município e dá outras providencias - CMEI DONA LIQUINHA - MARIA JESUS DA CONCEIÇÃO.",
+   "kind": "law",
+   "enacted": "2024-06-20",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9761",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07275": {
+   "label": "Lei nº 7.275, de 20 de junho de 2024",
+   "title": "Dá nova redação ao art. 1º da Lei Municipal nº 1.723/1965, atualizando a delimitação do Bairro Kennedy em Caruaru-PE.",
+   "kind": "law",
+   "enacted": "2024-06-20",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9760",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07274": {
+   "label": "Lei nº 7.274, de 13 de junho de 2024",
+   "title": "Denomina o prédio nesta cidade e dá outras providências - Núcleo Integrado Vereadora Sylvia Porto.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9743",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07273": {
+   "label": "Lei nº 7.273, de 13 de junho de 2024",
+   "title": "Denomina o logradouro nesta cidade e dá outras providências - Rua Roberto José De Albuquerque.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9742",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07272": {
+   "label": "Lei nº 7.272, de 13 de junho de 2024",
+   "title": "Denomina o logradouro nesta cidade e dá outras providências - Rua Cardeal da Amazônia.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9741",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07271": {
+   "label": "Lei nº 7.271, de 13 de junho de 2024",
+   "title": "Denomina o logradouro nesta cidade e dá outras providências - Rua Soldadinho do Araripe.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9740",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07270": {
+   "label": "Lei nº 7.270, de 13 de junho de 2024",
+   "title": "Denomina o logradouro nesta cidade e dá outras providências - Rua do Sanhaçu.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9739",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07269": {
+   "label": "Lei nº 7.269, de 13 de junho de 2024",
+   "title": "Denomina o logradouro nesta cidade e dá outras providências - Rua do Rouxinol.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9738",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07268": {
+   "label": "Lei nº 7.268, de 13 de junho de 2024",
+   "title": "Denomina o logradouro nesta cidade e dá outras providências - Rua Gonzagueando.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9737",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07267": {
+   "label": "Lei nº 7.267, de 13 de junho de 2024",
+   "title": "Dá nova redação ao artigo 1º da Lei nº 7.085, de 23 de novembro de 2023, que denomina artéria nesta cidade - AVENIDA 16 DE SETEMBRO.",
+   "kind": "law",
+   "enacted": "2024-06-13",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9736",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07260": {
+   "label": "Lei nº 7.260, de 23 de maio de 2024",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA FERNANDO BERNARDINO LUCENA.",
+   "kind": "law",
+   "enacted": "2024-05-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9709",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-07257": {
+   "label": "Lei nº 7.257, de 16 de maio de 2024",
+   "title": "Denomina Praça Comandante Jaime de Souza - Praça do Aeroclube, neste município e dá outras providencias.",
+   "kind": "law",
+   "enacted": "2024-05-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9704",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2024-07303",
+   "short": "Lei 7303/2024",
+   "title": "Lei nº 7.303, de 29 de agosto de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9807",
+   "first_law": "lei-2024-07303",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9807/lei_7303-2024__pl9942-2024_-_promulgada.pdf",
+     "sha256": "09397bbab03c2d27891f77c674f14c615875511782890bed89ecd0f719a99a74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.303, DE 29 DE AGOSTO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA PARARU AZUL ALEGRE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Pararu Azul Alegre, a atual Rua Projetada 10, com início entre a lateral do Lote 28 da Quadra L e a lateral do Lote 24 da Quadra K e o seu término entre a lateral do Lote 1 da Quadra D e a lateral do Lote 2 da Quadra C, constante no Loteamento Alto Alegre (Planta 378), localizado no bairro Kennedy, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 29 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.303, de 29 de agosto de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07302",
+   "short": "Lei 7302/2024",
+   "title": "Lei nº 7.302, de 29 de agosto de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9806",
+   "first_law": "lei-2024-07302",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9806/lei_7302-2024__pl9943-2024_-_promulgada.pdf",
+     "sha256": "2f756518806eca1c069e05eb0cb38c2e5dac700a3729c32c4e0a00964d24a376",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.302, DE 29 DE AGOSTO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA PARDAL ALEGRE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Pardal Alegre, a atual Rua Projetada 11, com início entre a lateral do Lote 28 da Quadra M e a lateral do Lote 25 da Quadra L e o seu término entre a lateral do Lote 1 da Quadra E e a lateral do Lote 4 da Quadra B, constante no Loteamento Alto Alegre (Planta 378), localizado no bairro Kennedy, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 29 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.302, de 29 de agosto de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07301",
+   "short": "Lei 7301/2024",
+   "title": "Lei nº 7.301, de 29 de agosto de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9805",
+   "first_law": "lei-2024-07301",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9805/lei_7301-2024__pl9944-2024_-_promulgada.pdf",
+     "sha256": "893d1b6b7d26907ef070ebd048e0148641bfcf13ba3cf916ce12759eb1ded4e5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.301, DE 29 DE AGOSTO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA PICA-PAU ALEGRE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Pica-Pau Alegre, a atual Rua Projetada 12, com início entre a lateral do Lote 28 da Quadra N e a lateral do Lote 25 da Quadra M e o seu término entre a lateral do Lote 1 da Quadra F e a lateral do Lote 4 da Quadra E, constante no Loteamento Alto Alegre (Planta 378), localizado no bairro Kennedy, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 29 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.301, de 29 de agosto de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07300",
+   "short": "Lei 7300/2024",
+   "title": "Lei nº 7.300, de 29 de agosto de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9804",
+   "first_law": "lei-2024-07300",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9804/lei_7300-2024__pl9945-2024_-_promulgada.pdf",
+     "sha256": "a18c88ae86eb975638078367665b6e8201ff3183e82dc954a3259b78d43e2e94",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.300, DE 29 DE AGOSTO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA QUERO-QUERO ALEGRE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Quero-Quero Alegre, a atual Rua Projetada 13, com início entre o Lote 16 da Quadra R e a lateral do Lote 18 da Quadra O e o seu término entre a Área para Equipamento Comunitário da Quadra Q e o Lote 3 da Quadra O, constante no Loteamento Alto Alegre (Planta 378), localizado no bairro Kennedy, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 29 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.300, de 29 de agosto de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07299",
+   "short": "Lei 7299/2024",
+   "title": "Lei nº 7.299, de 29 de agosto de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9803",
+   "first_law": "lei-2024-07299",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9803/lei_7299-2024__pl9946-2024_-_promulgada.pdf",
+     "sha256": "3b43f40c818ac2522836f11d3eabe58d6aa4dd8620938fa77acb8545793b5fac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.299, DE 29 DE AGOSTO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA SABIÁ ALEGRE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Sabiá Alegre, a atual Rua Projetada 14, com início no Lote 18 da Quadra R e o seu término entre a lateral do Lote 1 da Quadra R e a Área para Equipamento Comunitário da Quadra Q, constante no Loteamento Alto Alegre (Planta 378), localizado no bairro Kennedy, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 29 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.299, de 29 de agosto de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07298",
+   "short": "Lei 7298/2024",
+   "title": "Lei nº 7.298, de 29 de agosto de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9802",
+   "first_law": "lei-2024-07298",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-08-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9802/lei_7298-2024__pl9961-2024_-_promulgada.pdf",
+     "sha256": "24b322211fa17dd60105c248557656c6461ccc2e01a7de57ef75138fb018ad60",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.298, DE 29 DE AGOSTO DE 2024.\nPROMULGADA Altera a Lei nº 6.013, de 08 de janeiro de 2018, que institui o Código Municipal de Proteção aos Animais, para dispor sobre a proibição de manter animais acorrentados no Município de Caruaru e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Art. 2º da Lei nº 6.013, de 08 de janeiro de 2018, passa a vigorar com as seguintes alterações:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º (...)\nV - manter animais presos em correntes ou assemelhados;\n§ 1º O descumprimento do disposto no inciso V sujeita o infrator, proprietário dos animais, às seguintes sanções:\nI - em caso de estabelecimentos comerciais, multa no valor de R$ 1.000,00 (mil reais) a R$ 10.000,00 (dez mil reais);\nII - em caso de pessoa natural, multa no valor de R$ 1.000,00 (mil reais) a R$ 5.000,00 (cinco mil reais).\n§ 2º As multas previstas no § 1º serão aplicadas progressivamente, a cada nova ocorrência.\n§ 3º O valor das multas será corrigido, anualmente, pelo Índice Nacional de Preços ao Consumidor Amplo - IPCA ou outro que vier a substituí-lo.\n§ 4º Não se incluem nas proibições previstas no inciso V as hipóteses em que:\nI - os animais estejam em circulação com tutor, quando portando corrente, guia ou similar;\nII - os animais fiquem acorrentados pontualmente para limpeza de calçada ou outras atividades temporárias, pelo tempo necessário à execução do serviço ou da atividade;\nIII - o proprietário do animal, especialmente tratando-se de cães, estiver em sua residência, e seja estritamente necessário, por motivos de segurança, manter o animal acorrentado, por no máximo 6 (seis) horas;\nIV - no ato de fiscalização, se não constatar maus-tratos ou perigo iminente ao animal, for permitida, pelo agente público responsável, a permanência temporária do animal acorrentado, por período determinado para a realização de obra de canil, desde que esta seja breve, ou outras situações que justifiquem tal medida.\n§ 5º As sanções previstas no § 1º não elidem a aplicação das penas previstas na Lei n.\n9.605, de 12 de fevereiro de 1998.\nArt. 2º O Art. 25 da Lei nº 6.013, de 08 de janeiro de 2018, passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Com exceção das disposições previstas nos §§s 1º a 3º do Art. 2º desta Lei, as penalidades e multas referentes às infrações definidas nesta Lei serão estabelecidas através de Lei específica.\nArt. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 29 de agosto de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.298, de 29 de agosto de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07289",
+   "short": "Lei 7289/2024",
+   "title": "Lei nº 7.289, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9778",
+   "first_law": "lei-2024-07289",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9778/lei_7289-2024__pl9899-2024_-_promulgada.pdf",
+     "sha256": "ed7c0e148ca38d7e4815a3f4b897c675f0db1cd1f898670d9e743de153162615",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.289, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA UMBURANAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Umburanas, a rua projetada popularmente conhecida, sem nome anterior, com início entre a lateral do Lote 01 da Quadra 12 e a lateral do Lote 02 da Quadra 10 e término entre o Lote 02 da Quadra 12 e o Lote 05 da Quadra 10, constante no Condomínio Chácaras Privê Morada Nobre (Planta 511), localizado no Bairro Serras do Vale, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.289, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07288",
+   "short": "Lei 7288/2024",
+   "title": "Lei nº 7.288, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9777",
+   "first_law": "lei-2024-07288",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9777/lei_7288-2024__pl9900-2024_-_promulgada.pdf",
+     "sha256": "abab92676d6c13e62929e094f34301943fb4a69aac517c8aa5e32b7dba62ee68",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.288, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DO LAGO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Do Lago, a rua projetada popularmente conhecida, sem nome anterior, com início entre o Lote 04 da Quadra 11 e o Lote 05 da Quadra 9 e término entre o Lote 01 da Quadra 11 e o Lote 03 da Quadra 9, constante no Condomínio Chácaras Privê Morada Nobre (Planta 511), localizado no Bairro Serras do Vale, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.288, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07287",
+   "short": "Lei 7287/2024",
+   "title": "Lei nº 7.287, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9776",
+   "first_law": "lei-2024-07287",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9776/lei_7287-2024__pl9901-2024_-_promulgada.pdf",
+     "sha256": "a5cff6433bc3889d8811bd0d283c9a4224a503ada0cca90c09b1c62f154e60e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.287, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA JUAZEIRO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Juazeiro, a rua projetada popularmente conhecida, sem nome anterior, com início entre o Lote 01 da Quadra 10 e o Lote 01 da Quadra 8 e término no Lote 05 da Quadra 10, constante no Condomínio Chácaras Privê Morada Nobre (Planta 511), localizado no Bairro Serras do Vale, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.287, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07286",
+   "short": "Lei 7286/2024",
+   "title": "Lei nº 7.286, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9775",
+   "first_law": "lei-2024-07286",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9775/lei_7286-2024__pl9903-2024_-_promulgada.pdf",
+     "sha256": "06ebd19a29b3664592519845a4678656ff4030b6bd3fa48d9d3ca92dce75c7c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.286, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DAS AMORAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Das Amoras, a rua projetada popularmente conhecida, sem nome anterior, com início entre a Área Pública destinada a Equipamento Comunitário e a lateral do Lote 01 da Quadra 6 e término entre o Lote 04 da Quadra 8 e o Lote 04 da Quadra 6, constante no Condomínio Chácaras Privê Morada Nobre (Planta 511), localizado no Bairro Serras do Vale, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.286, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07285",
+   "short": "Lei 7285/2024",
+   "title": "Lei nº 7.285, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9774",
+   "first_law": "lei-2024-07285",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9774/lei_7285-2024__pl9904-2024_-_promulgada.pdf",
+     "sha256": "1217e4f72a182349c7d79bb1a41a53d493ce1373b654febff50fda80ec0c3087",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.285, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA JACARANDÁ.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Jacarandá, a rua projetada popularmente conhecida, sem nome anterior, com início entre o Lote 07 da Quadra 5 e o Lote 06 da Quadra 3, e seu término entre o Lote 01 da Quadra 5 e o Lote 03 da Quadra 3, constante no Condomínio Chácaras Privê Morada Nobre (Planta 511), localizado no Bairro Serras do Vale, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.285, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07284",
+   "short": "Lei 7284/2024",
+   "title": "Lei nº 7.284, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9773",
+   "first_law": "lei-2024-07284",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9773/lei_7284-2024__pl9905-2024_-_promulgada.pdf",
+     "sha256": "cf72476be538871b8dcf5aaf1b4b0f1f457b3b046c29d16db0a6820f66da74a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.284, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA FLAMBOYANT.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Flamboyant, a rua projetada popularmente conhecida, sem nome anterior, com início entre a lateral do Lote 01 da Quadra 4 e a lateral do Lote 06 da Quadra 2, e seu término entre o Lote 01 da Quadra 2 e o Lote 02 da Quadra 2, constante no Condomínio Chácaras Privê Morada Nobre (Planta 511), localizado no Bairro Serras do Vale, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.284, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07283",
+   "short": "Lei 7283/2024",
+   "title": "Lei nº 7.283, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9772",
+   "first_law": "lei-2024-07283",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9772/lei_7283-2024__pl9917-2024_-_promulgada.pdf",
+     "sha256": "c12954d0dc8962397c4d2f071277c0057d9b2abfdb2243137ba7aff675eb2e10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.283, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA IVANISE MARIA FRANÇA DOS SANTOS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Ivanise Maria França Dos Santos, a atual Via Local 03, com início entre a lateral do Lote 15 da Quadra 04 e a lateral do Lote 14 da Quadra 03 e o término entre a lateral do Lote 26 da Quadra 04 e a lateral do Lote 01 da Quadra 03, constante no Loteamento Luar de Canaã (Planta 364), localizado no Bairro Nina Liberato, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.283, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07282",
+   "short": "Lei 7282/2024",
+   "title": "Lei nº 7.282, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9771",
+   "first_law": "lei-2024-07282",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9771/lei_7282-2024__pl9921-2024_-_promulgada.pdf",
+     "sha256": "a5fff368920e708495ec831323049ec85d11dddf47d9a30c81e29e8f048f5aa0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.282, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA MANOEL ENÉIAS DE LIMA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Manoel Enéias De Lima, a atual Rua Projetada 07, com início entre a lateral do Lote 28 da Quadra L e a lateral do Lote 25 da Quadra N e o término entre a lateral do Lote 01 da Quadra K e a lateral do Lote 01 da Quadra M, constante no Loteamento Girassol Residence(Planta 394), localizado no Bairro Jardim Boa Vista, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.282, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07281",
+   "short": "Lei 7281/2024",
+   "title": "Lei nº 7.281, de 15 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9770",
+   "first_law": "lei-2024-07281",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-15",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9770/lei_7281-2024__pl9928-2024_-_promulgada.pdf",
+     "sha256": "c75c87b8b7f2db6ad21dc21f715839a7c625fde5e117f5dc164389f84b90e248",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.281, DE 15 DE JULHO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA FABIANA OLIVEIRA CARDOSO REIS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Fabiana Oliveira Cardoso Reis, a antiga Rua Projetada 12, com início entre a lateral do Lote 17 da Quadra D e o Lote 02 da Quadra E e o seu término entre o Lote 15 da Quadra D e o Lote 01 da Quadra E, constante no Loteamento Adalgisa Nunes III (Planta 507), localizado no bairro Cidade Alta, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 15 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.281, de 15 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-00141",
+   "short": "LC 141/2024",
+   "title": "Lei Complementar nº 141, de 3 de julho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9769",
+   "first_law": "lc-2024-00141",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-03",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9769/leicomplentar_141-2024__plc174-2024_-_promulgada.pdf",
+     "sha256": "6f65ccb6f23ef42d0f35789a9cabae9711073f776e9113e6a6180c0717540db8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 141, DE 3 DE JULHO DE 2024.\nPROMULGADA Altera a Lei Complementar nº 044, de 08 de janeiro de 2014, para extinguir as funções de Membro de Comissão de Licitação, Presidente da Comissão de Licitação e Pregoeiro, e incluir as funções de Agente de Contratação e Equipe de Apoio no quadro de gratificações, dentre outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam extintas as seguintes Gratificações de Função previstas no quadro de gratificações contido no Art. 37, III da Lei Complementar nº 044/2014, bem como em seu Anexo IX:\nI.\nMembro de Comissão de Licitação;\nII.\nPresidente da Comissão de Licitação;\nIII.\nPregoeiro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam incluídas as seguintes Gratificações de Função no quadro de gratificações contido no Art. 37, III da Lei Complementar nº 044/2014:\nGRATIFICAÇÃO DE FUNÇÃO SÍMBOLO QUANTIDADE VALOR Agente de Contratação GF-4 R$ 1.500,00 Equipe de Apoio (Licitação) GF-2 R$ 600,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam incluídas as seguintes funções e suas descrições no Anexo IX da Lei Complementar nº 044/2014:\nAGENTE DE CONTRATAÇÃO Atribuições: Conduzir o processo de licitação, sendo designado pela autoridade competente entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública. Tomar decisões para a boa condução da licitação, impulsionar o procedimento licitatório, acompanhar os trâmites e promover diligências conforme o calendário de contratações, observando o grau de prioridade da contratação. Coordenar a sessão pública, recebendo e decidindo impugnações e pedidos de esclarecimento, verificando a conformidade da proposta mais bem classificada, julgando as condições de habilitação e sanando erros ou falhas que não alterem a substância das propostas. Negociar condições mais vantajosas com o primeiro colocado, se necessário, indicar o vencedor do certame e conduzir os trabalhos da equipe de apoio. Encaminhar o processo instruído, após encerradas as fases de julgamento e habilitação e exauridos os recursos administrativos, ao Presidente da Mesa para adjudicação e homologação. O agente de contratação contará com o auxílio dos órgãos de assessoramento jurídico e de controle interno para o desempenho de suas funções, podendo delegar competências, desde que devidamente justificadas.\nNos termos do art. 8º §5º da Lei Federal 14.133/2021, quando a modalidade de licitação for pregão, o agente de contratação será denominado \"Pregoeiro\".\nEQUIPE DE APOIO (LICITAÇÃO) Atribuições: Auxiliar o agente de contratação em todas as etapas do processo licitatório, colaborando na organização e controle dos documentos, na análise e julgamento das propostas e na preparação dos atos administrativos necessários.\nAuxiliar na condução dos procedimentos auxiliares de credenciamento e registro de preços, fornecendo suporte técnico e operacional ao agente de contratação, à comissão de contratação e ao leiloeiro administrativo. Contará com o auxílio dos órgãos de assessoramento jurídico e de controle interno da Câmara Municipal para o desempenho de suas funções, garantindo a conformidade e a legalidade dos processos licitatórios.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 3 de julho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 141, de 3 de julho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07278",
+   "short": "Lei 7278/2024",
+   "title": "Lei nº 7.278, de 20 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9763",
+   "first_law": "lei-2024-07278",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-20",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9763/lei_7278-2024__pl9879-2024_-_promulgada.pdf",
+     "sha256": "67a03611a0936b808ed649163ac997e746ec653fa2c876ffecec9627d5858845",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.278, DE 20 DE JUNHO DE 2024.\nPROMULGADA Inclui no calendário de eventos do município a Semana Municipal de Conscientização sobre as Doenças Raras, a ser realizada na semana em que constar o dia 28 de fevereiro (Dia Mundial das Doenças Raras).\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no Calendário de Eventos do Município a \"Semana Municipal de Conscientização sobre as Doenças Raras\", a ser realizada anualmente na semana em que constar o dia 28 de fevereiro (Dia Mundial das Doenças Raras).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante esta data, os Poderes Públicos e a Sociedade Civil Organizada poderão realizar eventos sobre a Semana Municipal de Conscientização sobre as Doenças Raras, a exemplo de campanhas, debates, seminários, aulas, palestras, eventos esportivos, distribuição de panfletos, cartilhas, cartazes educativos, entre outras ações que contribuam para a divulgação, tratamento, direitos e estímulo à inclusão das pessoas com doenças raras.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 20 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.278, de 20 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07277",
+   "short": "Lei 7277/2024",
+   "title": "Lei nº 7.277, de 20 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9762",
+   "first_law": "lei-2024-07277",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-20",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9762/lei_7277-2024__pl9916-2024_-_promulgada.pdf",
+     "sha256": "a4d859620ef2a814bb45a04bc47d8dfb70a5e04cc7b4d8d386c0869bb5a8f71c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.277, DE 20 DE JUNHO DE 2024.\nPROMULGADA Dá nova redação ao art. 1º da Lei Municipal nº 5.799 de 23 de dezembro de 2016, que denomina a Avenida Mestre Osvaldo., para corrigir a descrição de sua extensão e localização.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Art. 1º da Lei Municipal nº 5.799 de 23 de dezembro de 2016 passa a vigorar com a seguinte redação:\n\"Art. 1º Fica denominada de Avenida Mestre Osvaldo, a artéria composta pelas Avenidas 01 (Planta 367) e Avenida 01-A e 01-B (Planta 351), com início entre o Lote 01 da Quadra A e a Área Verde 03 constantes no Loteamento Novo Indianópolis (Planta 367) e o término entre a lateral do Lote 36 da Quadra 06 e a lateral do Lote 12 da Quadra 01 constantes no Loteamento Luar do Sumaré (Planta 351), ambos localizados no bairro Indianópolis, nesta cidade de Caruaru- PE.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda com a sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 20 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.277, de 20 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07276",
+   "short": "Lei 7276/2024",
+   "title": "Lei nº 7.276, de 20 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9761",
+   "first_law": "lei-2024-07276",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-20",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9761/lei_7276-2024__pl9621-2023_-_promulgada.pdf",
+     "sha256": "8131acb2da98928d7864a04a5b8f71737fac1956bd9826f80466517647cef4e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.276, DE 20 DE JUNHO DE 2024.\nPROMULGADA Denomina CMEI - Centro Municipal de Educação Infantil, neste município e dá outras providencias - CMEI DONA LIQUINHA - MARIA JESUS DA CONCEIÇÃO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de Cmei Dona Liquinha - Maria Jesus Da Conceição, localizado na Vila do Juá, 2º Distrito da zona rural no município de Caruaru (conforme convênio e em construção - creche tipo i, padrão fnde, no Distrito do Juá, Caruaru/PE, agentes participantes governo federal e Prefeitura Municipal de Caruaru/PE).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, determinar ao órgão competente da Municipalidade, que proceda a confecção e posterior afixação do pórtico alusivo à denominação prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se disposições em contrário.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 20 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.276, de 20 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07275",
+   "short": "Lei 7275/2024",
+   "title": "Lei nº 7.275, de 20 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9760",
+   "first_law": "lei-2024-07275",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-20",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9760/lei_7275-2024__pl9794-2023_-_promulgada.pdf",
+     "sha256": "b9cdd43fc9030e531673e8d211376c0991efdafd66a9363fdbb7d53680858aeb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.275, DE 20 DE JUNHO DE 2024.\nPROMULGADA Dá nova redação ao art. 1º da Lei Municipal nº 1.723/1965, atualizando a delimitação do Bairro Kennedy em Caruaru-PE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 1º da Lei Municipal nº 1.723/1965 passa a vigorar com a seguinte redação:\n\"Art. 1º Fica denominado de Bairro Kennedy o perímetro urbano que integra os Loteamentos Parque Residencial Graciliano Ramos, Srs. Hipólito Toneu e Gerado Xavier, Sr. José Carlos de Oliveira, Jardim Monteiro Lobato, José Antônio Liberato, Mandacaru, Núcleo Habitacional Vila Kennedy, Portal do Agreste, Reserva Harmonia, Residencial Itamaraty, Conliba, Sr. Osvaldo do Nascimento, Núcleo Habitacional Paulo Pessoa Guerra, Sol Poente e Hozana;\nparte dos Loteamentos Jardim Nossa Senhora da Conceição e Sociedade de Investimentos Imobiliários Ltda; e o Aeroporto Oscar Laranjeira, nesta cidade de Caruaru-PE, localizado conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e Datum SIRGAS 2000), dentre os pontos:\nP1 de Longitude (E) UTM 170914.4762093m e Latitude (N) UTM 9083172.547831m (Meridiano Central= -33/// Fuso UTM= 25); P2 de Longitude (E) UTM 170862.87183651m e UTM 9082996.1396695m (Meridiano Central= -33/// Fuso UTM= 25); P3 de Longitude UTM 170820.65908904m e UTM 9082890.6528588m (Meridiano Central= -33/// Fuso UTM= 25); P4 de Longitude (E) UTM 170689.83967953m e Latitude (N) UTM 9082690.4001732m (Meridiano Central= -33/// Fuso UTM= 25); P5 de Longitude UTM 170814.43634582m e Latitude (N) UTM 9082545.2077367m (Meridiano Central= -33/// Fuso UTM= 25); P6 de Longitude UTM 170781.10403422m e UTM 9082432.0381714m (Meridiano Central= -33/// Fuso UTM= 25); P7 de Longitude (E) UTM 170399.4142367m e UTM 9082598.5422279m (Meridiano Central= -33/// Fuso UTM= 25); P8 de Longitude (E) UTM 170312.11265445m e Latitude (N) UTM 9082623.3465638m (Meridiano Central= -33/// Fuso UTM= 25); P9 de Longitude (E) UTM 170195.37198825m e Latitude (N) UTM 9082457.5159618m (Meridiano Central= -33/// Fuso UTM= 25); P10 UTM 170317.23543966m e Latitude (N) UTM 9081505.2638324m (Meridiano Central= -33/// Fuso UTM= 25); P11 UTM 170280.34756742m e Latitude (N) UTM 9081425.2777858m (Meridiano Central= -33/// Fuso UTM= 25); P12 UTM 9081219.8076885m (Meridiano Central= -39/// Fuso UTM= 24); P13 UTM 9081390.2679734m (Meridiano Central= -39/// Fuso UTM= 24); P14 UTM 9081759.4798272m (Meridiano Central= -39/// Fuso UTM= 24); P15 UTM 9081908.3997153m (Meridiano Central= -39/// Fuso UTM= 24); P16 UTM 9081895.4317927m (Meridiano Central= -39/// Fuso UTM= 24); P17 UTM 9082212.3797547m (Meridiano Central= -39/// Fuso UTM= 24); P18 UTM 9082592.4189577m (Meridiano Central= -39/// Fuso UTM= 24); P19 UTM 9082638.9789938m (Meridiano Central= -39/// Fuso UTM= 24); P20 UTM 9082531.2735626m (Meridiano Central= -39/// Fuso UTM= 24); P21 UTM 9082877.9181401m (Meridiano Central= -39/// Fuso UTM= 24); P22 UTM 9082768.8349442m (Meridiano Central= -39/// Fuso UTM= 24); P23 UTM 9082745.6092743m (Meridiano Central= -39/// Fuso UTM= 24); P24 UTM 9082914.1698468m (Meridiano Central= -39/// Fuso UTM= 24); P25 UTM 9082980.6050555m (Meridiano Central= -39/// Fuso UTM= 24); P26 UTM 9083042.4881915m (Meridiano Central= -39/// Fuso UTM= 24); P27 UTM 9083195.4000663m (Meridiano Central= -39/// Fuso UTM= 24);\nP28 de Longitude (N) UTM 9083247.8149359m (Meridiano Central= -39/// Fuso UTM= 24);\nP29 de Longitude UTM 827880.2098379m e (N) UTM 9083461.6717624m (Meridiano Central= -39/// Fuso UTM= 24);\nP30 de Longitude (N) UTM 9083645.0740283m (Meridiano Central= -39/// Fuso UTM= 24);\nP31 de Longitude (N) UTM 9083589.1309891m (Meridiano Central= -39/// Fuso UTM= 24);\nP32 de Longitude (N) UTM 9084132.6798347m (Meridiano Central= -39/// Fuso UTM= 24);\nP33 de Longitude (N) UTM 9084662.8705997m (Meridiano Central= -39/// Fuso UTM= 24);\nP34 de Longitude (N) UTM 9084414.6364674m (Meridiano Central= -39/// Fuso UTM= 24);\nP35 de Longitude (N) UTM 9084318.244937m (Meridiano Central= -39/// Fuso UTM= 24);\nP36 de Longitude (N) UTM 9084137.2838789m (Meridiano Central= -39/// Fuso UTM= 24);\nP37 de Longitude (N) UTM 9083708.8421649m (Meridiano Central= -39/// Fuso UTM= 24);\nP38 de Longitude (N) UTM 9083681.7853569m (Meridiano Central= -39/// Fuso UTM= 24);\nP39 de Longitude (N) UTM 9083691.117934m (Meridiano Central= -39/// Fuso UTM= 24);\nP40 de Longitude (N) UTM 9083626.6012847m (Meridiano Central= -39/// Fuso UTM= 24);\nP41 de Longitude (N) UTM 9083950.7255441m (Meridiano Central= -39/// Fuso UTM= 24);\nP42 de Longitude (N) UTM 9083940.1557358m (Meridiano Central= -33/// Fuso UTM= 25);\nP43 de Longitude (N) UTM 9083968.2379215m (Meridiano Central= -33/// Fuso UTM= 25);\nP44 de Longitude (N) UTM 9083793.6407102m (Meridiano Central= -33/// Fuso UTM= 25);\nP45 de Longitude (N) UTM 9083639.3019431m (Meridiano Central= -33/// Fuso UTM= 25);\nP46 de Longitude UTM 169906.557066m e (N) UTM 9083614.4229627m (Meridiano Central= -33/// Fuso UTM= 25);\nP47 de Longitude UTM 169969.4934683m e (N) UTM 9083603.8267305m (Meridiano Central= -33/// Fuso UTM= 25);\nP48 de Longitude (N) UTM 9083626.8969832m (Meridiano Central= -33/// Fuso UTM= 25); P49 de Longitude UTM 170264.62890245m e UTM 9083656.9740597m (Meridiano Central= -33/// Fuso UTM= 25); P50 de Longitude UTM 170476.78510364m e UTM 9083599.8971674m (Meridiano Central= -33/// Fuso UTM= 25); P51 de Longitude UTM 170474.67136609m e UTM 9083587.70373m (Meridiano Central= -33/// Fuso UTM= 25); P52 de Longitude UTM 170484.70374807m e UTM 9083573.3875846m (Meridiano Central= -33/// Fuso UTM= 25); P53 de Longitude UTM 170466.3633498m e UTM 9083372.8737805m (Meridiano Central= -33/// Fuso UTM= 25); P54 de Longitude UTM 170818.84798598m e UTM 9083278.1052055m (Meridiano Central= -33/// Fuso UTM= 25); P55 de Longitude UTM 170829.12989311m e UTM 9083230.579559m (Meridiano Central= -33/// Fuso UTM= 25); P56 de Longitude UTM 170852.24426809m e UTM 9083236.2885773m (Meridiano Central= -33/// Fuso UTM= 25); P57 de Longitude UTM 170901.21927383m e UTM 9083175.7693032m (Meridiano Central= -33/// Fuso UTM= 25); P58 de Longitude UTM 170914.4762093m e UTM 9083172.547831m (Meridiano Central= -33/// Fuso UTM= 25).\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 20 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.275, de 20 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07274",
+   "short": "Lei 7274/2024",
+   "title": "Lei nº 7.274, de 13 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9743",
+   "first_law": "lei-2024-07274",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9743/lei_7274-2024__pl9845-2024_-_promulgada.pdf",
+     "sha256": "1fe77c497bbce8054b24751d7312825b41dd072a2291293606983851d30c6ab2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.274, DE 13 DE JUNHO DE 2024.\nPROMULGADA Denomina o prédio nesta cidade e dá outras providências - Núcleo Integrado Vereadora Sylvia Porto.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de Núcleo Integrado Vereadora Sylvia Porto, o prédio localizado na Rua Silvino Macedo, 71, inscrito no Cadastro Imobiliário Municipal sob nº 995016, situado no Bairro Maurício de Nassau, nesta cidade de Caruaru/PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.274, de 13 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07273",
+   "short": "Lei 7273/2024",
+   "title": "Lei nº 7.273, de 13 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9742",
+   "first_law": "lei-2024-07273",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9742/lei_7273-2024__pl9860-2024_-_promulgada.pdf",
+     "sha256": "436acf7b5ab399e565ad4ecbd1c626b3675073eecdedb0a15438c5607634aeba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.273, DE 13 DE JUNHO DE 2024.\nPROMULGADA Denomina o logradouro nesta cidade e dá outras providências - Rua Roberto José De Albuquerque.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Roberto José de Albuquerque, a artéria anteriormente conhecida como Rua Projetada R-19, com início entre o Lote 22 da Quadra BB e o Lote 01 da Quadra BC e o seu término entre o Lote 23 da Quadra BB e o Lote 24 da Quadra BC, constante no Loteamento Cidade Jardim (Planta 18), situado no bairro Cidade Jardim, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.273, de 13 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07272",
+   "short": "Lei 7272/2024",
+   "title": "Lei nº 7.272, de 13 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9741",
+   "first_law": "lei-2024-07272",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9741/lei_7272-2024__pl9877-2024_-_promulgada.pdf",
+     "sha256": "e1ddc73dc273be1885f0a666ce2f86c4779cffafc0f96d07ffc61e59066428d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.272, DE 13 DE JUNHO DE 2024.\nPROMULGADA Denomina o logradouro nesta cidade e dá outras providências - Rua Cardeal da Amazônia.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Cardeal da Amazônia, a artéria anteriormente conhecida como Via Local 06, com início entre a lateral do Lote 01 da Quadra H e a lateral do Lote 24 da Quadra E e o seu término entre o Lote 12 da Quadra H e o Lote 13 da Quadra E, constante no Loteamento Oásis Home Park (Planta 389), situado no bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.272, de 13 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07271",
+   "short": "Lei 7271/2024",
+   "title": "Lei nº 7.271, de 13 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9740",
+   "first_law": "lei-2024-07271",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9740/lei_7271-2024__pl9878-2024_-_promulgada.pdf",
+     "sha256": "236bd0f5309c5f5b2dfd77e68efb0f9c8229a3c72ee900334da49df9f970a774",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.271, DE 13 DE JUNHO DE 2024.\nPROMULGADA Denomina o logradouro nesta cidade e dá outras providências - Rua Soldadinho do Araripe.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Soldadinho do Araripe, a artéria anteriormente conhecida como Via Local 03, com início entre o Lote 10 da Quadra G e a Área Solo Natural 3 e o seu término entre o Lote 01 da Quadra F e a Área 01 de Lazer/Serviço da Quadra B, constante no Loteamento Oásis Home Park (Planta 389), situado no bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.271, de 13 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07270",
+   "short": "Lei 7270/2024",
+   "title": "Lei nº 7.270, de 13 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9739",
+   "first_law": "lei-2024-07270",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9739/lei_7270-2024__pl9884-2024_-_promulgada.pdf",
+     "sha256": "f50df3c373573d2bd0121aa2a85f0fe34188488db77c0ec2e4d44b7d90d3cf2d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.270, DE 13 DE JUNHO DE 2024.\nPROMULGADA Denomina o logradouro nesta cidade e dá outras providências - Rua do Sanhaçu.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua do Sanhaçu, a artéria anteriormente conhecida como Rua Projetada R-03, com início entre a lateral do Lote 01 da Quadra 5 e a Área Verde 02 e o seu término entre a lateral do Lote 02 da Quadra 6 e a Área para Equipamento Comunitário, constante no Loteamento Carlota Ferreira de Souza (Planta 370), situado no bairro São José, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.270, de 13 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07269",
+   "short": "Lei 7269/2024",
+   "title": "Lei nº 7.269, de 13 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9738",
+   "first_law": "lei-2024-07269",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9738/lei_7269-2024__pl9887-2024_-_promulgada.pdf",
+     "sha256": "214c01bc3fac8870bc34059d50bf361f20006f41d459c60564c6ac66cc2def1d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.269, DE 13 DE JUNHO DE 2024.\nPROMULGADA Denomina o logradouro nesta cidade e dá outras providências - Rua do Rouxinol.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua do Rouxinol, a artéria anteriormente conhecida como Rua Projetada R-06, com início entre o Lote 13 da Quadra 5 e a lateral do Lote 15 da Quadra 3 e o seu término entre a Área Verde 02 e a lateral do Lote 07 da Quadra 9, constante no Loteamento Carlota Ferreira de Souza (Planta 370), situado no bairro São José, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.269, de 13 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07268",
+   "short": "Lei 7268/2024",
+   "title": "Lei nº 7.268, de 13 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9737",
+   "first_law": "lei-2024-07268",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9737/lei_7268-2024__pl9890-2024_-_promulgada.pdf",
+     "sha256": "2fee1f625b84841379233195bff00396c28fefcc7ddb2a91dd3fbd421cd7c16a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.268, DE 13 DE JUNHO DE 2024.\nPROMULGADA Denomina o logradouro nesta cidade e dá outras providências - Rua Gonzagueando.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Gonzagueando, a artéria anteriormente conhecida como Rua 13, com início entre o Lote 2 da Quadra R e o Lote 1 da Quadra S e o seu término entre a lateral do Lote 24 da Quadra R e o Lote 7 da Quadra S, constante no Loteamento Luiz Gonzaga (Planta 287), situado no bairro Luiz Gonzaga, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.268, de 13 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07267",
+   "short": "Lei 7267/2024",
+   "title": "Lei nº 7.267, de 13 de junho de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9736",
+   "first_law": "lei-2024-07267",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-13",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9736/lei_7267-2024__pl9895-2024_-_promulgada.pdf",
+     "sha256": "63e69174adea16e18fca5afeba090343e4192ea84e4e2dca7cbeeefd535a6037",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.267, DE 13 DE JUNHO DE 2024.\nPROMULGADA Dá nova redação ao artigo 1º da Lei nº 7.085, de 23 de novembro de 2023, que denomina artéria nesta cidade - AVENIDA 16 DE SETEMBRO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A ementa e o caput do artigo 1º da Lei nº 7.085, de 23 de novembro de 2023, passam a vigorar com a seguinte redação:\nEmenta: denomina artéria nesta cidade - AVENIDA 16 DE SETEMBRO\nArt. 1º Fica denominada de AVENIDA 16 DE SETEMBRO, as antigas Rua Projetada Nº 01 (Planta 360), Rua Projetada Nº 01 (Planta 514) e Rua Projetada nº 01 (Planta 520), a qual tem início entre a Área para Equipamento Público 02 e o Lote 1 da quadra AK, constantes no Loteamento Xique-Xique III (Planta 520) e término entre a Área Verde 13 da quadra AV e a Área Verde 32 da quadra CM (Planta 514), constante no Loteamento Xique-Xique II, situada no bairro ANDORINHA, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 13 de junho de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.267, de 13 de junho de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07260",
+   "short": "Lei 7260/2024",
+   "title": "Lei nº 7.260, de 23 de maio de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9709",
+   "first_law": "lei-2024-07260",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9709/lei_7260-2024__pl9726-2023_-_promulgada.pdf",
+     "sha256": "0ea98b78ccb58cf04a8b86a1277c870bb39e3343c9fa4de766d2df0121ec901f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.260, DE 23 DE MAIO DE 2024.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA FERNANDO BERNARDINO LUCENA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Fernando Bernardino Lucena, trecho da Estrada Carroçável para Cachoeira da Onça, com início, de acordo com georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), no ponto P1 de Longitude (E) UTM 171498.17595457m e Latitude (N) UTM 9086805.8035063m (Meridiano Central= -33/// Fuso UTM= 25); e fim no ponto P2 de Longitude (E) UTM 170705.8475208m e Latitude (N) UTM 9089674.8670073m (Meridiano Central= -33/// Fuso UTM= 25), no Bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de maio de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.260, de 23 de maio de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-07257",
+   "short": "Lei 7257/2024",
+   "title": "Lei nº 7.257, de 16 de maio de 2024",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9704",
+   "first_law": "lei-2024-07257",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-05-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9704/lei_7257-2024__pl9825-2023_-_promulgada.pdf",
+     "sha256": "a84a6c32330d8efcb0cdeefea29dbad374c42e470f886f69d35ef876ecf31caa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.257, DE 16 DE ABRIL DE 2024.\nPROMULGADA Denomina Praça Comandante Jaime de Souza - Praça do Aeroclube, neste município e dá outras providencias.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada de Praça Comandante Jaime de Souza - Praça do Aeroclube, localizada no prolongamento da Avenida João Soares Machado, ligação BR-232 - via de acesso ao Aeroporto Oscar Laranjeira, Bairro Vila do Aeroporto no município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Prefeito do Município de Caruaru, determinar ao órgão competente da Municipalidade, que proceda a confecção e posterior afixação do pórtico alusivo à denominação prevista no artigo anterior, bem como da aeronave que pertencia ao homenageado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se disposições em contrário.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 16 de abril de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.257, de 16 de maio de 2024; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
