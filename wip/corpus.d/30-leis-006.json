@@ -22,21 +22,10 @@
    "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "23 acts in this part."
+   "notes": "22 acts in this part."
   }
  ],
  "laws": {
-  "lc-2025-00146": {
-   "label": "Lei Complementar nº 146, de 10 de janeiro de 2025",
-   "title": "Altera a Lei Complementar nº 044, de 08 de janeiro de 2014, para alterar o símbolo da função de Agente de Contratação e incluir a função de Gestão de Planejamento Licitatório no quadro de gratificações, dentre outras providências.",
-   "kind": "law",
-   "enacted": "2025-01-10",
-   "published": null,
-   "url": "https://sapl.caruaru.pe.leg.br/norma/9890",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2024-07332": {
    "label": "Lei nº 7.332, de 18 de dezembro de 2024",
    "title": "Denomina artéria nesta cidade e dá outras providências- RUA MARIA DO SOCORRO NUNES ALENCAR.",
@@ -281,49 +270,6 @@
   }
  },
  "acts": [
-  {
-   "slug": "lc-2025-00146",
-   "short": "LC 146/2025",
-   "title": "Lei Complementar nº 146, de 10 de janeiro de 2025",
-   "url": "https://sapl.caruaru.pe.leg.br/norma/9890",
-   "first_law": "lc-2025-00146",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2025-01-10",
-     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2025/9890/leicomplentar_146-2025__plc179-2024_-_promulgada.pdf",
-     "sha256": "c80113b69e8548cad1c760008a5f53faf5cfee2d4546b650266b116a0ae6711d",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI COMPLEMENTAR Nº 146, DE 10 DE JANEIRO DE 2025.\nPROMULGADA Altera a Lei Complementar nº 044, de 08 de janeiro de 2014, para alterar o símbolo da função de Agente de Contratação e incluir a função de Gestão de Planejamento Licitatório no quadro de gratificações, dentre outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei Complementar:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Dá-se nova redação à Gratificação de Função de Agente de Contratação, prevista no quadro de gratificações contido no Art. 37, III da Lei Complementar nº 044, de 08 de janeiro de 2014, que passa a vigorar nos seguintes termos:\nGRATIFICAÇÃO DE FUNÇÃO SÍMBOLO QUANTIDADE VALOR Agente de Contratação GF-6 R$ 1.500,00\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º Dá-se nova redação ao quadro de gratificações contido no Art. 37, III da Lei Complementar nº 044, de 08 de janeiro de 2014, para incluir a seguinte função:\nGRATIFICAÇÃO DE FUNÇÃO SÍMBOLO QUANTIDADE VALOR Gestão de Planejamento Licitatório GF-7 R$ 2.000,00\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º Dá-se nova redação ao Anexo IX da Lei Complementar nº 044/2014, para incluir as seguintes atribuições da função de Gestão de Planejamento Licitatório:\nGESTÃO DE PLANEJAMENTO LICITATÓRIO Atribuições: Assessorar no planejamento e organização das etapas prévias aos procedimentos licitatórios, garantindo a conformidade com a legislação vigente (Lei nº 14.133/2021 e normas correlatas); elaborar estudos técnicos preliminares e apoiar a definição das especificações técnicas e termos de referência, Documento de Formalização de Demanda (DFD), estudo técnico preliminar, mapa de gerenciamento e matriz de risco, edital e anexos;\ncolaborar na análise da viabilidade técnica e econômica das contratações;\nidentificar e propor soluções para riscos relacionados à contratação pública, sugerindo estratégias para mitigá-los; coordenar a coleta de informações e subsídios necessários à formulação de processos licitatórios; acompanhar o levantamento de dados de mercado e mapear fornecedores potenciais, promovendo maior eficiência e competitividade nos certames; revisar os documentos de planejamento para assegurar alinhamento aos objetivos institucionais; atuar na integração entre os setores demandantes, promovendo a padronização e racionalização de demandas; e prestar suporte técnico-administrativo à equipe responsável pelas fases subsequentes do processo licitatório.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 10 de janeiro de 2025.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 146, de 10 de janeiro de 2025; dated by its date (SAPL records no publication date)."
-    }
-   ]
-  },
   {
    "slug": "lei-2024-07332",
    "short": "Lei 7332/2024",

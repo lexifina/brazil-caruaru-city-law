@@ -22,7 +22,7 @@
    "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "30 acts in this part."
+   "notes": "28 acts in this part."
   }
  ],
  "laws": {
@@ -191,17 +191,6 @@
    "restores": null,
    "note": null
   },
-  "lc-2024-00141": {
-   "label": "Lei Complementar nº 141, de 3 de julho de 2024",
-   "title": "Altera a Lei Complementar nº 044, de 08 de janeiro de 2014, para extinguir as funções de Membro de Comissão de Licitação, Presidente da Comissão de Licitação e Pregoeiro, e incluir as funções de Agente de Contratação e Equipe de Apoio no quadro de gratificações, dentre outras providências.",
-   "kind": "law",
-   "enacted": "2024-07-03",
-   "published": null,
-   "url": "https://sapl.caruaru.pe.leg.br/norma/9769",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2024-07278": {
    "label": "Lei nº 7.278, de 20 de junho de 2024",
    "title": "Inclui no calendário de eventos do município a Semana Municipal de Conscientização sobre as Doenças Raras, a ser realizada na semana em que constar o dia 28 de fevereiro (Dia Mundial das Doenças Raras).",
@@ -231,17 +220,6 @@
    "enacted": "2024-06-20",
    "published": null,
    "url": "https://sapl.caruaru.pe.leg.br/norma/9761",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2024-07275": {
-   "label": "Lei nº 7.275, de 20 de junho de 2024",
-   "title": "Dá nova redação ao art. 1º da Lei Municipal nº 1.723/1965, atualizando a delimitação do Bairro Kennedy em Caruaru-PE.",
-   "kind": "law",
-   "enacted": "2024-06-20",
-   "published": null,
-   "url": "https://sapl.caruaru.pe.leg.br/norma/9760",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -929,49 +907,6 @@
    ]
   },
   {
-   "slug": "lc-2024-00141",
-   "short": "LC 141/2024",
-   "title": "Lei Complementar nº 141, de 3 de julho de 2024",
-   "url": "https://sapl.caruaru.pe.leg.br/norma/9769",
-   "first_law": "lc-2024-00141",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2024-07-03",
-     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9769/leicomplentar_141-2024__plc174-2024_-_promulgada.pdf",
-     "sha256": "6f65ccb6f23ef42d0f35789a9cabae9711073f776e9113e6a6180c0717540db8",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI COMPLEMENTAR Nº 141, DE 3 DE JULHO DE 2024.\nPROMULGADA Altera a Lei Complementar nº 044, de 08 de janeiro de 2014, para extinguir as funções de Membro de Comissão de Licitação, Presidente da Comissão de Licitação e Pregoeiro, e incluir as funções de Agente de Contratação e Equipe de Apoio no quadro de gratificações, dentre outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei Complementar:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Ficam extintas as seguintes Gratificações de Função previstas no quadro de gratificações contido no Art. 37, III da Lei Complementar nº 044/2014, bem como em seu Anexo IX:\nI.\nMembro de Comissão de Licitação;\nII.\nPresidente da Comissão de Licitação;\nIII.\nPregoeiro.\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º Ficam incluídas as seguintes Gratificações de Função no quadro de gratificações contido no Art. 37, III da Lei Complementar nº 044/2014:\nGRATIFICAÇÃO DE FUNÇÃO SÍMBOLO QUANTIDADE VALOR Agente de Contratação GF-4 R$ 1.500,00 Equipe de Apoio (Licitação) GF-2 R$ 600,00\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º Ficam incluídas as seguintes funções e suas descrições no Anexo IX da Lei Complementar nº 044/2014:\nAGENTE DE CONTRATAÇÃO Atribuições: Conduzir o processo de licitação, sendo designado pela autoridade competente entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública. Tomar decisões para a boa condução da licitação, impulsionar o procedimento licitatório, acompanhar os trâmites e promover diligências conforme o calendário de contratações, observando o grau de prioridade da contratação. Coordenar a sessão pública, recebendo e decidindo impugnações e pedidos de esclarecimento, verificando a conformidade da proposta mais bem classificada, julgando as condições de habilitação e sanando erros ou falhas que não alterem a substância das propostas. Negociar condições mais vantajosas com o primeiro colocado, se necessário, indicar o vencedor do certame e conduzir os trabalhos da equipe de apoio. Encaminhar o processo instruído, após encerradas as fases de julgamento e habilitação e exauridos os recursos administrativos, ao Presidente da Mesa para adjudicação e homologação. O agente de contratação contará com o auxílio dos órgãos de assessoramento jurídico e de controle interno para o desempenho de suas funções, podendo delegar competências, desde que devidamente justificadas.\nNos termos do art. 8º §5º da Lei Federal 14.133/2021, quando a modalidade de licitação for pregão, o agente de contratação será denominado \"Pregoeiro\".\nEQUIPE DE APOIO (LICITAÇÃO) Atribuições: Auxiliar o agente de contratação em todas as etapas do processo licitatório, colaborando na organização e controle dos documentos, na análise e julgamento das propostas e na preparação dos atos administrativos necessários.\nAuxiliar na condução dos procedimentos auxiliares de credenciamento e registro de preços, fornecendo suporte técnico e operacional ao agente de contratação, à comissão de contratação e ao leiloeiro administrativo. Contará com o auxílio dos órgãos de assessoramento jurídico e de controle interno da Câmara Municipal para o desempenho de suas funções, garantindo a conformidade e a legalidade dos processos licitatórios.\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 3 de julho de 2024.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 141, de 3 de julho de 2024; dated by its date (SAPL records no publication date)."
-    }
-   ]
-  },
-  {
    "slug": "lei-2024-07278",
    "short": "Lei 7278/2024",
    "title": "Lei nº 7.278, de 20 de junho de 2024",
@@ -1087,39 +1022,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.276, de 20 de junho de 2024; dated by its date (SAPL records no publication date)."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2024-07275",
-   "short": "Lei 7275/2024",
-   "title": "Lei nº 7.275, de 20 de junho de 2024",
-   "url": "https://sapl.caruaru.pe.leg.br/norma/9760",
-   "first_law": "lei-2024-07275",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2024-06-20",
-     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2024/9760/lei_7275-2024__pl9794-2023_-_promulgada.pdf",
-     "sha256": "b9cdd43fc9030e531673e8d211376c0991efdafd66a9363fdbb7d53680858aeb",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 7.275, DE 20 DE JUNHO DE 2024.\nPROMULGADA Dá nova redação ao art. 1º da Lei Municipal nº 1.723/1965, atualizando a delimitação do Bairro Kennedy em Caruaru-PE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º O artigo 1º da Lei Municipal nº 1.723/1965 passa a vigorar com a seguinte redação:\n\"Art. 1º Fica denominado de Bairro Kennedy o perímetro urbano que integra os Loteamentos Parque Residencial Graciliano Ramos, Srs. Hipólito Toneu e Gerado Xavier, Sr. José Carlos de Oliveira, Jardim Monteiro Lobato, José Antônio Liberato, Mandacaru, Núcleo Habitacional Vila Kennedy, Portal do Agreste, Reserva Harmonia, Residencial Itamaraty, Conliba, Sr. Osvaldo do Nascimento, Núcleo Habitacional Paulo Pessoa Guerra, Sol Poente e Hozana;\nparte dos Loteamentos Jardim Nossa Senhora da Conceição e Sociedade de Investimentos Imobiliários Ltda; e o Aeroporto Oscar Laranjeira, nesta cidade de Caruaru-PE, localizado conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e Datum SIRGAS 2000), dentre os pontos:\nP1 de Longitude (E) UTM 170914.4762093m e Latitude (N) UTM 9083172.547831m (Meridiano Central= -33/// Fuso UTM= 25); P2 de Longitude (E) UTM 170862.87183651m e UTM 9082996.1396695m (Meridiano Central= -33/// Fuso UTM= 25); P3 de Longitude UTM 170820.65908904m e UTM 9082890.6528588m (Meridiano Central= -33/// Fuso UTM= 25); P4 de Longitude (E) UTM 170689.83967953m e Latitude (N) UTM 9082690.4001732m (Meridiano Central= -33/// Fuso UTM= 25); P5 de Longitude UTM 170814.43634582m e Latitude (N) UTM 9082545.2077367m (Meridiano Central= -33/// Fuso UTM= 25); P6 de Longitude UTM 170781.10403422m e UTM 9082432.0381714m (Meridiano Central= -33/// Fuso UTM= 25); P7 de Longitude (E) UTM 170399.4142367m e UTM 9082598.5422279m (Meridiano Central= -33/// Fuso UTM= 25); P8 de Longitude (E) UTM 170312.11265445m e Latitude (N) UTM 9082623.3465638m (Meridiano Central= -33/// Fuso UTM= 25); P9 de Longitude (E) UTM 170195.37198825m e Latitude (N) UTM 9082457.5159618m (Meridiano Central= -33/// Fuso UTM= 25); P10 UTM 170317.23543966m e Latitude (N) UTM 9081505.2638324m (Meridiano Central= -33/// Fuso UTM= 25); P11 UTM 170280.34756742m e Latitude (N) UTM 9081425.2777858m (Meridiano Central= -33/// Fuso UTM= 25); P12 UTM 9081219.8076885m (Meridiano Central= -39/// Fuso UTM= 24); P13 UTM 9081390.2679734m (Meridiano Central= -39/// Fuso UTM= 24); P14 UTM 9081759.4798272m (Meridiano Central= -39/// Fuso UTM= 24); P15 UTM 9081908.3997153m (Meridiano Central= -39/// Fuso UTM= 24); P16 UTM 9081895.4317927m (Meridiano Central= -39/// Fuso UTM= 24); P17 UTM 9082212.3797547m (Meridiano Central= -39/// Fuso UTM= 24); P18 UTM 9082592.4189577m (Meridiano Central= -39/// Fuso UTM= 24); P19 UTM 9082638.9789938m (Meridiano Central= -39/// Fuso UTM= 24); P20 UTM 9082531.2735626m (Meridiano Central= -39/// Fuso UTM= 24); P21 UTM 9082877.9181401m (Meridiano Central= -39/// Fuso UTM= 24); P22 UTM 9082768.8349442m (Meridiano Central= -39/// Fuso UTM= 24); P23 UTM 9082745.6092743m (Meridiano Central= -39/// Fuso UTM= 24); P24 UTM 9082914.1698468m (Meridiano Central= -39/// Fuso UTM= 24); P25 UTM 9082980.6050555m (Meridiano Central= -39/// Fuso UTM= 24); P26 UTM 9083042.4881915m (Meridiano Central= -39/// Fuso UTM= 24); P27 UTM 9083195.4000663m (Meridiano Central= -39/// Fuso UTM= 24);\nP28 de Longitude (N) UTM 9083247.8149359m (Meridiano Central= -39/// Fuso UTM= 24);\nP29 de Longitude UTM 827880.2098379m e (N) UTM 9083461.6717624m (Meridiano Central= -39/// Fuso UTM= 24);\nP30 de Longitude (N) UTM 9083645.0740283m (Meridiano Central= -39/// Fuso UTM= 24);\nP31 de Longitude (N) UTM 9083589.1309891m (Meridiano Central= -39/// Fuso UTM= 24);\nP32 de Longitude (N) UTM 9084132.6798347m (Meridiano Central= -39/// Fuso UTM= 24);\nP33 de Longitude (N) UTM 9084662.8705997m (Meridiano Central= -39/// Fuso UTM= 24);\nP34 de Longitude (N) UTM 9084414.6364674m (Meridiano Central= -39/// Fuso UTM= 24);\nP35 de Longitude (N) UTM 9084318.244937m (Meridiano Central= -39/// Fuso UTM= 24);\nP36 de Longitude (N) UTM 9084137.2838789m (Meridiano Central= -39/// Fuso UTM= 24);\nP37 de Longitude (N) UTM 9083708.8421649m (Meridiano Central= -39/// Fuso UTM= 24);\nP38 de Longitude (N) UTM 9083681.7853569m (Meridiano Central= -39/// Fuso UTM= 24);\nP39 de Longitude (N) UTM 9083691.117934m (Meridiano Central= -39/// Fuso UTM= 24);\nP40 de Longitude (N) UTM 9083626.6012847m (Meridiano Central= -39/// Fuso UTM= 24);\nP41 de Longitude (N) UTM 9083950.7255441m (Meridiano Central= -39/// Fuso UTM= 24);\nP42 de Longitude (N) UTM 9083940.1557358m (Meridiano Central= -33/// Fuso UTM= 25);\nP43 de Longitude (N) UTM 9083968.2379215m (Meridiano Central= -33/// Fuso UTM= 25);\nP44 de Longitude (N) UTM 9083793.6407102m (Meridiano Central= -33/// Fuso UTM= 25);\nP45 de Longitude (N) UTM 9083639.3019431m (Meridiano Central= -33/// Fuso UTM= 25);\nP46 de Longitude UTM 169906.557066m e (N) UTM 9083614.4229627m (Meridiano Central= -33/// Fuso UTM= 25);\nP47 de Longitude UTM 169969.4934683m e (N) UTM 9083603.8267305m (Meridiano Central= -33/// Fuso UTM= 25);\nP48 de Longitude (N) UTM 9083626.8969832m (Meridiano Central= -33/// Fuso UTM= 25); P49 de Longitude UTM 170264.62890245m e UTM 9083656.9740597m (Meridiano Central= -33/// Fuso UTM= 25); P50 de Longitude UTM 170476.78510364m e UTM 9083599.8971674m (Meridiano Central= -33/// Fuso UTM= 25); P51 de Longitude UTM 170474.67136609m e UTM 9083587.70373m (Meridiano Central= -33/// Fuso UTM= 25); P52 de Longitude UTM 170484.70374807m e UTM 9083573.3875846m (Meridiano Central= -33/// Fuso UTM= 25); P53 de Longitude UTM 170466.3633498m e UTM 9083372.8737805m (Meridiano Central= -33/// Fuso UTM= 25); P54 de Longitude UTM 170818.84798598m e UTM 9083278.1052055m (Meridiano Central= -33/// Fuso UTM= 25); P55 de Longitude UTM 170829.12989311m e UTM 9083230.579559m (Meridiano Central= -33/// Fuso UTM= 25); P56 de Longitude UTM 170852.24426809m e UTM 9083236.2885773m (Meridiano Central= -33/// Fuso UTM= 25); P57 de Longitude UTM 170901.21927383m e UTM 9083175.7693032m (Meridiano Central= -33/// Fuso UTM= 25); P58 de Longitude UTM 170914.4762093m e UTM 9083172.547831m (Meridiano Central= -33/// Fuso UTM= 25).\"\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 20 de junho de 2024.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.275, de 20 de junho de 2024; dated by its date (SAPL records no publication date)."
     }
    ]
   },
