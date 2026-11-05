@@ -1,0 +1,1732 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "34 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-07119": {
+   "label": "Lei nº 7.119, de 1 de dezembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA MINEOLA.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07118": {
+   "label": "Lei nº 7.118, de 1 de dezembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA VISEU.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9465",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07117": {
+   "label": "Lei nº 7.117, de 1 de dezembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA OLEAN.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07116": {
+   "label": "Lei nº 7.116, de 1 de dezembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - AVENIDA LISBOA.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07115": {
+   "label": "Lei nº 7.115, de 1 de dezembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA BRAGANÇA.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07114": {
+   "label": "Lei nº 7.114, de 1 de dezembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA VILA REAL.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07113": {
+   "label": "Lei nº 7.113, de 1 de dezembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA TROY.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9460",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07112": {
+   "label": "Lei nº 7.112, de 1 de dezembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA VILAR FORMOSO.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07111": {
+   "label": "Lei nº 7.111, de 1 de dezembro de 2023",
+   "title": "Denomina praça nesta cidade e dá outras providências - PRAÇA VALE DA BENÇÃO.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9458",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07110": {
+   "label": "Lei nº 7.110, de 1 de dezembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA ESTREMOZ.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07109": {
+   "label": "Lei nº 7.109, de 1 de dezembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA ÉVORA.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07108": {
+   "label": "Lei nº 7.108, de 1 de dezembro de 2023",
+   "title": "Dispõe sobre a garantia de acesso e permanência de ambos os pais ou responsáveis acompanhando pacientes crianças, no decorrer de consultas e internações nas unidades de saúde das redes pública e privada do Município de Caruaru-PE.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9455",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07107": {
+   "label": "Lei nº 7.107, de 1 de dezembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL MARIA SOCORRO BEZERRA CHAVES - DRA SOCORRO CHAVES.",
+   "kind": "law",
+   "enacted": "2023-12-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9454",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07106": {
+   "label": "Lei nº 7.106, de 29 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA PÊSSEGO.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9453",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07105": {
+   "label": "Lei nº 7.105, de 29 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA SAPOTI.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9452",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07104": {
+   "label": "Lei nº 7.104, de 29 de novembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA VIDIGUEIRA.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07103": {
+   "label": "Lei nº 7.103, de 29 de novembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA BEJA.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07102": {
+   "label": "Lei nº 7.102, de 29 de novembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - ALAMEDA TAVIRA.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07101": {
+   "label": "Lei nº 7.101, de 29 de novembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA MARIA DAS DORES DE BRITO.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9448",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07100": {
+   "label": "Lei nº 7.100, de 29 de novembro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA JOSAEL BENJAMIM DE BARROS.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9447",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07097": {
+   "label": "Lei nº 7.097, de 29 de novembro de 2023",
+   "title": "Institui o dia 09 de fevereiro, como o dia da bombeira civil no município de Caruaru e da outras providencias.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07096": {
+   "label": "Lei nº 7.096, de 29 de novembro de 2023",
+   "title": "Institui o dia 12 de janeiro, como o dia do bombeiro civil no município de Caruaru e dá outras providencias.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9443",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07095": {
+   "label": "Lei nº 7.095, de 29 de novembro de 2023",
+   "title": "Dispõe sobre a Instituição e inclusão no calendário oficial de eventos a \"Semana do Ambientalismo Consciente\", e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9442",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07094": {
+   "label": "Lei nº 7.094, de 29 de novembro de 2023",
+   "title": "Dispõe sobre a Instituição e inclusão no calendário oficial de eventos do Município a Semana do Livro, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9441",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07093": {
+   "label": "Lei nº 7.093, de 29 de novembro de 2023",
+   "title": "Institui o Dia municipal de Conscientização e combate à Mutilação Infantil, a ser realizado, anualmente, no dia 26 de setembro e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-11-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07090": {
+   "label": "Lei nº 7.090, de 23 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA BURITI.",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9439",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07089": {
+   "label": "Lei nº 7.089, de 23 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA PHYSALIS.",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9438",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07088": {
+   "label": "Lei nº 7.088, de 23 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA MANGABA.",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9437",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07087": {
+   "label": "Lei nº 7.087, de 23 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA DAS TÂMARAS.",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07086": {
+   "label": "Lei nº 7.086, de 23 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA DOS TAMARINDOS.",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9435",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07085": {
+   "label": "Lei nº 7.085, de 23 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA MINEOLA.",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9434",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07084": {
+   "label": "Lei nº 7.084, de 23 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA ALEGRIA DA CIDADE.",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9433",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07083": {
+   "label": "Lei nº 7.083, de 23 de novembro de 2023",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA DA ALEGRIA.",
+   "kind": "law",
+   "enacted": "2023-11-23",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9432",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07082": {
+   "label": "Lei nº 7.082, de 1 de novembro de 2023",
+   "title": "Denomina Centro Educacional nesta cidade e dá outras providências - Complexo Educacional Dom Augusto de Carvalho.",
+   "kind": "law",
+   "enacted": "2023-11-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9426",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-07119",
+   "short": "Lei 7119/2023",
+   "title": "Lei nº 7.119, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9466",
+   "first_law": "lei-2023-07119",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9466/lei_7119-2023__pl9695-2023_-_promulgada.pdf",
+     "sha256": "bee80564e1a769b32879b736f5e4ef05afd932e37262a9d29f53f17ebaf5513a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.119, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA MINEOLA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MINEOLA, a antiga Via Local 01, com início entre o Lote 01 da Quadra B e o Lote 01 da Quadra C, e o seu término entre o Lote 30 da Quadra I e a Área Verde 02, constantes no Residencial Nova York (Planta 518), localizado no bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.119, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07118",
+   "short": "Lei 7118/2023",
+   "title": "Lei nº 7.118, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9465",
+   "first_law": "lei-2023-07118",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9465/lei_7118-2023__pl9676-2023_-_promulgada.pdf",
+     "sha256": "4b1356f0f024e64dc77e811d668e63797ad1a2b0b99434c8538f11ef99fcd5e0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.118, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA VISEU.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA VISEU, a antiga Rua Projetada 17, com início entre o Lote 07 da Quadra P e o lote 06 da Quadra Q, e o seu término entre o Lote 04 da Quadra P e o Lote 01 da Quadra Q, constantes no Loteamento Reserva Portugal (Planta 521), localizado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.118, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07117",
+   "short": "Lei 7117/2023",
+   "title": "Lei nº 7.117, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9464",
+   "first_law": "lei-2023-07117",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9464/lei_7117-2023__pl9696-2023_-_promulgada.pdf",
+     "sha256": "845a5ff24c31980928fec82b942ef32d242d995b2f1f5e97e38e007551faa943",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.117, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA OLEAN.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA OLEAN, a antiga Via Principal 01, com início entre a lateral do Lote 01 da Quadra A e do Lote 32 da Quadra B, e o seu término entre a Área Verde 01 e o Lote 31 da Quadra I, constantes no Residencial Nova York (Planta 518), localizado no bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.117, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07116",
+   "short": "Lei 7116/2023",
+   "title": "Lei nº 7.116, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9463",
+   "first_law": "lei-2023-07116",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9463/lei_7116-2023__pl9680-2023_-_promulgada.pdf",
+     "sha256": "c115beb6d07705f0c70f569b8ceb51aaacc6b9a34d3578dbc3795bd76dee6b4d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.116, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - AVENIDA LISBOA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de AVENIDA LISBOA, a antiga Avenida Projetada 01, com início entre a lateral do Lote 14 da Quadra T no seu lado direito e o Lote 06 da Quadra M no seu lado esquerdo, e o seu término entre a Área para Equipamento Comunitário 02 e a Área Verde 01, constantes no Loteamento Reserva Portugal (Planta 521), localizado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.116, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07115",
+   "short": "Lei 7115/2023",
+   "title": "Lei nº 7.115, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9462",
+   "first_law": "lei-2023-07115",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9462/lei_7115-2023__pl9679-2023_-_promulgada.pdf",
+     "sha256": "e09cecfd30e70dca276959a738947574b1e2258ee1adc6945f017d7ab6291f60",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.115, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA BRAGANÇA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA BRAGANÇA, a antiga Rua Projetada 20, com início na lateral do Lote 04 da Quadra P, e o seu término entre o Lote 01 da Quadra N e a Área Verde 02, constantes no Loteamento Reserva Portugal (Planta 521), localizado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.115, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07114",
+   "short": "Lei 7114/2023",
+   "title": "Lei nº 7.114, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9461",
+   "first_law": "lei-2023-07114",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9461/lei_7114-2023__pl9678-2023_-_promulgada.pdf",
+     "sha256": "3a64e628346288c09d6aa8dd61ec24702028970619d9ef0892aa1af5f1f50068",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.114, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA VILA REAL.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA VILA REAL, a antiga Rua Projetada 19, com início entre o Lote 02 da Quadra O e o lote 03 da Quadra P, e o seu término entre o Lote 01 da Quadra P e o Lote 01 da Quadra P, constantes no Loteamento Reserva Portugal (Planta 521), localizado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.114, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07113",
+   "short": "Lei 7113/2023",
+   "title": "Lei nº 7.113, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9460",
+   "first_law": "lei-2023-07113",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9460/lei_7113-2023__pl9698-2023_-_promulgada.pdf",
+     "sha256": "8a75390681fe6a07d0b9e0540df140f519730d3ea104dc745073ecf532116111",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.113, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA TROY.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA TROY, a antiga Via Local 05, com início entre a Área Verde 01 e a lateral do Lote 24 da Quadra H, e o seu término entre a Área Verde 01 e a lateral do Lote 23 da Quadra H, constantes no Residencial Nova York (Planta 518), localizado no bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.113, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07112",
+   "short": "Lei 7112/2023",
+   "title": "Lei nº 7.112, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9459",
+   "first_law": "lei-2023-07112",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9459/lei_7112-2023__pl9677-2023_-_promulgada.pdf",
+     "sha256": "a1063fae01cae3bd77090be4640839a0d0d4120f428ffdf11c2efa53cf23afa9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.112, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA VILAR FORMOSO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA VILAR FORMOSO, a antiga Rua Projetada 18, constantes no Loteamento Reserva Portugal (Planta 521), localizada no bairro Universitário, nesta cidade de Caruaru-PE, georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e datum SIRGAS 2000), com início no ponto de Longitude (E) UTM 174035.57285331 m e Latitude (N) UTM 9085785.2085499 m (Meridiano Central= -33/// Fuso UTM= 25); e término no ponto de Longitude (E) UTM 174051.67780889 m e Latitude (N) UTM 9085843.9998922 m (Meridiano Central= -33/// Fuso UTM= 25).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.112, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07111",
+   "short": "Lei 7111/2023",
+   "title": "Lei nº 7.111, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9458",
+   "first_law": "lei-2023-07111",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9458/lei_7111-2023__pl9648-2023_-_promulgada.pdf",
+     "sha256": "c79edaf9be4651a96b10b19be8076389bd1974dd3a67bdc78e34149614b672a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.111, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina praça nesta cidade e dá outras providências - PRAÇA VALE DA BENÇÃO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de PRAÇA VALE DA BENÇÃO, a Área Verde 07, situada entre as Quadras 09 e 07, constantes no Loteamento Nossa Senhora de Fátima (Planta 350), localizado no bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.111, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07110",
+   "short": "Lei 7110/2023",
+   "title": "Lei nº 7.110, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9457",
+   "first_law": "lei-2023-07110",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9457/lei_7110-2023__pl9674-2023_-_promulgada.pdf",
+     "sha256": "b1bcc04cc7a29e497388caa36cb03cc691a57b2626ae00a574b66d366ffbaf91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.110, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA ESTREMOZ.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA ESTREMOZ, a antiga Rua Projetada 15, constantes no Loteamento Reserva Portugal (Planta 521), localizada no bairro Universitário, nesta cidade de Caruaru-PE, georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e datum SIRGAS 2000), com início no ponto de Longitude (E) UTM 174018.99001508 m e Latitude (N) UTM 9085642.2805067 m (Meridiano Central= -33/// Fuso UTM= 25); e término no ponto de Longitude (E) UTM 174028.47040875 m e Latitude (N) UTM 9085702.1297092 m (Meridiano Central= -33/// Fuso UTM= 25).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.110, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07109",
+   "short": "Lei 7109/2023",
+   "title": "Lei nº 7.109, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9456",
+   "first_law": "lei-2023-07109",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9456/lei_7109-2023__pl9675-2023_-_promulgada.pdf",
+     "sha256": "8b602e477785abcd44c09abafb491ccb9776aa61f5156f4b2b49527acbb0e7e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.109, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA ÉVORA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA ÉVORA, a antiga Rua Projetada 16, com início entre o Lote 13 da Quadra Q e o lote 08 da Quadra R, e o seu término entre o Lote 07 da Quadra Q e o Lote 01 da Quadra R, constantes no Loteamento Reserva Portugal (Planta 521), localizado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.109, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07108",
+   "short": "Lei 7108/2023",
+   "title": "Lei nº 7.108, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9455",
+   "first_law": "lei-2023-07108",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9455/lei_7108-2023__pl9614-2023_-_promulgada.pdf",
+     "sha256": "3d43798fc8c142bdd73566ff974ee252442d307a6f11684f1aefeeb785a477c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.108, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Dispõe sobre a garantia de acesso e permanência de ambos os pais ou responsáveis acompanhando pacientes crianças, no decorrer de consultas e internações nas unidades de saúde das redes pública e privada do Município de Caruaru-PE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurado o acompanhamento a pacientes crianças por ambos os pais ou responsáveis durante consultas e internações, nos hospitais e unidades de saúde das redes pública e privada do Município de Caruaru-PE.\nParágrafo único - Considera-se criança, para os efeitos desta Lei, a pessoa até 12 (doze) anos de idade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As unidades de saúde deverão proporcionar condições para a permanência de ambos os pais ou responsável durante o atendimento médico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A garantia prevista nesta Lei não se aplica aos casos em que tal prerrogativa colocar em risco a vida do paciente.\nParágrafo único - Nos casos em que as disposições desta Lei não forem atendidas, o médico responsável pelo atendimento deverá apresentar justificativa por escrito aos pais ou responsáveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.108, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07107",
+   "short": "Lei 7107/2023",
+   "title": "Lei nº 7.107, de 1 de dezembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9454",
+   "first_law": "lei-2023-07107",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9454/lei_7107-2023__pl9600-2023_-_promulgada.pdf",
+     "sha256": "868c5fd1caf6f86156a6532feaf6d169d90ea602dfe2a7813111e1673a0994d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.107, DE 1 DE DEZEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL MARIA SOCORRO BEZERRA CHAVES - DRA SOCORRO CHAVES.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL MARIA SOCORRO BEZERRA CHAVES - DRA SOCORRO CHAVES, o equipamento público, localizada no Sítio Cachoeira Sêca, Zona Rural desta cidade de Caruaru-PE, conforme o Decreto nº 101/2021 está georreferenciada através dos pontos V1 com coordenadas geográficas N:9.101.463,507, E: 828.203,887, deste segue por uma distância de 159,00m até o ponto V2 com coordenadas N:9.101.419,339, E:\n828.051,167, percorrendo uma distância de 107,52 m até o ponto V3 com coordenadas geográficas N:\n9.101.524,895, E: 828.071,606, seguindo por uma distância de 128,33 m até o ponto V4 com coordenadas geográficas N: 9.101.579,974, E: 828.187,518, finalizando com o ponto V1 após percorrer uma distância de 117,61 m. A angulação entre os segmentos que compõem o vértice do Rua Professor Lourival Vilanova, 118 - Universitário, Caruaru-PE CEP 55.016-745 | (81) 9 8384 3766 terreno V1 é de 98°8'23\", V2 é de 62°47'0\", para o ponto V3 o ângulo encontrado é de 126°27'20\", e para V4 a angulação será de 72°29'35.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira,1 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.107, de 1 de dezembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07106",
+   "short": "Lei 7106/2023",
+   "title": "Lei nº 7.106, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9453",
+   "first_law": "lei-2023-07106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9453/lei_7106-2023__pl9692-2023_-_promulgada.pdf",
+     "sha256": "67fa8b04148a81543b56448f1b20c1f46e0ce60f41eccf96d0734fb4ff6fa79b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.106, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA PÊSSEGO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA PÊSSEGO, a antiga Rua Projetada nº 19, com início entre a lateral do Lote 21 da Quadra X e a lateral do Lote 23 da Quadra Y e o seu término entre o Lote 2 da Quadra AF e o Lote 1 da Quadra AG, constantes no Loteamento Xique-Xique III (Planta 520), localizado no bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.106, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07105",
+   "short": "Lei 7105/2023",
+   "title": "Lei nº 7.105, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9452",
+   "first_law": "lei-2023-07105",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9452/lei_7105-2023__pl9691-2023_-_promulgada.pdf",
+     "sha256": "196e56d84cc0f07f6f80cb4ea580f7229daf7fccce9b4274a59e7c381e9d56c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.105, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA SAPOTI.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA SAPOTI, a antiga Rua Projetada nº 18, com início entre o Lote 21 da Quadra W e a lateral do Lote 24 da Quadra X e o seu término entre o Lote 1 da Quadra AE e o Lote 33 da Quadra AF, constantes no Loteamento Xique-Xique III (Planta 520), localizado no bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.105, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07104",
+   "short": "Lei 7104/2023",
+   "title": "Lei nº 7.104, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9451",
+   "first_law": "lei-2023-07104",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9451/lei_7104-2023__pl9673-2023_-_promulgada.pdf",
+     "sha256": "75a59654d5878d099edd68ec02dc035d3c10586eb46064fe612e520b5c88bc12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.104, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA VIDIGUEIRA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA VIDIGUEIRA, a antiga Rua Projetada 14, com início entre o Lote 18 da Quadra R e o lote 12 da Quadra S, e o seu término entre o Lote 09 da Quadra R e o Lote 02 da Quadra S, constantes no Loteamento Reserva Portugal (Planta 521), localizado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.104, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07103",
+   "short": "Lei 7103/2023",
+   "title": "Lei nº 7.103, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9450",
+   "first_law": "lei-2023-07103",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9450/lei_7103-2023__pl9672-2023_-_promulgada.pdf",
+     "sha256": "1f99514732862b40fc20c8be9192d5d9378d885cda204fbb1f01454ebb72e85e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.103, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA BEJA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA BEJA, a antiga Rua Projetada 13, com início entre o Lote 24 da Quadra S e o lote 13 da Quadra T, e o seu término entre o Lote 13 da Quadra S e o Lote 01 da Quadra T, constantes no Loteamento Reserva Portugal (Planta 521), localizado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.103, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07102",
+   "short": "Lei 7102/2023",
+   "title": "Lei nº 7.102, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9449",
+   "first_law": "lei-2023-07102",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9449/lei_7102-2023__pl9670-2023_-_promulgada.pdf",
+     "sha256": "d61090cd0e3273bb341fc14c52b6f285e9a54a9e35f7351d2df7f5aa75b01838",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.102, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - ALAMEDA TAVIRA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de ALAMEDA TAVIRA, a antiga Rua Projetada 11, com início entre a Área para Equipamento Comunitário 03 e a Área para Equipamento Comunitário 04, e o seu término entre o Lote 08 da Quadra L e o Lote 01 da Quadra M, constantes no Loteamento Reserva Portugal (Planta 521), localizado no bairro Universitário, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.102, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07101",
+   "short": "Lei 7101/2023",
+   "title": "Lei nº 7.101, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9448",
+   "first_law": "lei-2023-07101",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9448/lei_7101-2023__pl9530-2023_-_promulgada.pdf",
+     "sha256": "297c30c345f015929525c1d3a2726351bc2dbad8f9720cf562d2ad2525d1ac2b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.101, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA MARIA DAS DORES DE BRITO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MARIA DAS DORES DE BRITO, a artéria anteriormente conhecida como Rua Projetada nº 20, a qual tem início entre o Lote 18 da Quadra Y e o Lote 25 da Quadra Z, e o seu término entre o Lote 01 da Quadra Y e o Lote 48 da Quadra Z, constante no Loteamento Xique-Xique III(Planta 520), bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.101, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07100",
+   "short": "Lei 7100/2023",
+   "title": "Lei nº 7.100, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9447",
+   "first_law": "lei-2023-07100",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9447/lei_7100-2023__pl9527-2023_-_promulgada.pdf",
+     "sha256": "ffa85b099da843eb812802c18856822f973e7d1b10a60060542a6025386e094e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.100, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA JOSAEL BENJAMIM DE BARROS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA JOSAEL BENJAMIM DE BARROS, a artéria anteriormente conhecida como Rua Projetada nº 03, a qual tem início entre a Área Verde 06 e a lateral do Lote 25 da Quadra AC, e o seu término entre o Lote 21 da Quadra U e a Área Verde 04, constante no Loteamento Xique-Xique III(Planta 520), bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.100, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07097",
+   "short": "Lei 7097/2023",
+   "title": "Lei nº 7.097, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9444",
+   "first_law": "lei-2023-07097",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9444/lei_7097-2023__pl9454-2023_-_promulgada.pdf",
+     "sha256": "23e2b616eca274e4571eadbffecd0a99f2a759b5166dec4e1c181b19be892462",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.097, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Institui o dia 09 de fevereiro, como o dia da bombeira civil no município de Caruaru e dá outras providencias.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída o dia 09 de fevereiro, como o dia comemorativo da atividade profissional da bombeira civil, no município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O dia da Bombeira Civil passará a constar no calendário Oficial do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.097, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07096",
+   "short": "Lei 7096/2023",
+   "title": "Lei nº 7.096, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9443",
+   "first_law": "lei-2023-07096",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9443/lei_7096-2023__pl9453-2023_-_promulgada.pdf",
+     "sha256": "75420824086dc1d735ef0e2f709be6a76a222fb22f33e3cf949986b75f8903ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.096, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Institui o dia 12 de janeiro, como o dia do bombeiro civil no município de Caruaru e da outras providencias.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída o dia 12 de janeiro, como o dia comemorativo da atividade profissional de bombeiro civil, no município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O dia do bombeiro civil passará a constar no calendário Oficial do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.096, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07095",
+   "short": "Lei 7095/2023",
+   "title": "Lei nº 7.095, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9442",
+   "first_law": "lei-2023-07095",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9442/lei_7095-2023__pl9382-2022_-_promulgada.pdf",
+     "sha256": "913823f1941f10f5288f83051dda63b64a09a5edc10dfb6f09de3179ecedfcf2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.095, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Dispõe sobre a Instituição e inclusão no calendário oficial de eventos a \"Semana do Ambientalismo Consciente\", e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município de Caruaru, a semana do ambientalismo consciente.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A semana do ambientalismo consciente será realizada, anualmente, na semana que compreenda o dia 05 de junho, data comemorativa do dia do meio ambiente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A instituição da semana visa a conscientização sobre a importância dos temas poluição, reciclagem, separação e destinação do óleo de cozinha e outros temas relacionados ao cuidado do meio ambiente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A critério do Poder Executivo, serão organizadas atividades por entidades públicas e privadas, além de organizações sem fins lucrativos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.095, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07094",
+   "short": "Lei 7094/2023",
+   "title": "Lei nº 7.094, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9441",
+   "first_law": "lei-2023-07094",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9441/lei_7094-2023__pl9377-2022_-_promulgada.pdf",
+     "sha256": "eb6c9b0a4709cd8250b56d1810f6dcade0c3282806ff6d2f452764cc9f679a54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.094, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Dispõe sobre a Instituição e inclusão no calendário oficial de eventos do Município a Semana do Livro, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituída e incluída no calendário oficial de eventos do Município a Semana do Livro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A Semana do Livro acontecerá anualmente, na semana que abranger o dia 23 de abril (Dia Mundial do Livro).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° A Semana do Livro terá como objetivos:\nI - facilitar o acesso ao livro;\nII - estimular o hábito da leitura;\nIII - incentivar a produção literária e editorial;\nIV - estimular o uso do livro como instrumento de formação da cidadania, fonte de conhecimento e prazer;\nV - incentivar o uso do livro como instrumento de difusão de valores e de fomento à cultura da paz.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Com o fim de atingir os objetivos da Semana do Livro, e podendo continuar como ações permanentes, podem ser elaboradas:\nI - Feira do Livro Novo e Usado: feira aberta à comunidade que possibilitará aos cidadãos a comercialização, empréstimo ou leitura de livros usados no próprio local;\nII - Bibliotecas itinerantes: caminhões, ônibus ou qualquer meio de transporte terrestre com espaço suficiente para a alocação de livros em seu interior. As bibliotecas itinerantes circularão pelos bairros da cidade, abrangendo todo o Município;\nIII - Bibliotecas em terminais de ônibus: bibliotecas com a finalidade de possibilitar maior acesso a livros para pessoas que utilizam o transporte coletivo do Município regularmente.\nIV - incentivos à leitura no transporte coletivo: incentivar através de campanhas publicitárias que as pessoas leiam livros enquanto utilizam o transporte coletivo da cidade. As campanhas publicitárias poderão ser feitas nos ônibus, terminais e pontos de ônibus.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.094, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07093",
+   "short": "Lei 7093/2023",
+   "title": "Lei nº 7.093, de 29 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9440",
+   "first_law": "lei-2023-07093",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9440/lei_7093-2023__pl9369-2022_-_promulgada.pdf",
+     "sha256": "9a6c76b61568f2964b578009b2e73b9f745c35ad76782f0a7b3ac0d1ee4498f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.093, DE 29 DE NOVEMBRO DE 2023.\nPROMULGADA Institui o Dia municipal de Conscientização e combate à Mutilação Infantil, a ser realizado, anualmente, no dia 26 de setembro e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o \"Dia Municipal de conscientização e combate à mutilação infantil\" a ser realizado no dia 26 de setembro de cada ano.\nParágrafo Único. O dia municipal de conscientização e combate à mutilação infantil passa a compor o Calendário Oficial de Datas e Eventos do município de Caruaru\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante a data poderá a sociedade civil organizada, entidades Públicas e privadas e grupos organizados, através de ações, promover ações com os seguintes objetivos:\nI - Desenvolver debates sobre o tema.\nII - Alertar sobre o problema e estimular a busca pelo tratamento psicológico.\nIII - Realizar palestras no âmbito das escolas municipais a fim de conscientizar a população.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 29 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.093, de 29 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07090",
+   "short": "Lei 7090/2023",
+   "title": "Lei nº 7.090, de 23 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9439",
+   "first_law": "lei-2023-07090",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9439/lei_7090-2023__pl9690-2023_-_promulgada_1.pdf",
+     "sha256": "8daafac4358ca1ee97249028cd574c44b26b999a472627ed616287d1879c6705",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.090, DE 23 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA BURITI.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA BURITI, a antiga Rua Projetada nº 17, com início entre o Lote 20 da Quadra U e o Lote 18 da Quadra V e o seu término entre o Lote 1 da Quadra U e o Lote 31 da Quadra AD, constantes no Loteamento Xique-Xique III (Planta 520), localizado no bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.090, de 23 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07089",
+   "short": "Lei 7089/2023",
+   "title": "Lei nº 7.089, de 23 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9438",
+   "first_law": "lei-2023-07089",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9438/lei_7089-2023__pl9689-2023_-_promulgada_1.pdf",
+     "sha256": "2f4595e0e5dea7630173964bac9034504eb3bac5ca14e509fd474a60ba7a2216",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.089, DE 23 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA PHYSALIS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA PHYSALIS, a antiga Rua Projetada nº 14, com início entre o Lote 12 da Quadra K e o Lote 14 da Quadra L e o seu término entre a lateral do Lote 1 da Quadra K e o Lote 27 da Quadra L, constantes no Loteamento Xique-Xique III (Planta 520), localizado no bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.089, de 23 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07088",
+   "short": "Lei 7088/2023",
+   "title": "Lei nº 7.088, de 23 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9437",
+   "first_law": "lei-2023-07088",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9437/lei_7088-2023__pl9688-2023_-_promulgada_1.pdf",
+     "sha256": "5d484e52b9f5018a18bfb7421ecb77fcc14d9dcd597103a6ba362c7400658c74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.088, DE 23 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA MANGABA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MANGABA, antiga Rua Projetada nº 10, com início entre o Lote 14 da Quadra F e o Lote 12 da Quadra G e o seu término entre o Lote 1 da Quadra F e o Lote 26 da Quadra G , constantes no Loteamento Xique-Xique III (Planta 520), localizado no bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.088, de 23 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07087",
+   "short": "Lei 7087/2023",
+   "title": "Lei nº 7.087, de 23 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9436",
+   "first_law": "lei-2023-07087",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9436/lei_7087-2023__pl9687-2023_-_promulgada_1.pdf",
+     "sha256": "fa159211fe154b2a83f637d6c10599a91d4f1d4463f366327b9acee8eb7e3a6a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.087, DE 23 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA DAS TÂMARAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DAS TÂMARAS, antiga Rua Projetada nº 08, com início entre o Lote 13 da Quadra B e o Lote 19 da Quadra C e o seu término entre o Lote 1 da Quadra B e o Lote 36 da Quadra C , constantes no Loteamento Xique-Xique III (Planta 520), localizado no bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.087, de 23 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07086",
+   "short": "Lei 7086/2023",
+   "title": "Lei nº 7.086, de 23 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9435",
+   "first_law": "lei-2023-07086",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9435/lei_7086-2023__pl9686-2023_-_promulgada_1.pdf",
+     "sha256": "20ef0b2ae4a7bce21c2de1edddec364d62ce0b8489e36ad18e6f719858c88aa3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.086, DE 23 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA DOS TAMARINDOS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DOS TAMARINDOS, antiga Rua Projetada nº 05, com início entre o Lote 20 da Quadra N e o Lote 19 da Quadra O e o seu término entre o Lote 1 da Quadra N e o Lote 37 da Quadra O , constantes no Loteamento Xique-Xique III (Planta 520), localizado no bairro Andorinha, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.086, de 23 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07085",
+   "short": "Lei 7085/2023",
+   "title": "Lei nº 7.085, de 23 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9434",
+   "first_law": "lei-2023-07085",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9434/lei_7085-2023__pl9685-2023_-_promulgada_1.pdf",
+     "sha256": "5d48e2c74513922ed9132d6750f253e66b5a0dd014ee642ecea073c6e489429a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.085, DE 23 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA MINEOLA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MINEOLA, a antiga Via Local 01, com início entre o Lote 01 da Quadra B e o Lote 01 da Quadra C, e o seu término entre o Lote 30 da Quadra I e a Área Verde 02, constantes no Residencial Nova York (Planta 518), localizado no bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.085, de 23 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07084",
+   "short": "Lei 7084/2023",
+   "title": "Lei nº 7.084, de 23 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9433",
+   "first_law": "lei-2023-07084",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9433/lei_7084-2023__pl9684-2023_-_promulgada_1.pdf",
+     "sha256": "b26a5b863635c4cfb97edbb2987c92759c6ac324d01040309ce9569eb2b71275",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.084, DE 23 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA ALEGRIA DA CIDADE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA ALEGRIA DA CIDADE, a antiga Rua Alegria, constantes no Loteamento Parque Residencial João Barreto (Planta 302), localizada no bairro José Carlos de Oliveira, nesta cidade de Caruaru-PE, georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e datum SIRGAS 2000), com início no ponto de Longitude (E) UTM 829235.28513273 m e Latitude (N) UTM 9084758.9251588 m (Meridiano Central= -39/// Fuso UTM= 24); e término no ponto de Longitude (E) UTM 828931.23774271 m e Latitude (N) UTM 9084801.060359 m (Meridiano Central= -39/// Fuso UTM= 24).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.084, de 23 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07083",
+   "short": "Lei 7083/2023",
+   "title": "Lei nº 7.083, de 23 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9432",
+   "first_law": "lei-2023-07083",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-23",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9432/lei_7083-2023__pl9683-2023_-_promulgada_1.pdf",
+     "sha256": "c1b07c5e0c035637e4343c3c83c2d2886963cf43030c2226be0387795019bc33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.083, DE 23 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA DA ALEGRIA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DA ALEGRIA, a Rua de mesmo nome, sem nome anterior, localizada no bairro Riachão, nesta cidade de Caruaru-PE, georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e datum SIRGAS 2000), com início no ponto de Longitude (E) UTM 173559.17167851 m e Latitude (N) UTM 9083564.3084333 m (Meridiano Central= -33/// Fuso UTM= 25); e término no ponto de Longitude (E) UTM 173596.45848411 m e Latitude (N) UTM 9083443.9211815 m (Meridiano Central= -33/// Fuso UTM= 25).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 23 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.083, de 23 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07082",
+   "short": "Lei 7082/2023",
+   "title": "Lei nº 7.082, de 1 de novembro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9426",
+   "first_law": "lei-2023-07082",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9426/lei_7082-2023__pl9360-2022_-_promulgada.pdf",
+     "sha256": "4f6079af709544100fd78316ff47abdf91be280a397992f998c8c689fe313f5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.082, DE 1 DE NOVEMBRO DE 2023.\nPROMULGADA Denomina Centro Educacional nesta cidade e dá outras providências - Complexo Educacional Dom Augusto de Carvalho.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Complexo Educacional Dom Augusto de Carvalho, o prédio localizado na Avenida Cícero José Dutra, nº 602, inscrito no Cadastro Imobiliário Municipal sob nº 1028631, situado no Bairro Petrópolis, nesta cidade de Caruaru/PE, trata-se do local onde anteriormente funcionava a histórica FACULDADE DE FILOSOFIA, CIÊNCIAS E LETRAS DE CARUARU (FAFICA), localizado no Bairro Petrópolis, neste município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 1 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.082, de 1 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

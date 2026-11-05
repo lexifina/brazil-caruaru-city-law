@@ -1,0 +1,1349 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "27 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-06988": {
+   "label": "Lei nº 6.988, de 9 de março de 2023",
+   "title": "Altera dispositivo da Lei Municipal nº 5.377/2014, alterada pela Lei Municipal nº 5.535/2015.",
+   "kind": "law",
+   "enacted": "2023-03-09",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9198",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06986": {
+   "label": "Lei nº 6.986, de 9 de março de 2023",
+   "title": "Altera o Anexo Único da Lei Municipal nº 6.828/2022.",
+   "kind": "law",
+   "enacted": "2023-03-09",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9200",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-00106": {
+   "label": "Lei Complementar nº 106, de 9 de março de 2023",
+   "title": "Revoga dispositivo da Lei Complementar nº 044/2014.",
+   "kind": "law",
+   "enacted": "2023-03-09",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9199",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06973": {
+   "label": "Lei nº 6.973, de 16 de janeiro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA MARTINS DE SOUZA",
+   "kind": "law",
+   "enacted": "2023-01-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9175",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06972": {
+   "label": "Lei nº 6.972, de 16 de janeiro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA GERCINO VITALINO DOS SANTOS",
+   "kind": "law",
+   "enacted": "2023-01-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9174",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06971": {
+   "label": "Lei nº 6.971, de 16 de janeiro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA IDIO DA SILVA",
+   "kind": "law",
+   "enacted": "2023-01-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9173",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06970": {
+   "label": "Lei nº 6.970, de 16 de janeiro de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA JOSÉ CARLOS MACAÉ",
+   "kind": "law",
+   "enacted": "2023-01-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9172",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06969": {
+   "label": "Lei nº 6.969, de 16 de janeiro de 2023",
+   "title": "Denomina praça no Município de Caruaru e dá outras providências. - PRAÇA LINO CAMARÃO",
+   "kind": "law",
+   "enacted": "2023-01-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9171",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06968": {
+   "label": "Lei nº 6.968, de 16 de janeiro de 2023",
+   "title": "Denomina CMEI - Centro de Educação Infantil nesta cidade e dá outras providências. - CMEI IRMÃ ROSÁLIA.",
+   "kind": "law",
+   "enacted": "2023-01-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9170",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06967": {
+   "label": "Lei nº 6.967, de 6 de janeiro de 2023",
+   "title": "Denomina praça nesta cidade e dá outras providências - AV. CARLOS FERNANDES LEITE MACHADO.",
+   "kind": "law",
+   "enacted": "2023-01-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9169",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06966": {
+   "label": "Lei nº 6.966, de 6 de janeiro de 2023",
+   "title": "Denomina praça nesta cidade e dá outras providências - PRAÇA DR. ANTÔNIO FORTUNATO DE MENEZES.",
+   "kind": "law",
+   "enacted": "2023-01-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9168",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06965": {
+   "label": "Lei nº 6.965, de 6 de janeiro de 2023",
+   "title": "Denomina praça nesta cidade e dá outras providências - PRAÇA SEBASTIÃO BERNARDINO DA SILVA.",
+   "kind": "law",
+   "enacted": "2023-01-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9167",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06955": {
+   "label": "Lei nº 6.955, de 16 de dezembro de 2022",
+   "title": "Denomina artéria neste Município e dá outras providências - RUA SICÍLIA.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9137",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06954": {
+   "label": "Lei nº 6.954, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA NAPOLES.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9135",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06953": {
+   "label": "Lei nº 6.953, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA BAIXA VERDE.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9134",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06952": {
+   "label": "Lei nº 6.952, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DAS GRAÇAS.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9132",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06951": {
+   "label": "Lei nº 6.951, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA BELA VISTA.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9131",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06950": {
+   "label": "Lei nº 6.950, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DAS AMERICANAS.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9129",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06949": {
+   "label": "Lei nº 6.949, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA COMPOSITOR JOSÉ NILSON TÔRRES DA SILVA.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9127",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06948": {
+   "label": "Lei nº 6.948, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DO FUTURO.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9126",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06947": {
+   "label": "Lei nº 6.947, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DO PROGRESSO.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9125",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06946": {
+   "label": "Lei nº 6.946, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA PAULO ANTÔNIO QUINTINO DE SOUZA.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9123",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06945": {
+   "label": "Lei nº 6.945, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA COSMORAMA.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06944": {
+   "label": "Lei nº 6.944, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DAS PERNAMBUCANAS.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06943": {
+   "label": "Lei nº 6.943, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA CAXANGÁ.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9118",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06942": {
+   "label": "Lei nº 6.942, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DO ARRAIAL.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9145",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06941": {
+   "label": "Lei nº 6.941, de 16 de dezembro de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DO ESPINHEIRO.",
+   "kind": "law",
+   "enacted": "2022-12-16",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9144",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-06988",
+   "short": "Lei 6988/2023",
+   "title": "Lei nº 6.988, de 9 de março de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9198",
+   "first_law": "lei-2023-06988",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-09",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9198/lei_6988-2023_pl_9442-2023.pdf",
+     "sha256": "22daa12e0c04805d3fdb2779f525758b950380a13d3c28992f47de2715a58611",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.988, DE 9 DE MARÇO DE 2023.\nPROMULGADA Altera dispositivo da Lei Municipal nº 5.377/2014, alterada pela Lei Municipal nº 5.535/2015.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O artigo 4º da Lei Municipal nº 5.377, de 08 de janeiro de 2014, alterado pela Lei Municipal nº 5.535, de 07 de maio de 2015, passa a vigorar com a seguinte redação:\n\"Art. 4º - O valor máximo previsto para o auxílio-alimentação, individual, fica estabelecido em R$ 600,00 (seiscentos reais)\". (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 9 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.988, de 9 de março de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06986",
+   "short": "Lei 6986/2023",
+   "title": "Lei nº 6.986, de 9 de março de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9200",
+   "first_law": "lei-2023-06986",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-09",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9200/lei_6986-2023_pl_9444-2023.pdf",
+     "sha256": "0a9482c60035e934e5816d4c5a429fa30d7ab6ec97576dd44c0680c5f217ded5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.986, DE 9 DE MARÇO DE 2023.\nPROMULGADA Altera o Anexo Único da Lei Municipal nº 6.828/2022.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo Único da Lei Municipal nº 6.828, de 14 de maço de 2022, passa a vigorar com a seguinte redação:\nANEXO ÚNICO\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 9 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.986, de 9 de março de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-00106",
+   "short": "LC 106/2023",
+   "title": "Lei Complementar nº 106, de 9 de março de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9199",
+   "first_law": "lc-2023-00106",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-09",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9199/lei_complementar_106-2023_pl_134-2023.pdf",
+     "sha256": "19093833949e021e58831acc8b3ac0959d891accf884789c9d32b4ff9aa5ed94",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 106, DE 9 DE MARÇO DE 2023.\nPROMULGADA Revoga dispositivo da Lei Complementar nº 044/2014.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica revogado o §7º do art. 21 da Lei Complementar nº 044, de 08 de janeiro de 2014.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 9 de março de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 106, de 9 de março de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06973",
+   "short": "Lei 6973/2023",
+   "title": "Lei nº 6.973, de 16 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9175",
+   "first_law": "lei-2023-06973",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9175/lei_6973-2023_pl_9425-2022.pdf",
+     "sha256": "406f0785a1eae0553dff415451397e61cc78790ced07fa88060630439f2c8855",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.973, DE 16 DE JANEIRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA MARTINS DE SOUZA O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MARTINS DE SOUZA a atual VIA LOCAL 20, (popularmente conhecida como RUA MARTINS DE SOUZA, conforme Google Maps), a qual tem inicio entre a lateral do Lote 5 da Quadra 16 e a lateral do Lote 1 da Quadra 16a e o seu término entre o Lote A da Quadra 16 e o Lote B da Quadra 16a, constantes no loteamento NÚCLEO HABITACIONAL JOSÉ CARLOS DE OLIVEIRA (Planta 293), localizada no Bairro JOSÉ CARLOS DE OLIVEIRA, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Senhor Prefeito do Município de Caruaru, determinar ao órgão competente da Municipalidade, que proceda à confecção e posterior afixação da placa alusiva à denominação prevista no artigo anterior, bem como comunicar ao Correios, para o devido cadastramento no CEP - Código de Endereçamento Postal, à CELPE e à COMPESA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 16 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.973, de 16 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06972",
+   "short": "Lei 6972/2023",
+   "title": "Lei nº 6.972, de 16 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9174",
+   "first_law": "lei-2023-06972",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9174/lei_6972-2023_pl_9424-2022.pdf",
+     "sha256": "058cd0fe69ed4b203e9df82d90f617b83831007ae1a49727483696c968f6417b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.972, DE 16 DE JANEIRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA GERCINO VITALINO DOS SANTOS O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA GERCINO VITALINO DOS SANTOS a atual VIA LOCAL 31, (popularmente conhecida como RUA GERCINO VITALINO DOS SANTOS, conforme Google Maps), qual fica delimitada georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto V1 com Latitude (Y) 9084040.7825278 UTM m e Longitude (X) 830221.26728811 m (Meridiano Central: -39-UTM:\n24) e o ponto V2 de Latitude (Y) 9084228.9046587 UTM m e Longitude (X) 830231.50698603 UTM m (Meridiano Central: -39 - UTM: 24), constantes no loteamento NÚCLEO HABITACIONAL JOSÉ CARLOS DE OLIVEIRA (Planta 293), localizada no Bairro JOSÉ CARLOS DE OLIVEIRA, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Senhor Prefeito do Município de Caruaru, determinar ao órgão competente da Municipalidade, que proceda à confecção e posterior afixação da placa alusiva à denominação prevista no artigo anterior, bem como comunicar ao Correios, para o devido cadastramento no CEP - Código de Endereçamento Postal, à CELPE e à COMPESA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 16 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.972, de 16 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06971",
+   "short": "Lei 6971/2023",
+   "title": "Lei nº 6.971, de 16 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9173",
+   "first_law": "lei-2023-06971",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9173/lei_6971-2023_pl_9423-2022.pdf",
+     "sha256": "0d2ac1416bd67c665de6177ce55f7947059993d4099e37aff47aaed090b117d4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.971, DE 16 DE JANEIRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA IDIO DA SILVA O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA IDIO DA SILVA a atual VIA LOCAL 32, (popularmente conhecida como RUA IDIO DA SILVA, conforme Google Maps), a qual tem o seu início entre a Igreja Congregacional Vale da Benção e a lateral do Lote 05 da Quadra 37 e seu término entre a Igreja Congregacional Vale da Benção e a lateral do Lote 26 da Quadra 37, constantes no loteamento NÚCLEO HABITACIONAL JOSÉ CARLOS DE OLIVEIRA (Planta 293),localizada no Bairro JOSÉ CARLOS DE OLIVEIRA, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Senhor Prefeito do Município de Caruaru, determinar ao órgão competente da Municipalidade, que proceda à confecção e posterior afixação da placa alusiva à denominação prevista no artigo anterior, bem como comunicar ao Correios, para o devido cadastramento no CEP - Código de Endereçamento Postal, à CELPE e à COMPESA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 16 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.971, de 16 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06970",
+   "short": "Lei 6970/2023",
+   "title": "Lei nº 6.970, de 16 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9172",
+   "first_law": "lei-2023-06970",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9172/lei_6970-2023_pl_9422-2022.pdf",
+     "sha256": "4764a657d2b4af2bf9907e314038cfe6751f86ac2562e54d2ca63a3dc7109a86",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.970, DE 16 DE JANEIRO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA JOSÉ CARLOS MACAÉ O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA JOSÉ CARLOS MACAÉ a atual VIA DE CONTORNO 07, (popularmente conhecida como RUA JOSÉ CARLOS MACAÉ, conforme Google Maps), a qual fica delimitada georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto V1 com Latitude (Y) 9084032.6263493 UTM m e Longitude (X) 830275.24100185 m (Meridiano Central: -39- UTM: 24) e o ponto V2 de Latitude(Y) 9084232.8067407 UTM m e Longitude (X) 830242.56402484 UTM m (Meridiano Central:-39 - UTM: 24), constantes no loteamento NÚCLEO HABITACIONAL JOSÉ CARLOS DE OLIVEIRA (Planta 293), localizada no Bairro JOSÉ CARLOS DE OLIVEIRA, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Senhor Prefeito do Município de Caruaru, determinar ao órgão competente da Municipalidade, que proceda à confecção e posterior afixação da placa alusiva à denominação prevista no artigo anterior, bem como comunicar ao Correios, para o devido cadastramento no CEP - Código de Endereçamento Postal, à CELPE e à COMPESA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 16 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.970, de 16 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06969",
+   "short": "Lei 6969/2023",
+   "title": "Lei nº 6.969, de 16 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9171",
+   "first_law": "lei-2023-06969",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9171/lei_6969-2023_pl_9282-2022.pdf",
+     "sha256": "e70713ac94bfb949ab89024f5a5772da22794d71483f06cba051242203f3f7bb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.969, DE 16 DE JANEIRO DE 2023.\nPROMULGADA Denomina praça no Município de Caruaru e dá outras providências. - PRAÇA LINO CAMARÃO O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de PRAÇA LINO CAMARÃO, localizada na Rua Martins Afonso, defronte ao Centro de Saúde Ana Rodrigues, no Bairro São Francisco, nesta cidade. Sendo delimitada de forma georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto V1 com Latitude (Y) 9082327.3295417UTM m e Longitude (X) 171873.56646099 m (Meridiano Central: -33- UTM: 25); ponto V2 de Latitude (Y) 9082336.1522432 UTM m e Longitude (X) 171869.08948134 UTM m (Meridiano Central:-33 - UTM: 25) e ponto V3 de Latitude (Y) 9082313.8059279 UTM m e Longitude(X)171841.68974206 UTM m (Meridiano Central: -33 - UTM: 25).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 16 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.969, de 16 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06968",
+   "short": "Lei 6968/2023",
+   "title": "Lei nº 6.968, de 16 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9170",
+   "first_law": "lei-2023-06968",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9170/lei_6968-2023_pl_8365-2019.pdf",
+     "sha256": "ad18badea461c34c132f6c26429329fb683d43407ab438beaa9cdb2b67a6c001",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.968, DE 16 DE JANEIRO DE 2023.\nPROMULGADA Denomina CMEI - Centro de Educação Infantil nesta cidade e dá outras providências.\n- CMEI IRMÃ ROSÁLIA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de CMEI Irmã Rosália, o Centro Municipal de Educação Infantil, localizado na Avenida Barbosa Maciel, no espaço destinado ao Equipamento Público, no Loteamento Nova Caruaru (Planta 17), bairro Nova Caruaru, nesta cidade de Caruaru- PE, a qual fica delimitada, conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), dentre os pontos P1: com Longitude (X) UTM 171648.28199124 e Latitude (Y) UTM 9085609.1119549 (Meridiano Central= -33/// Fuso UTM= 25); P2: com Longitude (X) UTM 171652.23743888 e Latitude (Y) UTM 9085670.0285527 (Meridiano Central= -33/// Fuso UTM= 25); P3: com Longitude (X) UTM 171688.01298123 e Latitude (Y) UTM 9085604.9810055 (Meridiano Central= -33/// Fuso UTM= 25) e P4: com Longitude (X) UTM 171691.96020084 e Latitude (Y) UTM 9085667.0045545 (Meridiano Central= - 33/// Fuso UTM= 25).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 16 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.968, de 16 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06967",
+   "short": "Lei 6967/2023",
+   "title": "Lei nº 6.967, de 6 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9169",
+   "first_law": "lei-2023-06967",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9169/lei_6967-2023_pl_9374-2022.pdf",
+     "sha256": "89076df2720526c3f34609dac4aa61096b46d8774bb6784e3360f08efa3f9709",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.967, DE 06 DE JANEIRO DE 2023.\nPROMULGADA Denomina praça nesta cidade e dá outras providências - AV. CARLOS FERNANDES LEITE MACHADO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada de AV. CARLOS FERNANDES LEITE MACHADO, a avenida popularmente conhecida pelo nome de RUA ELEUTÉRIO BEZERRA, a qual tem início na localização georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000) com início no ponto de Latitude (Y) 9080728.6059853 e Longitude (X) 173032.32819868 (Meridiano Central: -33 - UTM: 25), e término no ponto de Latitude (Y) 9081157.1937674 e Longitude (X) 171211.37662584 (Meridiano Central: - 33 - UTM: 25), margeada pelos loteamentos CIDADE ALTA, VILA POPULAR DE CARUARU e ENCANTO DA SERRA, situado no bairro Cidade Alta, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 06 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.967, de 6 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06966",
+   "short": "Lei 6966/2023",
+   "title": "Lei nº 6.966, de 6 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9168",
+   "first_law": "lei-2023-06966",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9168/lei_6966-2023_pl_9378-2022.pdf",
+     "sha256": "fd365c05f5da6437a4d9bdf7715034db810a31ed1161dc8d4148410310bc1ed8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.966, DE 06 DE JANEIRO DE 2023.\nPROMULGADA Denomina praça nesta cidade e dá outras providências - PRAÇA DR.\nANTÔNIO FORTUNATO DE MENEZES.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada como PRAÇA DR. ANTÔNIO FORTUNATO DE MENEZES a área verde localizada no Loteamento Altair Nunes Porto - 4ª Etapa, delimitada pelas Ruas Aspicueta Navarro, Rua Júlio Pires Ferreira, Rua Pascoal Leme, e o Riacho do Salgado, no Bairro Maurício de Nassau, nesta cidade de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 06 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.966, de 6 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06965",
+   "short": "Lei 6965/2023",
+   "title": "Lei nº 6.965, de 6 de janeiro de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9167",
+   "first_law": "lei-2023-06965",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9167/lei_6965-2023_pl_9379-2022.pdf",
+     "sha256": "2ce1b5f8447f7a5f5152cf6f3832d94d9df6a53184c19f5c0df7465ee42c6971",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.965, DE 06 DE JANEIRO DE 2023.\nPROMULGADA Denomina praça nesta cidade e dá outras providências - PRAÇA SEBASTIÃO BERNARDINO DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de PRAÇA SEBASTIÃO BERNARDINO DA SILVA a área atualmente designada como \"Praça 02\" no loteamento Parque Residencial Maurício de Nassau, no Bairro Universitário, nesta cidade de Caruaru-PE, a qual fica delimitada pelas artérias: Avenida Paulo Santos, Rua Manoel Francisco da Silva e Avenida José Carlos de Oliveira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 06 de janeiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.965, de 6 de janeiro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06955",
+   "short": "Lei 6955/2022",
+   "title": "Lei nº 6.955, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9137",
+   "first_law": "lei-2022-06955",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9137/lei_6955-2022_-_pl_9353-2022.pdf",
+     "sha256": "bd93ae413b535267d3877da5f3a4f63c30b1d3f75c8565e44d54dfd1f6706527",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.955, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria neste Município e dá outras providências - RUA SICÍLIA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Fica denominada de RUA SICÍLIA a Rua Projetada Nº 64, localizada no Empreendimento Viana & Moura Xique-Xique II, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda com a sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.955, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06954",
+   "short": "Lei 6954/2022",
+   "title": "Lei nº 6.954, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9135",
+   "first_law": "lei-2022-06954",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9135/lei_6954-2022_-_pl_9352-2022.pdf",
+     "sha256": "99461a31b8814763419366f54c333a9da281d1b36fd91958178e172d51b691df",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.954, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA NAPOLES.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA NAPOLES a antiga Rua Projetada nº 59, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entre quadra CH, lote 04, e a Área Verde 12, e terminando entre as quadras AR, lote 1, e a Áreas Verde 13.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.954, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06953",
+   "short": "Lei 6953/2022",
+   "title": "Lei nº 6.953, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9134",
+   "first_law": "lei-2022-06953",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9134/lei_6953-2022_-_pl_9351-2022.pdf",
+     "sha256": "2c745dfa9ef69cbb5ca2365ec55c0494ea0234e071417a995db09a91b2b52434",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.953, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA BAIXA VERDE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA BAIXA VERDE a antiga Rua Projetada nº 47, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entres as quadras CK, lote 15, e CJ, lote 19, e terminando entre as quadras CK, lote 4, e CJ, lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.953, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06952",
+   "short": "Lei 6952/2022",
+   "title": "Lei nº 6.952, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9132",
+   "first_law": "lei-2022-06952",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9132/lei_6952-2022_-_pl_9350-2022.pdf",
+     "sha256": "e49865b7fa99f3724f27081dedd1f0177bc981962d93c1d989ff04c3f3e0b4af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.952, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DAS GRAÇAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA DAS GRAÇAS a antiga Rua Projetada nº 46, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entres as quadras CJ, lote 16, e CH, lote 20, e terminando entre as quadras CJ, lote 4, e CH, lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.952, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06951",
+   "short": "Lei 6951/2022",
+   "title": "Lei nº 6.951, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9131",
+   "first_law": "lei-2022-06951",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9131/lei_6951-2022_-_pl_9349-2022.pdf",
+     "sha256": "4b1eb3958b1f3f4c7278486429348bbe361e65dd20bafaa7815a38b36e189ef1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.951, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA BELA VISTA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA BELA VISTA a antiga Rua Projetada nº 44, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entres as quadras CF, lote 20, e CE, lote 25, e terminando entre as quadras CF, lote 4, e CE, lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.951, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06950",
+   "short": "Lei 6950/2022",
+   "title": "Lei nº 6.950, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9129",
+   "first_law": "lei-2022-06950",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9129/lei_6950-2022_-_pl_9348-2022.pdf",
+     "sha256": "163314cd67ccd00008cfd31e6b7323c0ab968208e029c91a83f0b02f4d5d4e5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.950, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DAS AMERICANAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA DAS AMERICANAS a antiga Rua Projetada nº 39, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entres as quadras CE, lote 22, e CC, lote 27, e terminando entre as quadras CE, lote 4, e CC, lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.950, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06949",
+   "short": "Lei 6949/2022",
+   "title": "Lei nº 6.949, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9127",
+   "first_law": "lei-2022-06949",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9127/lei_6949-2022_-_pl_9336-2022.pdf",
+     "sha256": "3944e830f2896653e0586294f7921a5d337ad415e803ec9a3083446f7ef14614",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.949, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA COMPOSITOR JOSÉ NILSON TÔRRES DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA COMPOSITOR JOSÉ NILSON TÔRRES DA SILVA a antiga Rua 29, localizada no Loteamento Cidade Jardim, bairro Cidade Jardim, nesta cidade de Caruaru-PE, iniciando entres as quadras CK, lote 12, e CG, lote 10, e terminando entre as quadras CI, lote 1, e CE, lote 18.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.949, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06948",
+   "short": "Lei 6948/2022",
+   "title": "Lei nº 6.948, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9126",
+   "first_law": "lei-2022-06948",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9126/lei_6948-2022_-_pl_9332-2022.pdf",
+     "sha256": "07ca3940a69f5b7435826472dedb7456c7199589fb4f6a5d89086cce09c2cc55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.948, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DO FUTURO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA DO FUTURO a antiga Rua Projetada nº 36, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entres as quadras BZ, lote 27, e BW, lote 29, e terminando entre as quadras BZ, lote 4, e BW, lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.948, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06947",
+   "short": "Lei 6947/2022",
+   "title": "Lei nº 6.947, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9125",
+   "first_law": "lei-2022-06947",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9125/lei_6947-2022_-_pl_9331-2022.pdf",
+     "sha256": "a97e4516f9a61e7334b760052d8b4b678fb8443532bf4a184c9445bb50a9ac75",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.947, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DO PROGRESSO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA DO PROGRESSO a antiga Rua Projetada nº 37, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entres as quadras CA, lote 26, e BZ, lote 30, e terminando entre as quadras CA, lote 4, e BZ, lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.947, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06946",
+   "short": "Lei 6946/2022",
+   "title": "Lei nº 6.946, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9123",
+   "first_law": "lei-2022-06946",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9123/lei_6946-2022_-_pl_9327-2022.pdf",
+     "sha256": "add6b1d70c2ea21436b9fee63f2167aa763eae38201e71dc1e24896f6ba13c24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.946, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA PAULO ANTÔNIO QUINTINO DE SOUZA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA PAULO ANTÔNIO QUINTINO DE SOUZA a antiga Rua Cinco, localizada no Loteamento Maurício de Nassau, bairro Universitário, nesta cidade de Caruaru-PE, iniciando entre a Praça 01 e a quadra F1, lote 1, e terminando entre a Praça 01 e quadra F1, lote 3.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.946, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06945",
+   "short": "Lei 6945/2022",
+   "title": "Lei nº 6.945, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9122",
+   "first_law": "lei-2022-06945",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9122/lei_6945-2022_-_pl_9325-2022.pdf",
+     "sha256": "6ba818ec2ed9e262bbc48bd6f8d0772c43e80ac4f1e2ad1a974f6ade17aecede",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.945, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA COSMORAMA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA COSMORAMA a antiga Rua Projetada nº 24, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entre a Área Verde 13 e a quadra AR, lote 11, e terminando na Área Verde 13 e quadra AR, lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.945, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06944",
+   "short": "Lei 6944/2022",
+   "title": "Lei nº 6.944, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9120",
+   "first_law": "lei-2022-06944",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9120/lei_6944-2022_-_pl_9320-2022.pdf",
+     "sha256": "5b59a6cccb686dd67c47623049a3d6fde4ad970640ffd3f145e7ec3d8967705e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.944, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DAS PERNAMBUCANAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA DAS PERNAMBUCANAS a antiga Rua Projetada nº 23, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entre as quadras AR, lote 9 e AQ, lote 15, e terminando nas quadras AR, lote 4 e AQ lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.944, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06943",
+   "short": "Lei 6943/2022",
+   "title": "Lei nº 6.943, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9118",
+   "first_law": "lei-2022-06943",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9118/lei_6943-2022_-_pl_9319-2022.pdf",
+     "sha256": "aad973525edd7ce8cb6afd7428b430a27ae9dd3c5ed507c3b644624fa79839fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.943, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA CAXANGÁ.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA CAXANGÁ a antiga Rua Projetada nº 21, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entre as quadras AP, lote 13 e AO, lote 18, e terminando nas quadras AP, lote 4 e AO lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.943, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06942",
+   "short": "Lei 6942/2022",
+   "title": "Lei nº 6.942, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9145",
+   "first_law": "lei-2022-06942",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9145/lei_6942-2022_-_pl_9318-2022.pdf",
+     "sha256": "f337b51e6ec57b6fa22868ddc387779fad60911463e7ac80f206130a34e2b7f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.942, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DO ARRAIAL.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA DO ARRAIAL a antiga Rua Projetada nº 22, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entre as quadras AQ, lote 12 e AP, lote 16, e terminando nas quadras AQ, lote 4 e AP lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.942, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06941",
+   "short": "Lei 6941/2022",
+   "title": "Lei nº 6.941, de 16 de dezembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9144",
+   "first_law": "lei-2022-06941",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-16",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9144/lei_6941-2022_-_pl_9314-2022.pdf",
+     "sha256": "e86cdc0a5e41055725622904f80b7b32c957cbdd0f8be0a4b39a66e24231d52c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.941, DE 16 DE DEZEMBRO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DO ESPINHEIRO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA DO ESPINHEIRO a antiga Rua Projetada nº 20, localizada no Empreendimento Viana & Moura Xique-Xique II, bairro Andorinha, nesta cidade de Caruaru-PE, iniciando entre as quadras AO, lote 15 e AN, lote 20, e terminando nas quadras AO, lote 4 e AN lote 1.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 16 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.941, de 16 de dezembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

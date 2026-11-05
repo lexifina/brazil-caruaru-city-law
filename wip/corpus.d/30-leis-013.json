@@ -1,0 +1,1532 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "29 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-07032": {
+   "label": "Lei nº 7.032, de 6 de junho de 2023",
+   "title": "Denomina artéria no Bairro Nova Caruaru e dá outras providências - RUA DOUTOR PEDRO DA SILVA.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9307",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07031": {
+   "label": "Lei nº 7.031, de 6 de junho de 2023",
+   "title": "Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Rua das Sakuras e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9306",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07030": {
+   "label": "Lei nº 7.030, de 6 de junho de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA DAS MOÇAS.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9305",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07029": {
+   "label": "Lei nº 7.029, de 6 de junho de 2023",
+   "title": "Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Rua das Oliveiras e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9304",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07028": {
+   "label": "Lei nº 7.028, de 6 de junho de 2023",
+   "title": "Denomina artéria no Bairro Kennedy e dá outras providências - RUA NOVA ESPERANÇA.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9311",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07027": {
+   "label": "Lei nº 7.027, de 6 de junho de 2023",
+   "title": "Torna de Utilidade Pública o Núcleo de Apoio a Vida de Caruaru - NAVIC, no Município de Caruaru, Estado de Pernambuco, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9310",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07026": {
+   "label": "Lei nº 7.026, de 6 de junho de 2023",
+   "title": "Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Avenida Flora do Brasil e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9309",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07025": {
+   "label": "Lei nº 7.025, de 6 de junho de 2023",
+   "title": "Dispõe sobre Reserva de Vagas para as Pessoas Negras de 08% (oito por cento) das vagas oferecidas nos concursos públicos no âmbito da administração pública municipal de caruaru e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9308",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07024": {
+   "label": "Lei nº 7.024, de 6 de junho de 2023",
+   "title": "Denomina artéria no Bairro Centenário e dá outras providências - RUA VIGÁRIO ANTÔNIO JORGE.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9303",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07023": {
+   "label": "Lei nº 7.023, de 6 de junho de 2023",
+   "title": "Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Rua Tsubaki e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9302",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07022": {
+   "label": "Lei nº 7.022, de 6 de junho de 2023",
+   "title": "Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Rua Suji e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-06",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9300",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07021": {
+   "label": "Lei nº 7.021, de 2 de junho de 2023",
+   "title": "Institui a \"Semana Municipal da Dignidade Menstrual\" no âmbito do Município de Caruaru, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-02",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9299",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07020": {
+   "label": "Lei nº 7.020, de 2 de junho de 2023",
+   "title": "Institui a semana do meio ambiente e da outras providencias.",
+   "kind": "law",
+   "enacted": "2023-06-02",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9298",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07019": {
+   "label": "Lei nº 7.019, de 2 de junho de 2023",
+   "title": "Institui no Calendário Oficial de Eventos do Município de Caruaru a \"Semana Municipal de Incentivo à Doação de Cabelos para Pessoas em Tratamento de Câncer\".",
+   "kind": "law",
+   "enacted": "2023-06-02",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9297",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07018": {
+   "label": "Lei nº 7.018, de 2 de junho de 2023",
+   "title": "Institui, no Calendário Oficial de Eventos do município de Caruaru, o Dia Municipal de Profissional da Imprensa Esportiva, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-02",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9296",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07017": {
+   "label": "Lei nº 7.017, de 26 de maio de 2023",
+   "title": "Institui o Dia Municipal do Parque Natural Professor João Vasconcelos Sobrinho.",
+   "kind": "law",
+   "enacted": "2023-05-26",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9289",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07016": {
+   "label": "Lei nº 7.016, de 26 de maio de 2023",
+   "title": "Cria o Cicloturismo na programação turística do Município de Caruaru, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-26",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9288",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07013": {
+   "label": "Lei nº 7.013, de 17 de maio de 2023",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA VEREADOR ALECRIM.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9266",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07012": {
+   "label": "Lei nº 7.012, de 17 de maio de 2023",
+   "title": "Denomina praça nesta cidade e dá outras providências - PRAÇA JARDIM DO ÉDEN.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9261",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07011": {
+   "label": "Lei nº 7.011, de 17 de maio de 2023",
+   "title": "Institui o mês \"Junho Branco\", dedicado à ações e campanhas de prevenção e conscientização sobre o uso de drogas.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9260",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07009": {
+   "label": "Lei nº 7.009, de 17 de maio de 2023",
+   "title": "Dispõe sobre o \"Portal da Transparência da Qualidade do Ensino das Escolas Públicas da Rede Municipal de Caruaru\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9267",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07008": {
+   "label": "Lei nº 7.008, de 17 de maio de 2023",
+   "title": "Institui a Campanha de Conscientização da Amputação, denominada \"Abril Laranja\", mês da prevenção da perda de membros, no município de Caruaru.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9265",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07007": {
+   "label": "Lei nº 7.007, de 17 de maio de 2023",
+   "title": "Institui a Semana Municipal de Conscientização, Prevenção e Combate a Prática de Queimadas Urbanas e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9264",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07006": {
+   "label": "Lei nº 7.006, de 17 de maio de 2023",
+   "title": "Institui o Dia municipal do bumba meu boi no Município de Caruaru, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9263",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07005": {
+   "label": "Lei nº 7.005, de 17 de maio de 2023",
+   "title": "Institui no âmbito do município de Caruaru a \"Semana da Mobilidade Humana\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-17",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9262",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07003": {
+   "label": "Lei nº 7.003, de 9 de maio de 2023",
+   "title": "Regulamenta os limites do Bairro Nova Caruaru - Integração do loteamento Oásis Home Park.",
+   "kind": "law",
+   "enacted": "2023-05-09",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9255",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07002": {
+   "label": "Lei nº 7.002, de 9 de maio de 2023",
+   "title": "Dispõe sobre a proibição de contratação de condenados pela Lei Federal n° 11.340/06 - Lei Maria da Penha, por parte do Poder Público Municipal, bem como impede a nomeação e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-09",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9254",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-07001": {
+   "label": "Lei nº 7.001, de 8 de maio de 2023",
+   "title": "Institui a obrigatoriedade de sessão de cinema especial adaptada para pessoas com transtorno do espectro autista e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-05-08",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9250",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06997": {
+   "label": "Lei nº 6.997, de 26 de abril de 2023",
+   "title": "Institui a data 31 de maio como DIA MUNICIPAL DE FREI DAMIÃO, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-04-26",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-07032",
+   "short": "Lei 7032/2023",
+   "title": "Lei nº 7.032, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9307",
+   "first_law": "lei-2023-07032",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9307/lei_7032-2023_pl_9523-2023.pdf",
+     "sha256": "f2f04356f4e4d6f230ac996f7cd7ce0464dc4d2cae356ff957dc4067e133fdac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.032, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria no Bairro Nova Caruaru e dá outras providências - RUA DOUTOR PEDRO DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DOUTOR PEDRO DA SILVA, a artéria que tem seu início entre o Lote 2 da Quadra C e o Lote 1 da Quadra D e seu término entre o Lote 16 da Quadra C e o Lote 15 da Quadra D, constantes no loteamento PLANALTO OLÍMPICO (Planta 144), localizada no Bairro NOVA CARUARU, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.032, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07031",
+   "short": "Lei 7031/2023",
+   "title": "Lei nº 7.031, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9306",
+   "first_law": "lei-2023-07031",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9306/lei_7031-2023_pl_9522-2023.pdf",
+     "sha256": "54ccea06043411e3c2df944dc0eb9fc2f7bc0cdad20ce53bf65fd666d11e0992",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.031, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Rua das Sakuras e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua das Sakuras, a antiga Rua Projetada 06, localizada no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, nesta cidade de Caruaru-PE, iniciando e terminando em toda sua extensão ao longo do Lote Único da Quadra 05 de um lado e do Lote Único da Quadra 06 do outro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.031, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07030",
+   "short": "Lei 7030/2023",
+   "title": "Lei nº 7.030, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9305",
+   "first_law": "lei-2023-07030",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9305/lei_7030-2023_pl_9521-2023.pdf",
+     "sha256": "ea552fca09f62d6246d0fa935bf0fb718d9fde284d6577ea0e67a9e52adf37a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.030, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA DAS MOÇAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada de RUA DAS MOÇAS, a artéria já conhecida por essa mesma denominação, localizada no bairro Rendeiras, nesta cidade de Caruaru-PE, iniciando, conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), no ponto de Longitude (E) UTM 177194.15570219m e Latitude (N) UTM 9083346.6085806m (Meridiano Central= -33/// Fuso UTM= 25), e terminando no ponto de Longitude (E) UTM 177200.73152685m e Latitude (N) UTM 9083501.6352833m (Meridiano Central= -33/// Fuso UTM= 25).\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.030, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07029",
+   "short": "Lei 7029/2023",
+   "title": "Lei nº 7.029, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9304",
+   "first_law": "lei-2023-07029",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9304/lei_7029-2023_pl_9520-2023.pdf",
+     "sha256": "1d22b60f52195efa666b378ffc5774b6ea3b7dc484baf0034138a00389f732c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.029, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Rua das Oliveiras e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua das Oliveiras, a antiga Rua Projetada 27, localizada no lado par do Empreendimento Neusa Garcia, bairro Luiz Gonzaga, nesta cidade de Caruaru-PE, iniciando na lateral do Lote Único da Quadra 01, passando pela lateral do Lote Único da Quadra 02, do Lote Único da Quadra 03, do Lote Único da Quadra 04, do Lote Único da Quadra 05, do Lote Único da Quadra 06, do Lote Único da Quadra 07, do Lote Único da Quadra 08, do Lote Único da Quadra 09, do Lote Único da Quadra 10, do Lote Único da Quadra 11, do Lote Único da Quadra 12, passando em toda a sua extensão ao longo do Equipamento Comunitário 02, do Equipamento Comunitário 01, da Área Destinada a E.T.E, e terminando em toda sua extensão ao longo da da Área Verde 08.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.029, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07028",
+   "short": "Lei 7028/2023",
+   "title": "Lei nº 7.028, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9311",
+   "first_law": "lei-2023-07028",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9311/lei_7028-2023_pl_9518-2023.pdf",
+     "sha256": "ccc63d697f0597aa552e858f1fae45d347348131b457c82cc1c576c0760f51ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.028, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria no Bairro Kennedy e dá outras providências - RUA NOVA ESPERANÇA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA NOVA ESPERANÇA, a rua localizada no Bairro Kennedy, nesta cidade de Caruaru-PE, georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), com início no ponto de Longitude (E) UTM 829836.95458336m e Latitude (N) UTM 9082649.8992522m (Meridiano Central= -39/// Fuso UTM= 24), e término no ponto de Longitude (E) UTM 829819.92123804m e Latitude (N) UTM 9082730.8424413m (Meridiano Central= -39/// Fuso UTM= 24):\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.028, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07027",
+   "short": "Lei 7027/2023",
+   "title": "Lei nº 7.027, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9310",
+   "first_law": "lei-2023-07027",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9310/lei_7027-2023_pl_9445-2023.pdf",
+     "sha256": "82dc548f52f419ce71121c82e974c45fa1bfa4b85cc5ac4aa1c9c675bc586e19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.027, DE 6 DE JUNHO DE 2023.\nPROMULGADA Torna de Utilidade Pública o Núcleo de Apoio a Vida de Caruaru - NAVIC, no Município de Caruaru, Estado de Pernambuco, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido de Utilidade Publica, nos termos da Lei n° 1.804/2018, o Núcleo de Apoio à Vida de Caruaru - NAVIC, com sede localizada na Av. Agamenon Magalhães, 1036, 1º andar, bairro Maurício de Nassau, no município de Caruaru, Estado de Pernambuco.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.027, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07026",
+   "short": "Lei 7026/2023",
+   "title": "Lei nº 7.026, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9309",
+   "first_law": "lei-2023-07026",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9309/lei_7026-2023_pl_9519-2023.pdf",
+     "sha256": "f0625e9780a8094c966d7dd499088e1186a45f14ce19d467f4f6ad7a5c8dfeb8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.026, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Avenida Flora do Brasil e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Avenida Flora do Brasil, a antiga Avenida Projetada 01, localizada no lado ímpar do Empreendimento Neusa Garcia, bairro Luiz Gonzaga, nesta cidade de Caruaru-PE, iniciando na lateral do Lote Único da Quadra 01, passando pela lateral do Lote Único da Quadra 02, do Lote Único da Quadra 03, do Lote Único da Quadra 04, do Lote Único da Quadra 05, do Lote Único da Quadra 06, do Lote Único da Quadra 07, do Lote Único da Quadra 08, do Lote Único da Quadra 09, do Lote Único da Quadra 10, do Lote Único da Quadra 11, do Lote Único da Quadra 12, passando em toda a sua extensão ao longo da Área Verde 07, da Área Verde 06, da Área Verde 05, da Área Verde 04, da Área Verde 03, da Área Verde 02, e terminando em toda sua extensão ao longo da Área Verde 01.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.026, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07025",
+   "short": "Lei 7025/2023",
+   "title": "Lei nº 7.025, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9308",
+   "first_law": "lei-2023-07025",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9308/lei_7025-2023_pl_9445-2023_-.pdf",
+     "sha256": "b770070f17ebf0204a2e1d1bc48aa0af1ae928851d6a9f5dc990d7a1e20d0813",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.025, DE 6 DE JUNHO DE 2023.\nPROMULGADA Dispõe sobre Reserva de Vagas para as Pessoas Negras de 08% (oito por cento) das vagas oferecidas nosconcursos públicos no âmbito da administração pública municipal de caruaru e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Dispõe reserva de vagas para as pessoas negras de 08% (oito por cento) das vagas oferecidas nos concursos públicos para provimento de cargos efetivos, empregos públicos e seleções simplificadas no âmbito da administração pública municipal de Caruaru/PE.\n§ 1° A reserva de vagas será aplicada quando o número de vagas oferecidas no concurso público for superior a 08 (oito).\n§ 2° A reserva de vagas a pessoas (candidatos/as) negras constará expressamente nos editais dos concursos públicos e seleções simplificadas, que deverão especificaro total de vagas correspondente à reserva para cada cargo ou emprego público oferecido.\n§ 3º A reserva de vagas poderá ser aplicada em todas as fases dos concursos públicos, não sendo somente no edital de abertura.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Poderão concorrer às vagas reservadas aa pessoas negras aquelas que se autodeclararem pretos ou pardos no ato da inscrição no concurso público, conforme o quesito cor ou raça utilizado pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE.\n§ 1° Os órgãos públicos poderão adotar critérios complementares à autodeclaração de cor ou raça do candidato, preferencialmente:\na) a exigência de autodeclaração presencial ou de fotografias;\nb) a exigência de documento público oficial do/a candidato/a, nos quais esteja consignada preta ou parda;\nc) a formação de comissões para confirmação do pertencimento racial declarado pelo candidato/a.\n§ 2° Na hipótese de constatação de declaração falsa, o candidato/a seráeliminado do concurso e, se houver sido nomeado/a, ficará sujeito à anulaçãoda sua admissão ao serviço ou emprego público, após procedimento administrativo em que lhe sejam assegurados o contraditório e a ampla defesa, sem prejuízo de outras sanções cabíveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° As pessoas (candidatos/as) negras concorrerão concomitantemente às vagas reservadas e às vagas destinadas à amplaconcorrência, de acordo com a sua classificação no concurso.\n§ 1° As pessoas (candidatos/as) negras aprovados/as dentro do número de vagas oferecido não serão computados para efeito dopreenchimento das vagas reservadas.\n§ 2° Em caso de desistência de candidato/a aprovado/a em vaga reservada, a vaga será preenchida pelo candidato/a posteriormente classificado/a.\n§ 3° Na hipótese de não haver número de candidatos/as aprovados/as suficiente para ocupar as vagas reservadas, as vagas remanescentes serão revertidas para a ampla concorrência e serão preenchidas pelos/as demais candidatos/as aprovados/as, observada aordem de classificação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A nomeação dos/as candidatos/as aprovados/as respeitará os critérios de alternância e proporcionalidade, que considerem a relação entreo número de vagas total e o número de vagas reservadas a pessoas com deficiência e as pessoas negras.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta Lei não se aplica aos concursos públicos cujos editais tiverem sido publicados antes de sua entrada em vigor.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° As despesas com a execução desta Lei correrão à conta das dotações orçamentárias próprias.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7 °",
+       "kind": "article",
+       "text": "Art. 7 ° Esta Lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.025, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07024",
+   "short": "Lei 7024/2023",
+   "title": "Lei nº 7.024, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9303",
+   "first_law": "lei-2023-07024",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9303/lei_7024-2023_pl_9515-2023.pdf",
+     "sha256": "e3e420877273b8ea5d1399748e03c64f98ec608a6462741e5b4ac231dc9734d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.024, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria no Bairro Centenário e dá outras providências - RUA VIGÁRIO ANTÔNIO JORGE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA VIGÁRIO ANTÔNIO JORGE, a artéria popularmente conhecida pelo mesmo nome, delimitada conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre os pontos P1: com Longitude (X) UTM 171667.5099792 e Latitude (Y) UTM 9082601.4355785 (Meridiano Central = - 33 /// Fuso UTM = 25) e P2: com Longitude (X) UTM 171621.736847 e Latitude (Y) UTM 9083264.2079835 (Meridiano Central = -33 /// Fuso UTM = 25), constante nos loteamentos SOUZA IRMÃOS (planta 07), JARDIM SÃO GONÇALO (planta 114) e SR. JOSÉ CARLOS DE OLIVEIRA (planta 275), integrantes do bairro CENTENÁRIO, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.024, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07023",
+   "short": "Lei 7023/2023",
+   "title": "Lei nº 7.023, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9302",
+   "first_law": "lei-2023-07023",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9302/lei_7023-2023_pl_9516-2023.pdf",
+     "sha256": "d52acd80b428936ffd0dace56ba735cdee2606e62eba18c6767dff09019ca91b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.023, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Rua Tsubaki e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Tsubaki, as antigas Rua Projetada 18, Rua Projetada 20 e Rua Projetada 24, localizadas no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, nesta cidade de Caruaru-PE, iniciando na lateral do Lote Único da Quadra 13 com a lateral da Área Verde 08, passando por toda extensão do Lote Único da Quadra 16 de um lado e Lote Único da Quadra 17 do outro, e terminando em toda sua extensão ao longo da Área Verde 02 de um lado e do Lote Único da Quadra 19 do outro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.023, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07022",
+   "short": "Lei 7022/2023",
+   "title": "Lei nº 7.022, de 6 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9300",
+   "first_law": "lei-2023-07022",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-06",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9300/lei_7022-2023_pl_9517-2023.pdf",
+     "sha256": "c264768bdcacfdb547915bf0e68c5cd94cb7b4c13b8afa8f095779030eee420c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.022, DE 6 DE JUNHO DE 2023.\nPROMULGADA Denomina artéria no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, como Rua Suji e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua Suji, a antiga Rua Projetada 19, localizada no Empreendimento Neusa Garcia, bairro Luiz Gonzaga, nesta cidade de Caruaru-PE, iniciando e terminando em toda sua extensão ao longo do Lote Único da Quadra 16 de um lado e da Área Verde 03 do outro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 6 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.022, de 6 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07021",
+   "short": "Lei 7021/2023",
+   "title": "Lei nº 7.021, de 2 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9299",
+   "first_law": "lei-2023-07021",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9299/lei_7021-2023_pl_8981-2021.pdf",
+     "sha256": "7c871b9e332c29a971bdffdecbc58f542b153e177a30ba7c7da77808dfcee610",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.021, DE 2 DE JUNHO DE 2023.\nPROMULGADA Institui a \"Semana Municipal da Dignidade Menstrual\" no âmbito do Município de Caruaru, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no calendário oficial do Município de Caruaru, a \"Semana Municipal da Dignidade Menstrual\", que ocorrerá anualmente na última semana do mês de maio, coincidindo o \"Dia Internacional da Dignidade Menstrual\", que é comemorado no dia 28 de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A semana municipal ora instituída tem como propósito a conscientização acerca da menstruação, visando em especial:\nI - promover a atenção integral à saúde da mulher e aos cuidados básicos decorrentes da menstruação;\nII - combater a desinformação e preconceito sobre a menstruação, com a ampliação do diálogo sobre o tema nas políticas, serviços públicos, na comunidade e nas famílias; e\nIII - combater a desigualdade de gênero nas políticas públicas e no acesso a saúde, educação e assistência social;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As ações realizadas na \"Semana Municipal da Dignidade Menstrual\", de que trata esta Lei, consiste nas seguintes diretrizes básicas:\nI - desenvolvimento de ações e articulações entre órgãos públicos, sociedade civil e a iniciativa privada, que visem ao desenvolvimento do pensamento livre de preconceito sobre a menstruação;\nII - incentivo à promoção de palestras e cursos nos quais a menstruação seja abordada como um processo natural do corpo feminino, com vistas à proteção à saúde da mulher; e\nIII - elaboração e distribuição de cartilhas e folhetos, ou outro meio de grande divulgação, podendo ser físico e/ou digital, explicativos que abordem o tema da menstruação, objetivando ampliar o conhecimento e desmistificar a questão.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 2 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.021, de 2 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07020",
+   "short": "Lei 7020/2023",
+   "title": "Lei nº 7.020, de 2 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9298",
+   "first_law": "lei-2023-07020",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9298/lei_7020-2023_pl_9109-2021.pdf",
+     "sha256": "53a8b8f7fe98a5da08371c1cec1ce3dfd83386c7053c2adab78992ae07d9aae4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.020, DE 2 DE JUNHO DE 2023.\nPROMULGADA Institui a semana do meio ambiente e da outras providencias.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a semana do Meio Ambiente, que dar-se-á anualmente, na primeira semana do mês de junho, devendo ser amplamente divulgado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A semana do Meio Ambiente passará a constar no calendário Oficial do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As atividades voltadas para essa semana poderão contar com o apoio do Poder Executivo, Legislativo e Judiciário, bem como, com o apoio privado, para realização de atividades voltadas a temática.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revoga-se a Lei 4.950 de 2010.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 2 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.020, de 2 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07019",
+   "short": "Lei 7019/2023",
+   "title": "Lei nº 7.019, de 2 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9297",
+   "first_law": "lei-2023-07019",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9297/lei_7019-2023_pl_9054-2021.pdf",
+     "sha256": "7a0db02e62e9bdaf9cf01bdea1efb05236d2ccfc1f86780fb86d84041f723dcc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.019, DE 2 DE JUNHO DE 2023.\nPROMULGADA Institui no Calendário Oficial de Eventos do Município de Caruaru a \"Semana Municipal de Incentivo à Doação de Cabelos para Pessoas em Tratamento de Câncer\".\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no Calendário Oficial de Eventos do Município de Caruaru a \"Semana Municipal de Incentivo à Doação de Cabelos para Pessoas em Tratamento de Câncer\", a ser realizada, anualmente, na semana do dia 27 de novembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos da \"Semana Municipal de Incentivo à Doação de Cabelos para Pessoas em Tratamento de Câncer\":\nI - sensibilizar as pessoas a doar parte de seus cabelos, a fim de que com esse material as entidades representativas possam produzir perucas para serem distribuídas gratuitamente a pessoas em tratamento de câncer;\nII - promover solidariedade para com o próximo;\nIII - enaltecer a importância de um gesto altruísta em meio à dor decorrente desta doença; e\nIV - recuperar a autoestima dos pacientes em tratamento de câncer.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 2 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.019, de 2 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07018",
+   "short": "Lei 7018/2023",
+   "title": "Lei nº 7.018, de 2 de junho de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9296",
+   "first_law": "lei-2023-07018",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-02",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9296/lei_7018-2023_pl_8633-2020.pdf",
+     "sha256": "ebb0eb6d9a79f7ff39f4c712adff03f2db2a52910288fa03710d9e6a27adc630",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.018, DE 2 DE JUNHO DE 2023.\nPROMULGADA Institui, no Calendário Oficial de Eventos do município de Caruaru, o Dia Municipal de Profissional da Imprensa Esportiva, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituído, no Calendário Oficial de Eventos do município de Caruaru, o Dia Municipal do Profissional da Imprensa Esportiva, a ser comemorado, anualmente, em 01 de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Art.2°",
+       "kind": "article",
+       "text": "Art.2° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 2 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.018, de 2 de junho de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07017",
+   "short": "Lei 7017/2023",
+   "title": "Lei nº 7.017, de 26 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9289",
+   "first_law": "lei-2023-07017",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-26",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9289/lei_7017-2023_pl_9198-2021.pdf",
+     "sha256": "a07578c719a40433b60a9f0aa5889a9f3c5c2bda939b5273df52e1760fb72a4e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.017, DE 26 DE MAIO DE 2023.\nPROMULGADA Institui o Dia Municipal do Parque Natural Professor João Vasconcelos Sobrinho.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Caruaru o dia 5 de Dezembro como o Dia do Parque Natural Professor João Vasconcelos Sobrinho, popularmente conhecido como Parque Ambiental de Serra dos Cavalos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Durante a data alusiva prevista no artigo anterior o Poder competente promoverá eventos comemorativos\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 26 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.017, de 26 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07016",
+   "short": "Lei 7016/2023",
+   "title": "Lei nº 7.016, de 26 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9288",
+   "first_law": "lei-2023-07016",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-26",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9288/lei_7016-2023_pl_9250-2022.pdf",
+     "sha256": "a82806364207ace6583c70b6bd98e1e511bc67dc830a3d26d22cffbfef47fca9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.016, DE 26 DE MAIO DE 2023.\nPROMULGADA Cria o Cicloturismo na programação turística do Município de Caruaru, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Cicloturismo na programação turística do município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Cicloturismo tem como objetivos:\nI - Incentivo ao uso da bicicleta e ao turismo ecológico, sustentável, gastronômico, de aventura e contemplativo;\nII - Melhorar a saúde e o bem-estar dos cidadãos, por meio da promoção do lazer e da atividade física;\nIII - valorizar a cultura e os atrativos turísticos locais;\nIV - Desenvolver os arranjos produtivos e movimentação da economia, motivando novos investimentos e novas estratégias para agregar valor aos serviços e produtos da cadeia produtiva local e regional;\nV - Promoção da mobilidade urbana e da acessibilidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para os efeitos desta Lei entende-se por:\nI - Cicloturismo: forma de turismo que consiste em circular utilizando a bicicleta como meio de transporte;\nII - Turismo Ecológico: segmento da atividade turística que utiliza de forma sustentável o patrimônio natural e cultural, incentiva sua conservação e busca a formação de uma consciência ambientalista, por meio da interpretação do ambiente, promovendo o bem-estar da população;\nIII - Arranjo produtivo do local: conjunto de fatores econômicos, políticos e sociais, relacionados a um mesmo território, destinados a desenvolver atividades econômicas correlatas e que apresentem vínculos de produção, interação, cooperação e aprendizagem;\nIV - Sistema cicloturístico; conjunto de circuitos, rotas e produtos turísticos voltados para o turismo em bicicleta;\nV - Circuito cicloturístico: trajeto de longa distância no qual coincidem os pontos de partida e de chegada, integração dos produtos turísticos regionais e cuja identidade é reforçada ou atribuída pela utilização turística;\nVI - Rota cicloturística: rumo, caminho, itinerário ou trajeto de curta ou média distância que compõe um circuito cicloturístico, interligando produtos turísticos locais, cuja identidade é reforçada ou atribuída pela utilização turística.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Criação e o traçado dos circuitos e rotas cicloturísticas deverá:\nI - Considerar as bacias hidrográficas, o relevo e a formação histórica, cultural e social de cada região;\nII - Priorizar a interligação entre os sistemas cicloturísticos e a infraestrutura cicloviária rural e urbana já existente;\nIII - Priorizar estradas, vias secundárias ou locais de menor fluxo;\nIV - Garantira Participação popular.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 26 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.016, de 26 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07013",
+   "short": "Lei 7013/2023",
+   "title": "Lei nº 7.013, de 17 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9266",
+   "first_law": "lei-2023-07013",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9266/lei_7013-2023_pl_9355-2022.pdf",
+     "sha256": "9bee6a11577b038712810ff82b94709fe9d352428d56479d120d77ac16629de7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.013, DE 17 DE MAIO DE 2023.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA VEREADOR ALECRIM.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA VEREADOR ALECRIM a antiga Rua Projetada, a qual tem seu início entre o Lote 14 da Quadra 3 e a lateral do Grande Logradouro e seu término entre a lateral do Lote 10 da Quadra 4 e a lateral do Grande Logradouro, localizada no Loteamento NOVA CARUARU (Planta 17), bairro Nova Caruaru, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.013, de 17 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07012",
+   "short": "Lei 7012/2023",
+   "title": "Lei nº 7.012, de 17 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9261",
+   "first_law": "lei-2023-07012",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9261/lei_7012-2023_pl_9386-2022.pdf",
+     "sha256": "c810696aefb67ca7d0e2580a2cd97fe58c9d76e6fe87377254a556522fffa299",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.012, DE 17 DE MAIO DE 2023.\nPROMULGADA Denomina praça nesta cidade e dá outras providências - PRAÇA JARDIM DO ÉDEN.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada PRAÇA JARDIM DO ÉDEN o logradouro público entre as ruas Radialista Carlos Batista, Radialista Jotta Lagos, Radialista Carlos Freire e Projetada R- 55, localizada no Loteamento JARDIM BOA VISTA (Planta 22), bairro Jardim Boa Vista, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.012, de 17 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07011",
+   "short": "Lei 7011/2023",
+   "title": "Lei nº 7.011, de 17 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9260",
+   "first_law": "lei-2023-07011",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9260/lei_7011-2023_pl_9410-2022.pdf",
+     "sha256": "8bec2f0c4c55e6355872c4062083cc6756a77a0fb596183c5c55e57244226edc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.011, DE 17 DE MAIO DE 2023.\nPROMULGADA Institui o mês \"Junho Branco\", dedicado à ações e campanhas de prevenção e conscientização sobre o uso de drogas.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no Calendário Oficial do Município de Caruaru o \"Junho Branco\", a ser realizado, anualmente no mês de junho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante o referido mês serão desenvolvidas ações para conscientização da população acerca da doença, prevenção e suas características.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O \"Junho Branco\" tem como objetivo realizar campanhas de prevenção e conscientização sobre o uso de drogas, visando fomentar e viabilizar diálogos em todas as esferas da sociedade.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A semana ora instituída passará a constar no Calendário Oficial da Cidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.011, de 17 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07009",
+   "short": "Lei 7009/2023",
+   "title": "Lei nº 7.009, de 17 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9267",
+   "first_law": "lei-2023-07009",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9267/lei_7009-2023_pl_9437-2023.pdf",
+     "sha256": "63e066eeaf0aaf59695535b64cba63557e5e5c041bbbae42e211f829daeb967c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.009, DE 17 DE MAIO DE 2023.\nPROMULGADA Dispõe sobre o \"Portal da Transparência da Qualidade do Ensino das Escolas Públicas da Rede Municipal de Caruaru\" e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecido o \"Portal da Transparência da Qualidade do Ensino das Escolas Públicas da Rede Municipal\" no âmbito do município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O \"Portal da Transparência da Qualidade do Ensino das Escolas Públicas da Rede Municipal\" deverá garantir ampla transparência de todas as informações, viabilizando o controle social e assegurando a ampla participação da sociedade civil na avaliação da qualidade do ensino público municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para os fins estabelecidos nesta Lei, o \"Portal da Transparência da Qualidade do Ensino das Escolas Públicas da Rede Municipal\" divulgará as seguintes informações:\nI- os resultados do Índice de Desenvolvimento da Educação Básica (IDEB) e dos demais índices existentes;\nII- a taxa de evasão do ano anterior;\nIII- a taxa de repetência do ano anterior, quando for o caso;\nIV - as matrículas do ano anterior e do ano em curso;\nV- a média de alunos por turma;\nVI- o número de Professores necessários e em efetivo exercício em sala de aula;\nVII - os equipamentos de apoio pedagógicos necessários e existentes;\nVIII- o número de Professores necessários por disciplina;\nIX- o número de Professores em efetivo exercício em sala de aula por disciplina;\nX- o número de funcionários necessários nas áreas administrativas e serviços gerais e os em efetivo exercício;\nXI- a qualificação de cada Professor, indicando seu grau de ensino e Especializações, se houver; e\nXII- o quadro com os recursos financeiros repassados para a Unidade de Ensino pela União, pelo Estado e pelo Município, especificando a sua destinação e aplicação.\n§ 1º As informações contidas no \"Portal da Transparência da Qualidade do Ensino das Escolas Públicas da Rede Municipal\" deverão:\nI - ser disponibilizadas em sítio próprio e específico, de fácil e pronto acesso; II - ser organizadas de forma a permitir a consulta por Unidade Escolar; e\nIII - ser disponibilizadas em um link de acesso no sítio oficial da Prefeitura Municipal, em formato de \"banner\", garantindo a ampla visibilidade por parte do cidadão.\n§ 2º O acesso às informações dispostas neste artigo será garantido em conformidade com o disposto nos arts. 3º, 4º e 7º da Lei Federal nº 12.527, de 18 de novembro de 2011.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Toda Unidade Pública Municipal de Ensino deverá manter em local de fácil acesso e visualização as informações constantes do art. 3º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.009, de 17 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07008",
+   "short": "Lei 7008/2023",
+   "title": "Lei nº 7.008, de 17 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9265",
+   "first_law": "lei-2023-07008",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9265/lei_7008-2023_pl_9446-2023.pdf",
+     "sha256": "162df6617cbdb639e7bc2744187487547165d944515f24fe2d36a50370b1be7c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.008, DE 17 DE MAIO DE 2023.\nPROMULGADA Institui a Campanha de Conscientização da Amputação, denominada \"Abril Laranja\", mês da prevenção da perda de membros, no município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no município de Caruaru a Campanha de Conscientização da Amputação, denominada \"Abril Laranja\", mês da prevenção da perda de membros.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Campanha Abril Laranja passa a integrar o Calendário Oficial de Eventos do Município de Caruaru, e será comemorada anualmente no mês de abril.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.008, de 17 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07007",
+   "short": "Lei 7007/2023",
+   "title": "Lei nº 7.007, de 17 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9264",
+   "first_law": "lei-2023-07007",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9264/lei_7007-2023_pl_9451-2023.pdf",
+     "sha256": "1a784f2f0dbcbb04d904ef4b79d5906e83c671d70762be4499164a4866827016",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.007, DE 17 DE MAIO DE 2023.\nPROMULGADA Institui a Semana Municipal de Conscientização, Prevenção e Combate a Prática de Queimadas Urbanas e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída no Município de Caruaru-PE a Semana Municipal de conscientização, prevenção e combate a prática de queimadas urbanas.\n§ 1º A data alusiva será realizada anualmente na segunda semana do mês de Maio.\n§ 2º Nesta semana poderão ser realizadas palestras, seminários com convite aberto a toda população, enfocando-se a evolução dos trabalhos desenvolvidos no âmbito municipal e os resultados alcançados, bem como, as metas propostas para os próximos anos.\n§ 3º A Semana referida nesta lei será incluída no calendário oficial do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.007, de 17 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07006",
+   "short": "Lei 7006/2023",
+   "title": "Lei nº 7.006, de 17 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9263",
+   "first_law": "lei-2023-07006",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9263/lei_7006-2023_pl_9493-2023.pdf",
+     "sha256": "7b1648c19402fccd6f134b287cf5223bb83ddd4cd723defc7db35b82c420c9f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.006, DE 17 DE MAIO DE 2023.\nPROMULGADA Institui o Dia municipal do bumba meu boi no Município de Caruaru, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituído o Dia Municipal do bumba meu boi no Município de Caruaru, a ser comemorado anualmente na data de 12 (doze) de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.006, de 17 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07005",
+   "short": "Lei 7005/2023",
+   "title": "Lei nº 7.005, de 17 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9262",
+   "first_law": "lei-2023-07005",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-17",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9262/lei_7005-2023_pl_9503-2023.pdf",
+     "sha256": "b078c19abf3594834317cca6e5afb056e09e6640aa7ce45a114d5e0cbcd582be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.005, DE 17 DE MAIO DE 2023.\nPROMULGADA Institui no âmbito do município de Caruaru a \"Semana da Mobilidade Humana\" e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do município de Caruaru, a Semana da Mobilidade Humana, cuja realização deverá coincidir com a Semana Nacional de Mobilidade entre os dias 19 e 23 de setembro.\nParágrafo Único - As comemorações referidas no \"caput\" deste artigo compreenderão, entre outras, ações que divulguem os mecanismos para a conscientização sobre a Mobilidade Humana.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Será feita divulgação referente à Mobilidade Humana junto aos estabelecimentos de ensino na rede pública e privada do município de Caruaru, com ações de esclarecimento e palestras, visando o conhecimento sobre o tema e a inclusão nas escolas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A \"Semana de Mobilidade Humana\" passará a fazer parte do calendário oficial do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º São objetivos da \"Semana de Mobilidade Humana\":\nI. Esclarecer a população do nosso município sobre a importância da \"Semana de Mobilidade Humana\"; e\nII - Buscar envolvimento da imprensa com o tema.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Caberá ao Poder Público regulamentar a aplicação da presente lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 17 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.005, de 17 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07003",
+   "short": "Lei 7003/2023",
+   "title": "Lei nº 7.003, de 9 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9255",
+   "first_law": "lei-2023-07003",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-09",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9255/lei_7003-2023_pl_9513-2023.pdf",
+     "sha256": "729a90f90c8cc875cd0d31a299e9b2762df4890dc4f670229eb3a4d65572af1b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.003, DE 9 DE MAIO DE 2023.\nPROMULGADA Regulamenta os limites do Bairro Nova Caruaru - Integração do loteamento Oásis Home Park.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de Bairro Nova Caruaru, o perímetro urbano que integra o Polo Caruaru, o Loteamento Severino Afonso, o Loteamento Brisa Suave, o Loteamento Santa Inês, o Loteamento Planalto Olímpico, parte do Loteamento Nova Caruaru, os Loteamentos Coqueiral I e II, o Loteamento Nossa Senhora de Fátima, o Loteamento Recanto do Agreste, o Loteamento Residencial Nova York, o Loteamento Terras Nova Caruaru, o Loteamento Alphaville Caruaru, o Loteamento Residencial Cidade Universitária e o Loteamento Oásis Home Park, nesta cidade de Caruaru-PE, localizado, conforme georreferenciamento no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), dentre os pontos P1 de Longitude (E) UTM 171512.71249792m e Latitude (N) UTM 9084421.352695m (Meridiano Central= -33/// Fuso UTM= 25); P2 de Longitude (E) UTM 172058.40487287m e Latitude (N) UTM 9085328.7776007m (Meridiano Central= -33/// Fuso UTM= 25); P3 de Longitude (E) UTM 172103.40349202m e Latitude (N) UTM 9085505.1320501m (Meridiano Central= -33/// Fuso UTM= 25); P4 de Longitude (E) UTM 172210.00468875m e Latitude (N) UTM 9086588.604845m (Meridiano Central= -33/// Fuso UTM= 25); P5 de Longitude (E) UTM 172202.33473835m e Latitude (N) UTM 9087321.4019736m (Meridiano Central= -33/// Fuso UTM= 25); P6 de Longitude (E) UTM 172151.8978546m e Latitude (N) UTM 9088170.1185789m (Meridiano Central= -33/// Fuso UTM= 25); P7 de Longitude (E) UTM 172086.1227334m e Latitude (N) UTM 9088413.175467m (Meridiano Central= -33/// Fuso UTM= 25); P8 de Longitude (E) UTM 171790.09571579m e Latitude (N) UTM 9089067.4406881m (Meridiano Central= -33/// Fuso UTM= 25); P9 de Longitude (E) UTM 172161.90389527m e Latitude (N) UTM 9090234.8037445m (Meridiano Central= -33/// Fuso UTM= 25); P10 de Longitude (E) UTM 172104.42508071m e Latitude (N) UTM 9090252.0890776m (Meridiano Central= -33/// Fuso UTM= 25); P11 de Longitude (E) UTM 171834.9799537m e Latitude (N) UTM 9090297.6881715m (Meridiano Central= -33/// Fuso UTM= 25); P12 de Longitude (E) UTM 171616.49491101m e Latitude (N) UTM 9090312.6681518m (Meridiano Central= -33/// Fuso UTM= 25); P13 de Longitude (E) UTM 171323.1857444m e Latitude (N) UTM 9090008.2631657m (Meridiano Central= -33/// Fuso UTM= 25); P14 de Longitude (E) UTM 171292.33944061m e Latitude (N) UTM 9090003.6051536m (Meridiano Central= -33/// Fuso UTM= 25); P15 de Longitude (E) UTM 171252.13988162m e Latitude (N) UTM 9089774.1487344m (Meridiano Central= -33/// Fuso UTM= 25); P16 de Longitude (E) UTM 9089639.4188992m (Meridiano Central= -33/// Fuso UTM= 25); P18 de Longitude (E) UTM170658.86939916m e Latitude (N) UTM 9089467.4990162m (Meridiano Central= -33/// Fuso UTM= 25); P19 de Longitude (E) UTM 170627.9379984m e Latitude (N) UTM 9089326.6733512m (Meridiano Central= -33/// Fuso UTM= 25); P20 de Longitude (E) UTM 170658.21623967m e Latitude (N) UTM 9089112.1331432m (Meridiano Central= -33/// Fuso UTM= 25); P21 de Longitude (E) UTM 170183.33353797m e Latitude (N) UTM 9089198.2521884m (Meridiano Central= -33/// Fuso UTM= 25); P22 de Longitude (E) UTM 169931.88986406m e Latitude (N) UTM 9089196.3696496m (Meridiano Central= -33/// Fuso UTM= 25); P23 de Longitude (E) UTM UTM= 24); P26 de Longitude (E) UTM 830349.94208619m e Latitude (N) UTM 9087658.774861m (Meridiano Central= -39/// Fuso UTM= 24); P27 de Longitude (E) UTM 830365.82415393m e Latitude (N) UTM 9087423.9601476m (Meridiano Central= -39/// Fuso UTM= 24); P28 de Longitude (E) UTM 830271.53605103m e Latitude (N) UTM 9087204.364671m (Meridiano Central= -39/// Fuso UTM= 24); P29 de Longitude (E) UTM 830208.81622259m e Latitude (N) UTM 9087076.4175903m (Meridiano Central= -39/// Fuso UTM= 24); P30 de Longitude (E) UTM UTM= 24); P31 de Longitude (E) UTM 16949370224923m e Latitude (N) UTM UTM= 25); P49 de Longitude (E) UTM 171436.0371419m e Latitude (N) UTM 9084646.6140377m (Meridiano Central= -33/// Fuso UTM= 25); e P50 de Longitude (E) UTM 171461.4660819m e Latitude (N) UTM 9084490.7120991m (Meridiano Central= -33/// Fuso UTM= 25).\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica ainda autorizado o Chefe do Poder Executivo Municipal a adotar as medidas legais e cabíveis, no que se refere à regulamentação dos limites do Bairro Nova Caruaru e a demarcação de área discriminada no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 9 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.003, de 9 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07002",
+   "short": "Lei 7002/2023",
+   "title": "Lei nº 7.002, de 9 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9254",
+   "first_law": "lei-2023-07002",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-09",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9254/lei_7002-2023_pl_9484-2023.pdf",
+     "sha256": "91c8c958c8c47f2f6f057b315c04037495f34d32ddb68c97cc0327a1b78421d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.002, DE 9 DE MAIO DE 2023.\nPROMULGADA Dispõe sobre a proibição de contratação de condenados pela Lei Federal n° 11.340/06 - Lei Maria da Penha, por parte do Poder Público Municipal, bem como impede a nomeação e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica vedada a nomeação no âmbito da Administração Pública do Município de Caruaru, para todos os cargos em comissão de livre nomeação e exoneração, ou de provimento efetivo mediante concurso público, seleção simplificada de pessoas que tiverem sido condenadas, nos termos previstos pela Lei Maria da Penha:\nI. Lei Federal n° 11.340/06, Lei Maria da Penha.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Será considerado para efeito de impedimento de nomeação do agressor ou agressora, o acórdão condenatório em segunda instância, por crimes de violência contra a mulher.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Finda-se esta vedação quando transcorrido o prazo regulamentado pelo art. 94, do Código Penal Brasileiro, que dispõe sobre a reabilitação criminal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 9 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.002, de 9 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-07001",
+   "short": "Lei 7001/2023",
+   "title": "Lei nº 7.001, de 8 de maio de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9250",
+   "first_law": "lei-2023-07001",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-05-08",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9250/lei_7001-2023_pl_8935-2021.pdf",
+     "sha256": "2b8c4e475f30aa1f3bcb3e70a04a28b34edb97a03100d4910d56c98bcd225980",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.001, DE 8 DE MAIO DE 2023.\nPROMULGADA Institui a obrigatoriedade de sessão de cinema especial adaptada para pessoas com transtorno do espectro autista e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam obrigados os cinemas localizados no município de Caruaru a reservarem, pelo menos, uma sessão especial, com periodicidade mensal, para a apresentação de filmes às pessoas com transtorno do espectro autista.\n§1º As sessões especiais contarão com iluminação reduzida, som mais baixo que o volume regular e não exibirão trailer no início do filme.\n§2º Nas sessões de que trata o caput, não haverá vedação à livre circulação pelo interior da sala, bem como entrada e saída durante a exibição.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As sessões especiais receberão a denominação de \"Sessão Azul\" e serão identificadas na entrada com o símbolo mundial do espectro autista.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os cinemas terão o prazo de 60 (sessenta) dias para se adequarem a esta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 8 de maio de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.001, de 8 de maio de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06997",
+   "short": "Lei 6997/2023",
+   "title": "Lei nº 6.997, de 26 de abril de 2023",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9242",
+   "first_law": "lei-2023-06997",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-26",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2023/9242/lei_6997-2023_pl_9283-2022_-_promulgada.pdf",
+     "sha256": "db3acc6a1361c22163160e53f323a046dd3a87a7f52b60c041a8bb3d6038eb28",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.997, DE 26 DE ABRIL DE 2023.\nPROMULGADA Institue a data 31 de maio como DIA MUNICIPAL DE FREI DAMIÃO, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído 31 de maio como o DIA MUNICIPAL DE FREI DAMIÃO DE BOZZANO, em homenagem ao frade capuchinho Frei Damião, em reconhecimento por sua vida dedicada ao Evangelho, às causas espirituais e sociais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Neste dia será realizada festa comemorativa alusiva à memória de Frei Damião, como também celebrações e louvores no santuário desta cidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 26 de abril de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.997, de 26 de abril de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
