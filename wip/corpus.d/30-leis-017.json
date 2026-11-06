@@ -1,0 +1,880 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "16 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-06829": {
+   "label": "Lei nº 6.829, de 14 de março de 2022",
+   "title": "Dispõe sobre a instituição de Cota para o Exercício da Atividade Parlamentar Municipal - CEAPM, institui verba de representação atribuída ao Presidente da Câmara Municipal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-14",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06827": {
+   "label": "Lei nº 6.827, de 10 de março de 2022",
+   "title": "Denomina bairro nesta cidade e dá outras providências - BAIRRO JARDIM BOA VISTA.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8841",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06826": {
+   "label": "Lei nº 6.826, de 10 de março de 2022",
+   "title": "Denomina espaço de cultura nesta cidade e dá outras providências - CASA DA MULHER ARTESÃ ERNESTINA ANTÔNIA DA SILVA.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8840",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06825": {
+   "label": "Lei nº 6.825, de 10 de março de 2022",
+   "title": "Institui, no Calendário Oficial de Eventos do município de Caruaru, o Dia Municipal de Valorização das Prerrogativas da Advocacia, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8839",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06824": {
+   "label": "Lei nº 6.824, de 10 de março de 2022",
+   "title": "Proíbe o uso de chicote por condutores de carroças de tração animal no município de Caruaru.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8838",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06823": {
+   "label": "Lei nº 6.823, de 10 de março de 2022",
+   "title": "Denomina campo de futebol nesta cidade e dá outras providências - ESTÁDIO BARBOSÃO.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8837",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06822": {
+   "label": "Lei nº 6.822, de 10 de março de 2022",
+   "title": "Altera o Art. 2º da Lei Municipal nº 4.798, de 29 maio de 2009 e dá outras Providências.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8836",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06821": {
+   "label": "Lei nº 6.821, de 10 de março de 2022",
+   "title": "Altera Lei nº 6.013/2018 e Proíbe a colocação de piercings em animais, com fins estéticos, no âmbito do município de Caruaru e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8835",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06820": {
+   "label": "Lei nº 6.820, de 10 de março de 2022",
+   "title": "Altera a Lei nº 6.016 de 19 de janeiro de 2018.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8834",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06819": {
+   "label": "Lei nº 6.819, de 10 de março de 2022",
+   "title": "Institui no âmbito do Município de Caruaru a semana de conscientização \"diga não à venda de animais\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8833",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06818": {
+   "label": "Lei nº 6.818, de 10 de março de 2022",
+   "title": "Altera Lei Municipal 4.153/2002 de 17 de outubro de 2002.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8831",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06817": {
+   "label": "Lei nº 6.817, de 10 de março de 2022",
+   "title": "Institui-se o Dia do Missionário Cristão, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8830",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06816": {
+   "label": "Lei nº 6.816, de 10 de março de 2022",
+   "title": "Obriga todos os Pets Shops, no município de Caruaru, a afixar em local visível o comprovante de capacitação profissional de seus tosadores e banhistas.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8829",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06815": {
+   "label": "Lei nº 6.815, de 10 de março de 2022",
+   "title": "Acrescenta o inciso X, alínea \"a\" e \"b\", ao artigo 3º da Lei Municipal nº 6.039 de 28 de maio de 2018, que instituiu a Semana Municipal do idoso, a campanha de enfretamento a fraudes e abusos financeiraos a idosos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8828",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06814": {
+   "label": "Lei nº 6.814, de 10 de março de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA PEDRO ALCÂNTARA XAVIER.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8827",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06811": {
+   "label": "Lei nº 6.811, de 10 de março de 2022",
+   "title": "Denomina CMEI e dá outras providências - CMEI ARTISTA PLÁSTICA LUÍSA CAVALCANTI MACIEL.",
+   "kind": "law",
+   "enacted": "2022-03-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8825",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-06829",
+   "short": "Lei 6829/2022",
+   "title": "Lei nº 6.829, de 14 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8846",
+   "first_law": "lei-2022-06829",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-14",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8846/lo6829-2022-pl9223-2022.pdf",
+     "sha256": "5911849beecb3e4cb21ab28cb260378b287bb0a302c9a79fd83ad2dc46062934",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.829, DE 14 DE MARÇO DE 2022.\nPROMULGADA Dispõe sobre a instituição de Cota para o Exercicio da Atividade Parlamentar Municipal - CEAPM, institui verba de representação atribuída ao Presidente da Câmara Municipal e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no âmbito do Poder Legislativo Municipal, a Cota para o Exercício da Atividade Parlamentar Municipal - CEAPM, objetivando, exclusivamente, o ressarcimento das despesas previstas nesta Lei, relacionadas ao exercício do mandato parlamentar.\n§ 1° A Cota para o Exercício da Atividade Parlamentar Municipal - CEAPM será no valor mensal de R$ 2.000,00 (dois mil reais), vedada a acumulação de um mês para os subsequentes.\n§ 2° O dispêndio e a aplicação da verba de que trata o caput deste artigo obedecerá as exigências contidas nesta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A fixação dos valores para os exercícios subsequentes deverá ser realizada por meio de Resolução, atendidos os critérios de conveniência e disponibilidade orçamentária e financeira e as normas legais pertinentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O ressarcimento das despesas relacionadas com a Cota para o Exercício da Atividade Parlamentar Municipal - CEAPM será efetivado mediante solicitação formulada pelo vereador, dirigida a Controladoria Legislativa - CONTROLEG e instruída com a necessária documentação fiscal comprobatória da despesa.\n§ 1º A Controladoria Legislativa tem atribuições de auditoria, podendo promover verificações, conferências, glosas e demais providências pertinentes para o regular processamento da documentação comprobatória apresentada, definindo, inclusive, normativos específicos visando o cumprimento dos preceitos legais.\n§ 2º A solicitação de ressarcimento das despesas realizadas, devidamente acompanhada dos documentos comprobatórios, será efetuada por meio de requerimento protocolado e endereçado a Controladoria Legislativa, instruído com a necessária documentação fiscal, recibo e a indicação pormenorizada das despesas, no qual o vereador, ou assessor devidamente autorizado, atestará que as depesas foram realizadas em razão de atividade inerente ao exercício do mandato parlamentar e, ainda, que o serviço foi prestado ou o material recebido, assumindo plena responsabilidade pela veracidade e autenticidade da documentação apresentada e pela liquidação da despesa.\n§ 3º A solicitação de reembolso será efetuada até o 5° dia útil do mês subseqüente por meio de requerimento padrão, do qual constará atestado do parlamentar de que o serviço foi prestado ou o material recebido e de que assume a inteira responsabilidade pela veracidade, legitimidade e autenticidade da documentação apresentada.\n§ 4º O período de apuração de despesas será mensal, estendendo-se do primeiro até o quinto dia do mês seguinte à competência apurada, considerando-se, para fins dessa regulamentação, a data da despesa como a de emissão da respectiva nota fiscal, adotando-se a data do recibo somente nos casos em que a emissão do docmento fiscal não for obrigatorio.\n§ 5º Os documentos de comprovação da despesa deverão ser idôneos, isentos de rasuras, acréscimos, emendas ou entrelinhas, datados e discriminados por itens de serviços prestados ou materiais fornecidos, não se admitindo generalizações ou abreviaturas que impossibilitem a identificação da despesa.\n§ 6º No anverso de cada documento comprobatório da despesa, seja documento fiscal, recibo ou documento equivalente, haverá de constar termo de recebimento do objeto ou atesto da prestação do serviço, firmado pelo vereador responsável.\n§ 7º Para efeito de verificação da idoneidade da empresa que prestou serviço ou forneceu o material ao gabinete do vereador, deverá ser demonstrada a sua regularidade fiscal e trabalhista, compreendendo prova de regularidade relativa à Seguridade Social; Certificado de Regularidade do FGTS - CRF; Certidão Negativa de Débitos Trabalhistas - CNDT e certidões probatórias da regularidade para com as Fazendas Federal, Estadual e Municipal, devendo ser providenciada a substituição do prestador do serviço em caso de reiteradas ausências de certidões.\n§ 8º O exame pela Câmara de Vereadores de Caruaru dos comprovantes de despesas apresentados limitar-se-á à sua regularidade fiscal e contábil, não implicando manifestação da Câmara, quanto à observância à tipicidade ou ilicitude.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Somente serão ressarcidas as despesas efetivamente pagas pelo vereador e relativas a:\nI - combustíveis e lubrificantes para veículos que sirvam ao Gabinete, desde que estejam em nome do vereador e assessores e que tenham, previamente, os dados do veículo cadastrados na Controladoria Legislativa, até o limite inacumulável de 50% (cinquenta por cento)do valor mensal da CEAPM;\nII - alimentação, exclusivamente em nome do vereador e assessores, quando estiverem em atividade parlamentar, até o limite inacumulável de 50% (cinquenta por cento) do valor mensal da CEAPM.\n§ 1° Para o ressarcimento da despesa com aquisição de combustíveis e lubrificantes é imprenscindível que no anverso de cada documento comprobatório da despesa, seja documento fiscal, recibo, cupom ou documento equivalente, conste o número da placa e a quilometragem registrada no hodômetro do veículo beneficiado, e ainda que os veículos sejam previamente cadastrados na Controladoria Legislativa.\n§ 2° Não estão incluídas nas despesas com alimentação aquelas efetuadas com buffet ou itens de supermercados.\n§ 3° As despesas com alimentação somente serão ressarcidas após efetiva comprovação da atividade, mediante declaração do vereador.\n§ 4° As despesas com alimentação poderão ser ressacidas quando o vereador e assessores estiverem em atividade parlamentar fora da sede oficial da Câmara de Vereadores.\n§ 5° Para fins de implementação do previsto no caput deste artigo, a Câmara Municipal fará realizar procedimento de licitação, nos termos da legislação federal.\n§ 6º Não será objeto de ressarcimento as despesas cujos documentos estejam resurados, em especial os cupons fiscais emitidos por máquinas registradoras que não contenham todos os elementos que possam identificar a origem, natureza e descrição de despesa, com o nome e CPF do vereador e assessores.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Controladoria Legislativa fiscalizará todas as despesas apenas quanto à regularidade formal, fiscal e contábil da documentação comprobatória, cabendo exclusivamente ao vereador observar se o objeto da despesa obedece aos limites estabelecidos nesta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Não se admitirá a utilização da Cota para o Exercício da Atividade Parlamentar Municipal - CEAPM para ressarcimento de despesas relativas a bens fornecidos ou serviços prestados por empresa ou entidade cujo sócio detenha vínculo com vereador ou com a Câmara Municipal de Caruaru, devendo ser apresentada declaração de inexistência de vínculo para autorização do ressarcimento.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os documentos comprobatórios da despesa não aptos ou tidos em desacordo com as normas e diretrizes constantes desta Lei, serão devolvidos pela Controladoria Legislativa ao respectivo vereador, para as devidas correções e substituições, se e quando for o caso.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° De posse dos documentos comprobatórios das despesas, apresentados a Controladoria Legislativa, no prazo de 05 (cinco) dias, contados do seu recebimento, após examiná-los sob os aspectos fiscais e contábeis, emitirá relatório de liberação, remetendo-o diretamente a Mesa Diretora, para processar e autorizar o respectivo ressarcimento.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° Os documentos inidôneos, inaptos ou que estejam em desacordo com as normas da presente Lei serão devolvidos ao parlamentar para as devidas correções e substituições.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os documentos relativos ao mês de competência que tiverem que sofrer correções e não forem reapresentados não poderão ser mais objeto de ressarcimento.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Os ressarcimentos por meio da Cota para o Exercício da Atividade Parlamentar Municipal - CEAPM serão publicados mensalmente no Portal da Transparência da Câmara Municipal, devendo constar o tipo de gasto, nome e CNPJ do fornecedor, numero da nota fiscal e valor reembolsado.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Integram e acompanham esta Lei, os anexos:\n- ANEXO I, modelo de ofício solicitando o ressarcimento da despesa realizada com a CEAPM;\n- ANEXO II, modelo de ofício indicando servidor responsável pela prestação de contas mensal da CEAPM;\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. .A Câmara Municipal de Caruaru manterá pelo prazo de 5 (cinco) anos, os documentos comprobatórios da despesa indenizada, podendo ser disponibilizados aos órgãos de controle e a sociedade, a qualquer tempo.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O vereador titular do mandato perderá o direito a Cota para o Exercício da Atividade Parlamentar Municipal - CEAPM, quando:\n- investido em cargo previsto no Parágrafo Único, do art. 18 da Lei Orgânica Municipal, mesmo quando tenha optado pela remuneração do mandato;\n- afastado para tratar de interesse particular, sem remuneração; III - o respectivo suplente encontrar-se no exercício do mandato.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Fica instiuída verba de representação mensal atribuída ao Presidente da Câmara Municipal, de natureza indenizatória, para fazer face aos encargos e despesas de representação do Poder Legislativo, no montante individual de R$ 9.000,00 (nove mil reais), devendo este valor ser computado para aferição do limite previsto no § 1°, do artigo 29-A da Constituição Federal.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias, consignadas no orçamento do Poder Legislativo, procedendo-se, caso necessário, transferências ou suplementações, nos termos dispostos na Lei Federal no 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 14 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.829, de 14 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06827",
+   "short": "Lei 6827/2022",
+   "title": "Lei nº 6.827, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8841",
+   "first_law": "lei-2022-06827",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8841/lei_no_6.827-2021-pl7.766.pdf",
+     "sha256": "e7cfc90f3f9aa0c9b3b9e1c630a22031cd5e375c35c124dd117d61c30b544702",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.827, DE 10 DE MARÇO DE 2022.\nPROMULGADA Denomina bairro nesta cidade e dá outras providências - BAIRRO JARDIM BOA VISTA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de BAIRRO JARDIM BOA VISTA, o bairro que está delimitado e georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), na AVENIDA JOÃO JOSÉ DUTRA entre o ponto V1de Latitude (Y) UTM 9085265,93 m e Longitude (X) UTM 721314,33 m (Meridiano Central: -39 - UTM: 24) e o ponto V2 de Latitude (Y) UTM 9085889,00 m e Longitude (X) UTM 829411,39 m (Meridiano Central: -39 - UTM: 24), em continuação esse bairro fica delimitado ainda pelos pontos V3 de Latitude (Y) UTM 9086154,71 m e Longitude (X) UTM 829704,52 m (Meridiano Central: -39 - UTM: 24), V4 de Latitude (Y) UTM 9086046,45 m e Longitude (X) UTM 829820,61 m (Meridiano Central: -39 - UTM: 24), V5 de Latitude (Y) UTM 9086282,57 m e Longitude (X) UTM 830368,27 m (Meridiano Central: -39 - UTM: 24), V6 de Latitude (Y) UTM 9086283,14 m e Longitude (X) UTM 830438,86 m (Meridiano Central: -39 - UTM: 24), e finalizando a delimitação do bairro na AVENIDA JOÃO SOARES DE LYRA entre o ponto V7 de Latitude (Y) UTM 9086448,66 m e Longitude (X) UTM 169489,32 m (Meridiano Central: -33 - UTM: 25) e V8 de Latitude (Y) UTM 9085457,97 m e Longitude (X) UTM 170535,60 m (Meridiano Central: -33 - UTM: 25), sendo que dentro da delimitação do bairro constam os loteamentos JARDIM BOA VISTA (Planta 22), CONJUNTO RESIDENCIAL RAMIRO MIGUEL DE SOUZA (Planta 265), CAVILLE (Planta 279), NOVO PANORAMA (Planta 386) e SANTO ANTONIO (Planta 382), nesta cidade de Caruaru-PE 3), nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.827, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06826",
+   "short": "Lei 6826/2022",
+   "title": "Lei nº 6.826, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8840",
+   "first_law": "lei-2022-06826",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8840/lei_no_6.826-2021-pl8.607.pdf",
+     "sha256": "b1cdb97c50a797e955708c2892c31a9a8ac8011d70ec6808e56ed39a2ef3708f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.826, DE 10 DE MARÇO DE 2022.\nPROMULGADA Denomina espaço de cultura nesta cidade e dá outras providências - CASA DA MULHER ARTESÃ ERNESTINA ANTÔNIA DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de CASA DA MULHER ARTESÃ ERNESTINA ANTÔNIA DA SILVA, a qual está delimitado georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), pelo os pontos V1 de Latitude (Y) UTM 9082361.9932565 m e Longitude (X) UTM 826848.24580319 m (Meridiano Central: -39 - UTM: 24), V2 de Latitude (Y) UTM 9082370.6968114 m e Longitude (X) UTM 826835.75248638 m (Meridiano Central: -39 - UTM: 24), V3 de Latitude (Y) UTM 9082398.1663817 m e Longitude (X) UTM 826822.17418734 m (Meridiano Central: -39 - UTM: 24), V4 de Latitude (Y) UTM 9082406.8386825 m e Longitude (X) UTM 826855.01327344 m (Meridiano Central: -39 - UTM: 24), V5 de Latitude (Y) UTM 9082405.2600339 m e Longitude (X) UTM 826860.51490773 m (Meridiano Central: -39 - UTM: 24), V6 de Latitude (Y) UTM 9082408.1724125 m e Longitude (X) UTM 826882.28410105 m (Meridiano Central: -39 - UTM: 24) e V7 de Latitude (Y) UTM 9082379.8650421 m e Longitude (X) UTM 826884.52295139 m (Meridiano Central: -39 - UTM: 24), constante no loteamento ALTO DO MOURA VILLAGE (Planta 273), localizada no Bairro ALTO DO MOURA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.826, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06825",
+   "short": "Lei 6825/2022",
+   "title": "Lei nº 6.825, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8839",
+   "first_law": "lei-2022-06825",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8839/lei_no_6.825-2021-pl8.611.pdf",
+     "sha256": "50e843d8fd005d0f6462c0c7243a5bcc73c60df1f3ad5237cda0718dff8d2cd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.825, DE 10 DE MARÇO DE 2022.\nPROMULGADA Institui, no Calendário Oficial de Eventos do município de Caruaru, o Dia Municipal de Valorização das Prerrogativas da Advocacia, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituído, no Calendário Oficial de Eventos do município de Caruaru, o Dia Municipal de Valorização das Prerrogativas da Advocacia, a ser comemorado anualmente em 24 de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A presente Lei tem por objetivo reconhecer a importância dos advogados no fortalecimento da democracia e dos princípios republicanos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.825, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06824",
+   "short": "Lei 6824/2022",
+   "title": "Lei nº 6.824, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8838",
+   "first_law": "lei-2022-06824",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8838/lei_no_6.824-2021-pl8.684.pdf",
+     "sha256": "c29ef963f60e93fe7b17f09eca2df2d823d6187afacb78dd9dd8a748de0b3886",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.824, DE 10 DE MARÇO DE 2022.\nPROMULGADA Proíbe o uso de chicote por condutores de carroças de tração animal no município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibido, no âmbito do território do Município de Caruaru, o uso do chicote por condutores de carroças de tração animal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento do previsto nesta lei sujeita o infrator às sanções administrativas, cíveis e criminais cabíveis decorrentes da conduta de maltratar animais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.824, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06823",
+   "short": "Lei 6823/2022",
+   "title": "Lei nº 6.823, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8837",
+   "first_law": "lei-2022-06823",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8837/lei_no_6.823-2021-pl8.829.pdf",
+     "sha256": "8f6766a20013e2c71a103be6bd7b8f173f0e45077d2e36983c54053b681d6d22",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.823, DE 10 DE MARÇO DE 2022.\nPROMULGADA Denomina campo de futebol nesta cidade e dá outras providências - ESTÁDIO BARBOSÃO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de ESTÁDIO BARBOSÃO, o Campo de Futebol de Serrote dos Bois, a qual está delimitado georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto de Latitude (Y) UTM 9088048.68 m e Longitude (X) UTM 825116.61 m (Meridiano Central: -39 - UTM: 24), o ponto de Latitude (Y) UTM 9088054.64 m e Longitude (X) UTM 825059.30 m (Meridiano Central: -39 - UTM: 24), o ponto de Latitude (Y) UTM 9087964.97 m e Longitude (X) UTM 825059.74 m (Meridiano Central: -39 - UTM: 24) e o ponto de Latitude (Y) UTM 9087964.55 m e Longitude (X) UTM 825117.09 m (Meridiano Central: -39 - UTM: 24), localizado no 4° DISTRITO da zona rural, neste município de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.823, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06822",
+   "short": "Lei 6822/2022",
+   "title": "Lei nº 6.822, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8836",
+   "first_law": "lei-2022-06822",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8836/lei_no_6.822-2021-pl8.874.pdf",
+     "sha256": "fa601fb3f7739bfd427adf0e682e15543cb37e02b1a8e05583f2836cd477cbab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.822, DE 10 DE MARÇO DE 2022.\nPROMULGADA Altera o Art. 2º da Lei Municipal nº 4.798, de 29 maio de 2009 e dá outras Providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O art. 2 º da Lei nº 4.798, de 29 maio de 2009, passará a vigorar com a seguinte redação:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2 º",
+       "kind": "article",
+       "text": "Art. 2 º O descumprimento do disposto na presente Lei sujeitará o infrator a multa no valor de R$500,00 (Quinhentos reais) UFM/PE.\nParágrafo único. A multa será atualizada anualmente pela variação do Índice de Preço ao Consumidor Amplo (IPCA), apurado pelo Instituto Brasileiro de Geografia e Estatística (IBGE).\nArt. 2º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.822, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06821",
+   "short": "Lei 6821/2022",
+   "title": "Lei nº 6.821, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8835",
+   "first_law": "lei-2022-06821",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8835/lei_no_6.821-2021-pl8.909.pdf",
+     "sha256": "1cde968d95a7abcfe7b8b05e1e4395b9c32241f39dac884b3fd413418608c3bc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.821, DE 10 DE MARÇO DE 2022.\nPROMULGADA Altera Lei nº 6.013/2018 e Proíbe a colocação de piercings em animais, com fins estéticos, no âmbito do município de Caruaru e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O artigo 2º da Lei 6.013, de 08 de janeiro de 2018 passa a vigorar com o acréscimo do inciso VIII e a seguinte redação:\nVIII - colocação de piercings em animais, com fins estéticos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.821, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06820",
+   "short": "Lei 6820/2022",
+   "title": "Lei nº 6.820, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8834",
+   "first_law": "lei-2022-06820",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8834/lei_no_6.820-2021-pl8.915.pdf",
+     "sha256": "dc4e40c998d122516f65dc7a6aa6c54a4e28cbcca06674775d79450b5642d755",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.820, DE 10 DE MARÇO DE 2022.\nPROMULGADA Altera a Lei nº 6.016 de 19 de janeiro de 2018 O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O art. 3º da Lei nº 6.016, de 19 de janeiro de 2018, passa a vigorar com a seguinte redação:\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O animal comunitário deve ser mantido na comunidade de origem mediante assinatura de termo integral de responsabilidade por um responsável- tratador, garantindo-lhe, em cooperação com a sociedade:\nI- adequadas condições de bem estar, saúde, higiene individual do animal, inclusive com controle de parasitoses, circulação de ar, acesso a sol e área coberta, garantindo-lhes comodidade, liberdade e segurança;\nII - Higiene ambiental com remoção diária e destino adequado dos dejetos dos animais;\nIII- Alimentação de boa qualidade e administrada em quantidade compatível com as necessidades da espécie e faixa etária de cada animal;\nIV - Água fresca, limpa e em quantidade farta;\n§ 2º Os custos com o disposto neste artigo são de responsabilidade do alimentante.\n§ 3º Os abrigos, comedouros e bebedouros de que trata este artigo devem ser colocados de forma a não prejudicar o trânsito de veículos e pessoas.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.820, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06819",
+   "short": "Lei 6819/2022",
+   "title": "Lei nº 6.819, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8833",
+   "first_law": "lei-2022-06819",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8833/lei_no_6.819-2021-pl8.924.pdf",
+     "sha256": "f0e864a8fe31568fc35b22bada96cf335227101ac3c3332932d224e5147d5e62",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.819, DE 10 DE MARÇO DE 2022.\nPROMULGADA Institui no âmbito do Município de Caruaru a semana de conscientização \"diga não à venda de animais\" e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no âmbito do município de Caruaru, a semana de conscientização \"diga não à venda de animais\", com o objetivo de reprimir a exploração comercial de animais em nossa cidade: Animais não são coisas e não podem ser tratados como meras mercadorias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta campanha passa a integrar o Calendário Oficial de Datas e Eventos do município de Caruaru a ser comemorado, anualmente, no mês de outubro, na primeira semana, de cada ano.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Na semana \"diga não à venda de animais poderão ser desenvolvidas ações, com os seguintes objetivos:\nI - promover debates sobre o tema;\nII - envolver a população, Órgãos da Administração, Instituições públicas e privadas, em ações que versem na conscientização: animal não é coisa;\nIII - realizar palestras de enfoque e conscientização nas escolas do município e em seus entes Administrativos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O Poder Executivo regulamentará a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.819, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06818",
+   "short": "Lei 6818/2022",
+   "title": "Lei nº 6.818, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8831",
+   "first_law": "lei-2022-06818",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8831/lei_no_6.818-2021-pl8.955.pdf",
+     "sha256": "3a4fb59512ca4cc8ae04d70f4ac591910c7bd0a1d84729d567821d0505b3f100",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.818, DE 10 DE MARÇO DE 2022.\nPROMULGADA Altera Lei Municipal 4.153/2002 de 17 de outubro de 2002.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O art. 1º da Lei Municipal 4.153/2002 de 17 de outubro de 2002 passa a vigorar com a seguinte redação:\n\"Art. 1º - Fica o Centro Municipal de Educação Infantil - CMEI, localizado na Rua Projetada, s/n, no Alto do Monte Bom Jesus, Município de Caruaru, denominado de CMEI Dom Antônio Soares Costa.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.818, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06817",
+   "short": "Lei 6817/2022",
+   "title": "Lei nº 6.817, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8830",
+   "first_law": "lei-2022-06817",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8830/lei_no_6.817-2021-pl8.962.pdf",
+     "sha256": "e7613326ef06f3227046aaf8ab4237d8cafb68d8f3534cd74e5319a8c00d6608",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.817, DE 10 DE MARÇO DE 2022.\nPROMULGADA Institui-se o Dia do Missionário Cristão, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no Calendário Oficial de Datas e Eventos do Município de Caruaru, o Dia do Missionário Cristão.\nParágrafo único: Esta homenagem far-se-á anualmente, sempre no segundo domingo de setembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - No Dia do Missionário Cristão, a sociedade civil organizada, poderá promover reuniões religiosas, palestras, seminários e atividades comemorativas da data, que deverão ser extensivas ao público em geral.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.817, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06816",
+   "short": "Lei 6816/2022",
+   "title": "Lei nº 6.816, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8829",
+   "first_law": "lei-2022-06816",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8829/lei_no_6.816-2021-pl8.979.pdf",
+     "sha256": "42b47b04a71fe2a4b2874c4fd760a3b37ece2e80b8b808e8b996663a4b468884",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.816, DE 10 DE MARÇO DE 2022.\nPROMULGADA Obriga todos os Pets Shops, no município de Caruaru, a afixar em local visível o comprovante de capacitação profissional de seus tosadores e banhistas.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Todos os estabelecimentos que oferecem os serviços de tosa, banho e estética animal, no município de Caruaru-PE, ficam obrigados a afixar em local visível ao público o comprovante de capacitação profissional de seus tosadores, banhistas e esteticistas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O descumprimento do disposto nesta Lei sujeitará o infrator a multa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.816, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06815",
+   "short": "Lei 6815/2022",
+   "title": "Lei nº 6.815, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8828",
+   "first_law": "lei-2022-06815",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8828/lei_no_6.815-2021-pl8.993.pdf",
+     "sha256": "5067819572963174ecc15bb13c57904cc3f3c8a25072f83809c14f244e135fd0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.815, DE 10 DE MARÇO DE 2022.\nPROMULGADA Acrescenta o inciso X, alínea \"a\" e \"b\", ao artigo 3º da Lei Municipal nº 6.039 de 28 de maio de 2018, que instituiu a Semana Municipal do idoso, a campanha de enfretamento a fraudes e abusos financeiraos a idosos, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. O artigo 3º da Lei Municipal nº 6.039/2018, passa a vigorar com o acréscimo da seguinte redação:\nX- Promover campanha de frente educativa e preventiva aos idosos contra fraudes e abusos econômicos na contratação de produtos e serviços oferecidos por instituições financeiras:\na- A frente educativa prestar-se-á a orientar e esclarecer o público idoso quanto aos riscos, vantagens e desvantagens inerentes à contratação de produtos e serviços oferecidos por instituições financeiras.\nb- A frente preventiva prestar-se-á a orientar o público idoso quanto aos métodos aptos a evitar golpes e fraudes na contratação de produtos e serviços oferecidos por instituições financeiras.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.815, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06814",
+   "short": "Lei 6814/2022",
+   "title": "Lei nº 6.814, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8827",
+   "first_law": "lei-2022-06814",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8827/lei_no_6.814-2021-pl9.043.pdf",
+     "sha256": "b689ca9f7b32da75a6ab2fff25e5af3d904b02745cb7c93097c7bae64e2f19c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.814, DE 10 DE MARÇO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA PEDRO ALCÂNTARA XAVIER.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada RUA PEDRO ALCÂNTARA XAVIER, antiga Rua Projetada 09, a qual tem início entre o lote 07 da quadra 14 e o lote 01 da quadra 17 (Planta 357) e termina entre o lote 22 da quadra 16 e o lote 16 da quadra 19 (Planta 357), constante no loteamento RESIDENCIAL SERRAS DO VALE (Planta 357), localizada no Bairro SERRAS DO VALE, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.814, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06811",
+   "short": "Lei 6811/2022",
+   "title": "Lei nº 6.811, de 10 de março de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8825",
+   "first_law": "lei-2022-06811",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8825/lei_no_6.811__pl-9128.pdf",
+     "sha256": "cd01c34b06f29a9ba15913a175ee1e3aa037c6987c8241315d459a080f927021",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.811, DE 10 DE MARÇO DE 2022.\nPROMULGADA Denomina CMEI e dá outras providências - CMEI ARTISTA PLÁSTICA LUÍSA CAVALCANTI MACIEL.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de CENTRO MUNICIPAL DE EDUCAÇÃO INFANTIL - CMEI ARTISTA PLÁSTICA LUÍSA CAVALCANTI MACIEL, que está edificado em parte do EC1 (Planta 322), o qual está delimitado georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto de Latitude (Y) UTM 9085175.41 m e Longitude (X) UTM 829056.45 m (Meridiano Central: -39 - UTM: 24), o ponto de Latitude (Y) UTM 9085176.00 m e Longitude (X) UTM 828977.06 m (Meridiano Central: -39 - UTM: 24), o ponto de Latitude (Y) UTM 9085133.85 m e Longitude (X) UTM 828988.87 m (Meridiano Central: -39 - UTM: 24) e o ponto de Latitude (Y) UTM 9085134.45 m e Longitude (X) UTM 829056.15 m (Meridiano Central: -39 - UTM:\n24), constante no loteamento VILA ANDORINHA II (Planta 322), localizada no Bairro ANDORINHA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 10 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.811, de 10 de março de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
