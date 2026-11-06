@@ -1,0 +1,1893 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "38 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2020-06570": {
+   "label": "Lei nº 6.570, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA SEVERINO SANTINO DA SILVA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8474",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06569": {
+   "label": "Lei nº 6.569, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA JOSEFA BEZERRA DA SILVA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8473",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06568": {
+   "label": "Lei nº 6.568, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA IVAN BARBEIRO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8472",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06567": {
+   "label": "Lei nº 6.567, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA ADEILTON LOURENÇO DA SILVA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8471",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06566": {
+   "label": "Lei nº 6.566, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências - AVENIDA BELÉM DO SÃO FRANCISCO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8470",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06565": {
+   "label": "Lei nº 6.565, de 29 de dezembro de 2020",
+   "title": "Altera o artigo 1º da Lei Municipal nº 2.246, de 21 de novembro de 1973. - AVENIDA DR. JOSÉ ERMÍRIO DE MORAES.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8469",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06564": {
+   "label": "Lei nº 6.564, de 29 de dezembro de 2020",
+   "title": "Denomina artéria conhecida popularmente - AVENIDA MARIA JOSÉ GERVÁSIO DO NASCIMENTO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8468",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06563": {
+   "label": "Lei nº 6.563, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA JOSÉ ANSELMO DE AZEVEDO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8467",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06562": {
+   "label": "Lei nº 6.562, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA LOURINALDO ANTONIO DA SILVA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8466",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06561": {
+   "label": "Lei nº 6.561, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA LOURIVAL JOSÉ DOS SANTOS.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8465",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06560": {
+   "label": "Lei nº 6.560, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA DAVID PEREIRA DO NASCIMENTO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8464",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06559": {
+   "label": "Lei nº 6.559, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA ANTONIO JOAQUIM CIRIACO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8463",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06558": {
+   "label": "Lei nº 6.558, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA MARIA ALVES DA SILVA FILHA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8462",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06557": {
+   "label": "Lei nº 6.557, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA VERONICE TÔRRES DA SILVA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8461",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06556": {
+   "label": "Lei nº 6.556, de 29 de dezembro de 2020",
+   "title": "Denomina Unidade Básica de Saúde no Município de Caruaru e dá outras providências. - UNIDADE BÁSICA DE SAÚDE ONOFRE BARROZO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8460",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06555": {
+   "label": "Lei nº 6.555, de 29 de dezembro de 2020",
+   "title": "Institui a semana municipal de valorização e preservação sexual na adolescência.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8459",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06554": {
+   "label": "Lei nº 6.554, de 29 de dezembro de 2020",
+   "title": "Denomina de RUA JOSÉ PEDRO MAURÍCIO DE SANTANA, a artéria popularmente conhecida pelo mesmo nome, localizada no Bairro Nova Caruaru, Caruaru-PE.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8458",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06553": {
+   "label": "Lei nº 6.553, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA QUITÉRIA EMILIA DA SILVA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8457",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06552": {
+   "label": "Lei nº 6.552, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA MANUEL JOSÉ DA SILVA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06551": {
+   "label": "Lei nº 6.551, de 29 de dezembro de 2020",
+   "title": "Denomina artéria conhecida popularmente - AVENIDA PROFESSORA MARIA ELÍSIA DE BARROS SILVA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8455",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06550": {
+   "label": "Lei nº 6.550, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA INGÁ.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8454",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06549": {
+   "label": "Lei nº 6.549, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA JOSÉ GILDO DE MELO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8453",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06548": {
+   "label": "Lei nº 6.548, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA AMBROSIO CORREIA DE ASSUNÇÃO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8452",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06547": {
+   "label": "Lei nº 6.547, de 29 de dezembro de 2020",
+   "title": "DENOMINA DE RUA MARIA FELIX DA SILVA , A VIA LOCAL ATUALMENTE CONHECIDA COMO VILA BARRA DE TAQUARA, NA TAQUARA DE CIMA. BAIRRO: NOSSA SENHORA DAS GRAÇAS.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06546": {
+   "label": "Lei nº 6.546, de 29 de dezembro de 2020",
+   "title": "DENOMINA DE RUA EDINALDO BALTAZAR DE MOURA, A VIA LOCAL ATUALMENTE CONHECIDA COMO RUA CAXUMBU, BAIRRO: POSTO AGAMENON.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8450",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06545": {
+   "label": "Lei nº 6.545, de 29 de dezembro de 2020",
+   "title": "DENOMINA DE RUA ALUIZIO JULIO DA SILVA, A VIA LOCAL ATUALMENTE CONHECIDA COMO RUA CAXUMBU, BAIRRO: POSTO AGAMENON.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8449",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06544": {
+   "label": "Lei nº 6.544, de 29 de dezembro de 2020",
+   "title": "DENOMINA DE RUA MARINETE ANTONIA DE ANDRADE, A VIA LOCAL ATUALMENTE CONHECIDA COMO RUA CAXUMBU, BAIRRO: POSTO AGAMENON.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8448",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06543": {
+   "label": "Lei nº 6.543, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA CANTOR TIM MAIA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8447",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06542": {
+   "label": "Lei nº 6.542, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA CORONEL LUDUGERO.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8446",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06541": {
+   "label": "Lei nº 6.541, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA COMERCIANTE JOÃO DO MURICI.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8445",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06540": {
+   "label": "Lei nº 6.540, de 29 de dezembro de 2020",
+   "title": "Altera o artigo 1º da Lei Municipal nº 5.584, de 13 de janeiro de 2016, e dá outras providências. - RUA NOVA AMSTERDÃ.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06539": {
+   "label": "Lei nº 6.539, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA TOM JOBIM.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8443",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06538": {
+   "label": "Lei nº 6.538, de 29 de dezembro de 2020",
+   "title": "Denomina logradouro e dá outras providências - PRAÇA JOÃO CÂNDIDO DA COSTA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8442",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06537": {
+   "label": "Lei nº 6.537, de 29 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - PRAÇA VEREADOR WANDERLEY FRANCISCO DE OLIVEIRA.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8441",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06536": {
+   "label": "Lei nº 6.536, de 29 de dezembro de 2020",
+   "title": "Denomina praça pública nesta cidade e dá outras providências - PRAÇA HORÁCIO BATISTA LEAL.",
+   "kind": "law",
+   "enacted": "2020-12-29",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8440",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06533": {
+   "label": "Lei nº 6.533, de 7 de dezembro de 2020",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA MARIA DE LOURDES SAMPAIO CARNEIRO",
+   "kind": "law",
+   "enacted": "2020-12-07",
+   "published": "2020-12-08",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8439",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06529": {
+   "label": "Lei nº 6.529, de 20 de agosto de 2020",
+   "title": "Dispõe sobre a vedação de interrupção da prestação dos serviços privados dos planos de saúde no município de Caruaru, por inadimplemento, durante o período de calamidade pública do COVID-19, no município de Caruaru.",
+   "kind": "law",
+   "enacted": "2020-08-20",
+   "published": "2020-08-20",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8422",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-06526": {
+   "label": "Lei nº 6.526, de 3 de agosto de 2020",
+   "title": "Dispõe sobre a suspensão do corte de água e energia enquanto permanecer decretada situação anormal, caracterizada como \"Estado de Calamidade Pública\", no âmbito do Município de Caruaru, em virtude da emergência de saúde pública de importância internacional decorrente do coronavírus.",
+   "kind": "law",
+   "enacted": "2020-08-03",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8419",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2020-06570",
+   "short": "Lei 6570/2020",
+   "title": "Lei nº 6.570, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8474",
+   "first_law": "lei-2020-06570",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8474/lei_6.570-2020_pl_8.452-2019.pdf",
+     "sha256": "cf5e0d541830371d1316c94117075e3681b1cfce9a74e20a32e7c72f27108d5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.570, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA SEVERINO SANTINO DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA SEVERINO SANTINO DA SILVA, a qual tem início georreferenciado no Siste-ma Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), no ponto de Latitude (Y) UTM 9081687.2517894 m e Longitude (X) UTM 826083.89432457 m (Meridiano Central: -39 - UTM: 24), e término no fim da via, no ponto de Latitude (Y) UTM 9081702.9383877 m e Longitude (X) UTM 826058.65015521 m (Meridiano Central: -39 - UTM: 24), situado no Bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.570, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06569",
+   "short": "Lei 6569/2020",
+   "title": "Lei nº 6.569, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8473",
+   "first_law": "lei-2020-06569",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8473/lei_6.569-2020_pl_8.454-2019.pdf",
+     "sha256": "99e32accdbcc251b62ecf9837bc8af6236bd6189e23ce29059402443825791d6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.569, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA JOSEFA BEZERRA DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA JOSEFA BEZERRA DA SILVA, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), no ponto de Latitude (Y) UTM 9081967.6208055 m e Longitude (X) UTM 826192.94480619 m (Meridiano Central: -39 - UTM: 24), e término no fim da via, no ponto de Latitude (Y) UTM 9081932.23931 m e Longitude (X) UTM 826187.16745896 m (Meridiano Central: -39 - UTM: 24), situado no Bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.569, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06568",
+   "short": "Lei 6568/2020",
+   "title": "Lei nº 6.568, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8472",
+   "first_law": "lei-2020-06568",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8472/lei_6.568-2020_pl_8.456-2019.pdf",
+     "sha256": "9265fc954cdfc136ff1c4dd540e7979dd233d86ee9ac3870bb8067fd8cfaf256",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.568, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA IVAN BARBEIRO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA IVAN BARBEIRO, antiga Via Local 05, a qual tem início entre o lote 44 da qua-dra 11 e o lote 01 da quadra 12 (Planta 358) e termina entre o lote 24 da quadra 11 e o lote 22 da quadra 12 (Planta 358), constante no loteamento LUAR DE CARUARU (Planta 358), localizada no Bairro SERRAS DO VALE, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.568, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06567",
+   "short": "Lei 6567/2020",
+   "title": "Lei nº 6.567, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8471",
+   "first_law": "lei-2020-06567",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8471/lei_6.567-2020_pl_8.463-2019.pdf",
+     "sha256": "56460e8ca7825a0f959b057dab937f96b1eb1a3dea3cf4aba2884a8194c647cd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.567, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA ADEILTON LOURENÇO DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA ADEILTON LOURENÇO DA SILVA, antiga Rua Projetada, a qual tem início entre o lote 08 da quadra J e o lote 01 da quadra K e termina entre o lote 5 da quadra J e o lote 04 da quadra K, constante no loteamento JARDIM VISTA ALEGRE (Planta 77), localizada no Bairro AGAMENON MAGALHÃES, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.567, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06566",
+   "short": "Lei 6566/2020",
+   "title": "Lei nº 6.566, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8470",
+   "first_law": "lei-2020-06566",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8470/lei_6.566-2020_pl_8.443-2019.pdf",
+     "sha256": "ddac032041496ea1c84ea3953ed1ce8e39aaaeacd779940930827668fad5c6c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.566, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências - AVENIDA BELÉM DO SÃO FRANCISCO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de AVENIDA BELÉM DO SÃO FRANCISCO, a qual tem início entre o lote 01 da quadra A (Planta 65) e lote 01 da quadra 01 (Planta 377) e termina entre o lote 01 da quadra H (Planta 65) e o lote 22 da quadra 10 (Planta 20), constante nos loteamentos JARDIM PANORAMA (Planta 20), NOVO HORIZONTE (Planta 65) e CONJUN-TO HABITACIONAL BOA VISTA II (Planta 377), localizada nos Bairros BOA VISTA e JARDIM PANORAMA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.566, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06565",
+   "short": "Lei 6565/2020",
+   "title": "Lei nº 6.565, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8469",
+   "first_law": "lei-2020-06565",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8469/lei_6.565-2020_pl_8.411-2019.pdf",
+     "sha256": "50c3851454555bc6044fde919b081d91f2fbb8c72d2b4d09c95a0d51f42a7367",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.565 DE 29 DE DEZEMBRO DE 2020.\nAltera o artigo 1º da Lei Municipal nº 2.246, de 21 de novembro de 1973. - AVENIDA DR. JOSÉ ERMÍRIO DE MORAES.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 1º da Lei Municipal nº 2.246, de 21 de novembro de 1973 passará a vigorar com a seguinte redação:\nArt. 1º Fica denominada de AVENIDA DR. JOSÉ ERMÍRIO DE MORAES, que tem início entre o lote 06 da qua-dra 19 e o lote 04 da quadra 20 e fim entre o lote 23 da quadra 25 e o lote 01 da quadra 24, constante no loteamento NOVA CARUARU (PLANTA 17), situado no bairro NOVA CARUARU, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.565, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06564",
+   "short": "Lei 6564/2020",
+   "title": "Lei nº 6.564, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8468",
+   "first_law": "lei-2020-06564",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8468/lei_6.564-2020_pl_8.407-2019.pdf",
+     "sha256": "8483e0711fad80fc1ec2a1e582de152549abccd9e6800bfc60b9ca349247f626",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.564, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria conhecida popularmente - AVENIDA MARIA JOSÉ GERVÁSIO DO NASCIMENTO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de AVENIDA MARIA JOSÉ GERVÁSIO DO NASCIMENTO, antiga Avenida Local 01, a qual tem início entre Área pública destinada para área verde 03 e o lote 01 da quadra A e termina entre o lote 01 da quadra K e o lote 06 da quadra L, constante no LOTEAMENTO NOVO INDIANÓPOLIS (Planta 367), localizada no Bairro MANOEL BEZERRA LOPES (NEZINHO DA CIPAN), nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.564, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06563",
+   "short": "Lei 6563/2020",
+   "title": "Lei nº 6.563, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8467",
+   "first_law": "lei-2020-06563",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8467/lei_6.563-2020_pl_8.439-2019.pdf",
+     "sha256": "3f43a40cb9e7b67fc0c0c2f42d7e13eb165fe62954d281a5a6ff03d866f7bdf6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.563, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA JOSÉ ANSELMO DE AZEVEDO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA JOSÉ ANSELMO DE AZEVEDO, antiga Rua 12, a qual tem início entre o lote 18 da quadra 38 e o lote 32 da quadra 39 (Planta 274) e termina entre o lote 01 da quadra 48 e a Área Verde o lote 15 da qua-dra 39 (Planta 274), constante no LOTEAMENTO PARQUE RESIDENCIAL DO CEDRO (Planta 274), localizada no Bairro RENDEIRAS, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.563, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06562",
+   "short": "Lei 6562/2020",
+   "title": "Lei nº 6.562, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8466",
+   "first_law": "lei-2020-06562",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8466/lei_6.562-2020_pl_8.437-2019.pdf",
+     "sha256": "e79570a5c9526a5d5dacba43fe29c5670ead81dd792ddedc4f1e5b5cff5f92e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.562, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA LOURINALDO ANTONIO DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA LOURINALDO ANTONIO DA SILVA, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000) no ponto de Latitude (Y) UTM 9081595.8712745 9081584.2610731 m e Longitude (X) UTM 825197.69433341 m (Meridiano Central: - 39 - UTM: 24), e término no ponto de Latitude (Y) UTM 9081537.6215158 m e Longitude (X) UTM 825217.19492041 m (Meridiano Central:\n-39 - UTM: 24), localizada no bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.562, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06561",
+   "short": "Lei 6561/2020",
+   "title": "Lei nº 6.561, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8465",
+   "first_law": "lei-2020-06561",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8465/lei_6.561-2020_pl_8.436-2019.pdf",
+     "sha256": "063bb87f9e8dcee2029259f29989eeb585221a622592c8d11f8a0ad33f1bc5da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.561, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA LOURIVAL JOSÉ DOS SANTOS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA LOURIVAL JOSÉ DOS SANTOS, atualmente conhecida como Rua da Inconfi-dência, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000) no ponto de Latitude (Y) UTM 9081595.8712745 m e Longitude (X) UTM 825273.86365219 m (Meridiano Central: - 39 - UTM: 24), e término no ponto de Latitude (Y) UTM 9081580.8827879 m e Longitude (X) UTM 825205.38774414 m (Meridiano Central: - 39 - UTM: 24), localizada no bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.561, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06560",
+   "short": "Lei 6560/2020",
+   "title": "Lei nº 6.560, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8464",
+   "first_law": "lei-2020-06560",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8464/lei_6.560-2020_pl_8.435-2019.pdf",
+     "sha256": "6ca0e04ef84b9e7855093742f1e69f6e61c6ca3a7f66ca6ac2044c73aed188b2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.560, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA DAVID PEREIRA DO NASCIMENTO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DAVID PEREIRA DO NASCIMENTO, atualmente conhecida como Rua da In-confidência, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIR-GAS 2000) no ponto de Latitude (Y) UTM 9080153.6047819 m e Longitude (X) UTM 828060.4866531 m (Meridiano Cen-tral: -39 - UTM: 24), e término no ponto de Latitude (Y) UTM 9079860.1570287 m e Longitude (X) UTM 828071.51140471 m (Meridiano Central: - 39 - UTM: 24), localizada no bairro AGAMENON MAGALHÃES, nesta cida-de de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.560, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06559",
+   "short": "Lei 6559/2020",
+   "title": "Lei nº 6.559, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8463",
+   "first_law": "lei-2020-06559",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8463/lei_6.559-2020_pl_8.434-2019.pdf",
+     "sha256": "6b9517785693711228c7e353a0f853f9c0d3d21cf331eb2c666795c2c783f8c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.559, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA ANTONIO JOAQUIM CIRIACO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA ANTONIO JOAQUIM CIRIACO, Rua Projetada conhecida atualmente como Rua Antonio Teles, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DA-TUM SIRGAS 2000) no ponto de Latitude (Y) UTM 9080063.6330547 m e Longitude (X) UTM 828100.60773965 m (Me-ridiano Central: -39 - UTM: 24), e término no ponto de Latitude (Y) UTM 9080060.3741065 m e Longitude (X) UTM 827945.11123721 m (Meridiano Central: -39 - UTM: 24), localizada no bairro AGAMENON MAGALHÃES, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.559, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06558",
+   "short": "Lei 6558/2020",
+   "title": "Lei nº 6.558, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8462",
+   "first_law": "lei-2020-06558",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8462/lei_6.558-2020_pl_8.432-2019.pdf",
+     "sha256": "843f990bdaec960263b11ceec8dd10c32898c04b307d16a21ebca520a506096e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.558, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA MARIA ALVES DA SILVA FILHA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MARIA ALVES DA SILVA FILHA, a qual tem início georreferenciado no Siste-ma Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000) no ponto de Latitude (Y) UTM 9081733.3381401 m e Longitude (X) UTM 825247.32046121 m (Meridiano Central: -39 - UTM: 24), e término no ponto de Latitude (Y) UTM 9081720.5962523 m e Longitude (X) UTM 825174.45048177 m (Meridiano Central: -39 - UTM: 24), lo-calizada no bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.558, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06557",
+   "short": "Lei 6557/2020",
+   "title": "Lei nº 6.557, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8461",
+   "first_law": "lei-2020-06557",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8461/lei_6.557-2020_pl_8.427-2019.pdf",
+     "sha256": "61341e319cda4a4054a0f9c965a3af12ca5a0ff4e63e2080344598e4b68a833b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.557, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA VERONICE TÔRRES DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA VERONICE TÔRRES DA SILVA, artéria conhecida atualmente como Rua Ca-xambu, antigas Rua Projetada e Rua Antônio Félix, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sis-tema de Projeção UTM e DATUM SIRGAS 2000) no ponto de Latitude (Y) UTM 9079897.0188943 m e Longitude (X) UTM 828027.68329581 m (Meridiano Central: -39 - UTM: 24), e término no ponto de Latitude (Y) UTM 9079892.9098437 m e Longitude (X) UTM 827837.99948466 m (Meridiano Central: -39 - UTM: 24), constante no loteamento JARDIM VIS-TA ALEGRE, localizada no bairro AGAMENON MAGALHÃES, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.557, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06556",
+   "short": "Lei 6556/2020",
+   "title": "Lei nº 6.556, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8460",
+   "first_law": "lei-2020-06556",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8460/lei_6.556-2020_pl_8.547-2020.pdf",
+     "sha256": "c54cf37a48298d2f825bf1711b1b4f2311178213047e41665fb4912bb93d43e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.556, DE 29 DE DEZEMBRO DE 2020.\nDenomina Unidade Básica de Saúde no Município de Caruaru e dá outras providências. - UNIDADE BÁSICA DE SAÚDE ONOFRE BARROZO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de UNIDADE BÁSICA DE SAÚDE ONOFRE BARROZO, localizada na Área Pública destinada a Equipamento Comunitário E-3 (Planta 368), a qual fica delimitada georreferenciada no Sistema Geodésico Brasi-leiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), na RUA MARIA BEZERRA DE ARAÚJO entre o ponto de Latitude (Y) UTM 9084299.7873171 m e Longitude (X) UTM 175105.22256736 m (Meridiano Central: -33 - UTM: 25) e o ponto de Latitude (Y) UTM 9084360.2932911 m e Longitude (X) UTM 175054.04906523 m (Meridiano Central: -33 - UTM: 25), na RUA R-23 entre o ponto de Latitude (Y) UTM 9084360.2932911 m e Longitude (X) UTM 175054.04906523 m (Meridiano Central: - 33 - UTM: 25) e o ponto de Latitude (Y) UTM 9084397.1739508 m e Longitude (X) UTM 175101.19254654 m (Meridiano Central: -33 - UTM: 25) e na RUA PROFESSORA MARIA FLOÊNCIO BEZERRA entre o ponto de Latitude (Y) UTM 9084397.1739508 m e Longitude (X) UTM 175101.19254654 m (Meridiano Central: - 33 - UTM: 25) e o ponto de Latitude (Y) UTM 9084299.7873171 m e Longitude (X) UTM 175105.22256736 m (Meridiano Cen-tral: -33 - UTM: 25), situada no loteamento CIDADE JARDIM II (Planta 368), Bairro SÃO JOÃO DA ESCÓCIA, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.556, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06555",
+   "short": "Lei 6555/2020",
+   "title": "Lei nº 6.555, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8459",
+   "first_law": "lei-2020-06555",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8459/lei_6.555-2020_pl_8.491-2020.pdf",
+     "sha256": "b53e578f953dcbdfdbc6b4ecd082415087cdd2a5bb0c0e36a622a645f5d5e39a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.555, DE 29 DE DEZEMBRO DE 2020.\nInstitui a semana municipal de valorização e preservação sexual na adolescência.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a semana de valorização e preservação sexual na adolescência no Município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A semana de valorização e preservação sexual na adolescência será realizada anualmente durante a terceira se-mana do mês de setembro.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A norma inserida no caput do art. 1º não afasta a aplicação da Lei Municipal 4.840/2009.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.555, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06554",
+   "short": "Lei 6554/2020",
+   "title": "Lei nº 6.554, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8458",
+   "first_law": "lei-2020-06554",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8458/lei_6.554-2020_pl_8.458-2019.pdf",
+     "sha256": "cb6494ff2517cd0eec3a13c3073d0709ac8686b23c8289bf77d676deb804e4db",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.554, DE 29 DE DEZEMBRO DE 2020.\nDenomina de RUA JOSÉ PEDRO MAURÍCIO DE SANTANA, a artéria popularmente conhecida pelo mesmo nome, localizada no Bairro Nova Caruaru, Caruaru-PE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA JOSÉ PEDRO MAURÍCIO DE SANTANA, a qual tem início entre o lote 41 da quadra P (Planta 305) e área não loteada e termina entre o lote 01 da quadra A (Planta 305) e o lote G da quadra 16 (Planta 144), constante nos loteamentos PLANALTO OLÍMPICO (Planta 144), SANTA INÊS (Planta 286) e BRISA SUAVE (Planta 305), localizada no Bairro NOVA CARUARU, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.554, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06553",
+   "short": "Lei 6553/2020",
+   "title": "Lei nº 6.553, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8457",
+   "first_law": "lei-2020-06553",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8457/lei_6.553-2020_pl_8.425-2019.pdf",
+     "sha256": "10b33d663fc6639d2d29cc53a2bf1e640da4251886bab87e06b82b52b29f7b98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.553, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA QUITÉRIA EMILIA DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA QUITÉRIA EMILIA DA SILVA, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000) no ponto de Latitude (Y) UTM 9081790.5472754 m e Longitude (X) UTM 825146.30188637 m (Meridiano Central: -39 - UTM: 24), e término no ponto de Latitude (Y) UTM 9081723.9170978 m e Longitude (X) UTM 825174.47518989 m (Meridiano Central: -39 - UTM: 24), lo-calizada no bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.553, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06552",
+   "short": "Lei 6552/2020",
+   "title": "Lei nº 6.552, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8456",
+   "first_law": "lei-2020-06552",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8456/lei_6.552-2020_pl_8.424-2019.pdf",
+     "sha256": "7546838199797be3810fcd202a9bbf1bb2699fcd3b0e5ba998c48490491cae30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.552, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA MANUEL JOSÉ DA SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MANUEL JOSÉ DA SILVA, a qual tem início georreferenciado no Sistema Geo-désico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000) no ponto de Latitude (Y) UTM 9081371.7104925 m e Longitude (X) UTM 825198.31764515 m (Meridiano Central: -39 - UTM: 24), e término no ponto de Latitude (Y) UTM 9081323.0704045 m e Longitude (X) UTM 825189.13442185 m (Meridiano Central: -39 - UTM: 24), localizada no bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.552, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06551",
+   "short": "Lei 6551/2020",
+   "title": "Lei nº 6.551, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8455",
+   "first_law": "lei-2020-06551",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8455/lei_6.551-2020_pl_8.400-2019.pdf",
+     "sha256": "ec26a2e3e018ceba735c06c50f2ac2f376752e69b10e764b56ea125fae1ed5c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.551, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria conhecida popularmente-AVENIDA PROFESSORA MARIA ELÍSIA DE BARROS SILVA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de AVENIDA PROFESSORA MARIA ELÍSIA DE BARROS SILVA, a qual tem início entre a Área pública destinada para área verde 05 (Planta 367) e o lote 01 da quadra 03 (Planta 351) e termina entre a Área destinada para área verde 03 e o lote 32 da quadra 12 (Planta 351), constante nos loteamentos LUAR DO SUMARÉ (Planta 351) e NOVO INDIANÓPOLIS (Planta 367), situado no bairro MANOEL BEZERRA LOPES (Nezinho da CIPAN), nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.551, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06550",
+   "short": "Lei 6550/2020",
+   "title": "Lei nº 6.550, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8454",
+   "first_law": "lei-2020-06550",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8454/lei_6.550-2020_pl_8.399-2019.pdf",
+     "sha256": "7515f59bc6f38bf1b8c0d676b94810a298ef4f4b5f90c8682a6dc43451477ca6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.550, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências - RUA INGÁ.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA INGÁ, antiga Via Local 09, a qual tem início entre o lote 01 da quadra J e o lote 13 da quadra L e termina entre o lote 01 da quadra I e o lote 13 da quadra K, constante no LOTEAMENTO NOVO INDIA-NÓPOLIS (Planta 367), localizada no Bairro MANOEL BEZERRA LOPES (NEZINHO DA CIPAN), nesta cidade de Caruaru- PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.550, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06549",
+   "short": "Lei 6549/2020",
+   "title": "Lei nº 6.549, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8453",
+   "first_law": "lei-2020-06549",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8453/lei_6.549-2020_pl_8.397-2019.pdf",
+     "sha256": "8c1ce7598ee68bd54e068435eb34f9da62004aacfed1ed4af0599d347aaeb541",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.549, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA JOSÉ GILDO DE MELO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA JOSÉ GILDO DE MELO, a qual tem início georreferenciado no Sistema Geodési-co Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), Latitude (Y) UTM 9082545.1552914m e Longitude (X) UTM 274242.30596508m (Meridiano Central: -33 - UTM: 25), e término no fim da via, Latitude (Y) UTM 9082399.0496353m e Longitude (X) UTM 274226.53201073m (Meridiano Central: -33 - UTM: 25), situado no Bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.549, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06548",
+   "short": "Lei 6548/2020",
+   "title": "Lei nº 6.548, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8452",
+   "first_law": "lei-2020-06548",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8452/lei_6.548-2020_pl_8.426-2019.pdf",
+     "sha256": "1087e478d900ac7bdcf44eec7554bc5195dc96a7185a2a2f1c88c652eeef255d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.548, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA AMBROSIO CORREIA DE ASSUNÇÃO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA AMBROSIO CORREIA DE ASSUNÇÃO, antiga Rua Projetada R-19, conhecida também como 3ª Travessa Juarez Távora e 3ª Travessa Professora Esmeralda Barros, qual tem início entre o lote 01 da qua-dra 16 e o lote 46 da quadra 17 e termina entre o lote 05 da quadra 16 e o lote 50 da quadra 17, constante no LOTEAMEN-TO JARDIM PANORAMA (Planta 20), localizado no Bairro JARDIM PANORAMA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.548, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06547",
+   "short": "Lei 6547/2020",
+   "title": "Lei nº 6.547, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8451",
+   "first_law": "lei-2020-06547",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8451/lei_6.547-2020_pl_8.396-2019.pdf",
+     "sha256": "e493c49af2d9ed390a348a88a2e114e77ee70be9c182a02b3460b8e8ea4f1e12",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.547, DE 29 DE DEZEMBRO DE 2020.\nDENOMINA DE RUA MARIA FELIX DA SILVA, A VIA LOCAL ATUALMENTE CONHECIDA COMO VILA BARRA DE TAQUARA, NA TAQUARA DE CIMA. BAIRRO: NOSSA SENHORA DAS GRAÇAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MARIA FELIX DA SILVA, a qual tem início georreferenciado no Sistema Geo-désico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), Latitude (Y) UTM 9081773.9840643 m e Longitu-de (X) UTM 825140.66539683 m (Meridiano Central: -39 - UTM: 24), e término no fim da via, Latitude (Y) UTM 9081767.2441097 m e Longitude (X) UTM 825004.98884474 m (Meridiano Central: -39 - UTM: 24), situado no Bairro NOSSA SENHORA DAS GRAÇAS, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.547, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06546",
+   "short": "Lei 6546/2020",
+   "title": "Lei nº 6.546, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8450",
+   "first_law": "lei-2020-06546",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8450/lei_6.546-2020_pl_8.395-2019.pdf",
+     "sha256": "6236b2040da00f59b548a2742db5e723466b10d83d1c49bf3d1c2b9831ba42a2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.546, DE 29 DE DEZEMBRO DE 2020.\nDENOMINA DE RUA EDINALDO BALTAZAR DE MOURA, A VIA LOCAL ATUALMENTE CONHECIDA COMO RUA CAXUMBU, BAIRRO:\nPOSTO AGAMENON.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA EDINALDO BALTAZAR DE MOURA, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), Latitude (Y) UTM 9080143.9570361 m e Longitude (X) UTM 828018.51377006 m (Meridiano Central: -39 - UTM: 24), e término no fim da via, Latitude (Y) UTM 9079838.3077963 m e Longitude (X) UTM 828032.7549022 m (Meridiano Central: -39 - UTM: 24), situado no Bair-ro AGAMENON MAGALHÃES, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.546, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06545",
+   "short": "Lei 6545/2020",
+   "title": "Lei nº 6.545, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8449",
+   "first_law": "lei-2020-06545",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8449/lei_6.545-2020_pl_8.394-2019.pdf",
+     "sha256": "1f255a42ec97f4ec95fcaf8f7ab16987cf1ca9869957c1043339a0f48dd52468",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.545, DE 29 DE DEZEMBRO DE 2020.\nDENOMINA DE RUA ALUIZIO JULIO DA SILVA, A VIA LOCAL ATUALMENTE CONHECIDA COMO RUA CAXUMBU, BAIRRO: POSTO AGAMENON.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA ALUIZIO JULIO DA SILVA, a qual tem início georreferenciado no Sistema Geo-désico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), Latitude (Y) UTM 9080135.3996528 m e Longitu-de (X) UTM 827978.75439579 m (Meridiano Central: -39 - UTM: 24), e término no fim da via, Latitude (Y) UTM 9079828.6352567 m e Longitude (X) UTM 827994.09002131 m (Meridiano Central: -39 - UTM: 24), situado no Bairro AGAMENON MAGALHÃES, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.545, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06544",
+   "short": "Lei 6544/2020",
+   "title": "Lei nº 6.544, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8448",
+   "first_law": "lei-2020-06544",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8448/lei_6.544-2020_pl_8.393-2019.pdf",
+     "sha256": "6af2783d567d32dadbf2880adc014a425cef49ae4ef6c4b70c5c1f6f585f4903",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.544, DE 29 DE DEZEMBRO DE 2020.\nDENOMINA DE RUA MARINETE ANTONIA DE ANDRADE, A VIA LOCAL ATUALMENTE CONHECIDA COMO RUA CAXUMBU, BAIRRO:\nPOSTO AGAMENON.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MARINETE ANTONIA DE ANDRADE, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), Latitude (Y) UTM 9080123.5213189 m e Longitude (X) UTM 827938.97008725 m (Meridiano Central: -39 - UTM: 24), e término no fim da via, Latitude (Y) UTM 9079837.7978221 m e Longitude (X) UTM 827953.36153639 m (Meridiano Central: -39 - UTM: 24), situado no Bairro AGAMENON MAGALHÃES, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.544, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06543",
+   "short": "Lei 6543/2020",
+   "title": "Lei nº 6.543, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8447",
+   "first_law": "lei-2020-06543",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8447/lei_6.543-2020_pl_8.382-2019.pdf",
+     "sha256": "263c50bf42a3f582329f907fa4befc96819508ff9dc346892e7878cef0016424",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.543, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA CANTOR TIM MAIA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA CANTOR TIM MAIA, antiga Rua Projetada R-4, a qual tem início entre o lote 01 da quadra K e o lote 01 da quadra F e termina entre o lote 12 da quadra E e o lote 14 da quadra G, constante no LOTEA-MENTO JARDIM OCIDENTAL (Planta 164), localizada no Bairro UNIVERSITÁRIO, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.543, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06542",
+   "short": "Lei 6542/2020",
+   "title": "Lei nº 6.542, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8446",
+   "first_law": "lei-2020-06542",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8446/lei_6.542-2020_pl_8.378-2019.pdf",
+     "sha256": "4f36ddddcb457b04a19ce91a530a25aa9e0d8f9a4cdefe00407e4253445301cb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.542, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências - RUA CORONEL LUDUGERO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA CORONEL LUDUGERO, a qual tem início georreferenciado no Sistema Geodési-co Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), no ponto de Latitude (Y) UTM 9082499.6217041 m e Longitude (X) UTM 171967.10612725 m (Meridiano Central: -33 - UTM: 25), e término no ponto de Latitude (Y) UTM 9082517.2906301 m e Longitude (X) UTM 171813.69821665 m (Meridiano Central: -33 - UTM: 25), situado no Bairro SÃO FRANCISCO, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.542, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06541",
+   "short": "Lei 6541/2020",
+   "title": "Lei nº 6.541, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8445",
+   "first_law": "lei-2020-06541",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8445/lei_6.541-2020_pl_8.362-2019.pdf",
+     "sha256": "b6e686398860d0cc565ec0538f2a217017b72a2e353d2cb2178242c125a5cb71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.541, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - RUA COMERCIANTE JOÃO DO MURICI.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA COMERCIANTE JOÃO DO MURICI, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), Latitude (Y) UTM 9082313.7576084m e Longitude (X) UTM 172721.63834722m (Meridiano Central: -33 - UTM: 25), e término no fim da via, Latitude (Y) UTM 9081406.7635919m e Longitude (X) UTM 172676.6038762m (Meridiano Central: -33 - UTM: 25), situado nos Bairros PE-TRÓPOLIS e VASSOURAL, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.541, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06540",
+   "short": "Lei 6540/2020",
+   "title": "Lei nº 6.540, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8444",
+   "first_law": "lei-2020-06540",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8444/lei_6.540-2020_pl_8.351-2019.pdf",
+     "sha256": "d5c92fd96035fee5825b8ffc8ff53ab0f2ddec6d58aed875f4a72e3fc89445c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.540, DE 29 DE DEZEMBRO DE 2020.\nAltera o artigo 1º da Lei Municipal nº 5.584, de 13 de janeiro de 2016 e dá outras providências. - RUA NOVA AMSTERDÃ.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 1º da Lei Municipal nº 5.584, de 13 de janeiro de 2016 passará a vigorar com a seguinte redação:\nArt. 1º Fica denominada de RUA NOVA AMSTERDÃ, a antiga Via Local 02, que tem início entre o lote 01 da qua-dra 04 e o lote 05 da quadra 02 (Planta 304) e fim entre o lote 21 da quadra 04 e o lote 23 da quadra 03 (Planta 304), constante no loteamento PARQUE RESIDENCIAL MONTE SINAI (PLANTA 304), situado no bairro DE-PUTADO JOSÉ ANTÔNIO LIBERATO, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.540, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06539",
+   "short": "Lei 6539/2020",
+   "title": "Lei nº 6.539, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8443",
+   "first_law": "lei-2020-06539",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8443/lei_6.539-2020_pl_8.344-2019.pdf",
+     "sha256": "568b3a0a8c4398c261dbc267ddd3dfb2de1637e7404503177901aa572da4448b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.539, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências - RUA TOM JOBIM.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA TOM JOBIM, antigas Rua Projetada Nº 38 e Rua Projetada Nº 49, a qual tem iní-cio entre o lote 26 da quadra BO e o lote 01 da quadra BP e termina entre o lote 22 da quadra CM e o lote 23 da quadra CL, constante no loteamento VIANA & MOURA XIQUE-XIQUE (Planta 360), localizada no Bairro ANDORINHA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.539, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06538",
+   "short": "Lei 6538/2020",
+   "title": "Lei nº 6.538, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8442",
+   "first_law": "lei-2020-06538",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8442/lei_6.538-2020_pl_8.260-2019.pdf",
+     "sha256": "be14310a8b9c446ba2842d0ba521660adbe559b76734c410ca621c38b8e25941",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.538, DE 29 DE DEZEMBRO DE 2020.\nDenomina logradouro e dá outras providências. - PRAÇA JOÃO CÂNDIDO DA COSTA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de PRAÇA JOÃO CÂNDIDO DA COSTA, a qual fica delimitada georreferenciada no Sis-tema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), na RUA MARTINS AFONSO entre o ponto com Latitude (Y) UTM 9082194.96843 m e Longitude (X) UTM 171642.993876 m (Meridiano Central: -33 - UTM:\n25) e o ponto de Latitude (Y) UTM 9082179.30516 m e Longitude (X) UTM 171621.0576 m (Meridiano Central: -33 - UTM: 25), no prolongamento da RUA MARIA CELESTINA DE QUEIRÓS entre o ponto com Latitude (Y) UTM 9082179.30516 m e Longitude (X) UTM 171621.0576 m (Meridiano Central: -33 - UTM: 25) e o ponto de Latitude (Y) UTM 9082171.68881 m e Longitude (X) UTM 171638.757909 m (Meridiano Central: -33 - UTM: 25) e na RUA RADIA-LISTA CÉSAR VIEIRA entre o ponto com Latitude (Y) UTM 9082171.68881 m e Longitude (X) UTM 171638.757909 m (Meridiano Central: -33 - UTM: 25) e o ponto de Latitude (Y) UTM 9082194.96843 m e Longitude (X) UTM 171642.993876 m (Meridiano Central: -33 - UTM: 25) situada no Bairro SÃO FRANCISCO, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.538, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06537",
+   "short": "Lei 6537/2020",
+   "title": "Lei nº 6.537, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8441",
+   "first_law": "lei-2020-06537",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8441/lei_6.537-2020_pl_8.236-2019.pdf",
+     "sha256": "f28cbab769a9ef8f3de1b66831482f47b777c0340dbae2cf2e3087f8b50fa5f1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.537, DE 29 DE DEZEMBRO DE 2020.\nDenomina artéria nesta cidade e dá outras providências. - PRAÇA VEREADOR WANDERLEY FRANCISCO DE OLIVEIRA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de PRAÇA VEREADOR WANDERLEY FRANCISCO DE OLIVEIRA, a qual fica deli-mitada georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto V1 com Latitude (Y) UTM 9106728.9615222 m e Longitude (X) UTM 172395.70651443 m (Meridiano Central: -33 - UTM: 25) e o ponto V2 de Latitude (Y) UTM 9106731.3443046 m e Longitude (X) UTM 172418.85835494 m (Meridiano Central: -33 - UTM: 25), entre o ponto V2 com Latitude (Y) UTM 9106731.3443046 m e Longitude (X) UTM 172418.85835494 m (Meridiano Central: -33 - UTM: 25) (Meridiano Central: -33 - UTM: 25) e o ponto V3 de Latitude (Y) UTM 9106699.2505378 m e Longitude (X) UTM 172420.19556733 m (Meridiano Central: -33 - UTM: 25), entre o ponto V3 de Latitude (Y) UTM 9106699.2505378 m e Longitude (X) UTM 172420.19556733 m (Meridiano Central: -33 - UTM:\n25) e o ponto V4 de Latitude (Y) UTM 9106697.9907924 m e Longitude (X) UTM 172399.24214779 m (Meridiano Central:\n-33 - UTM: 25), e entre o ponto V4 de Latitude (Y) UTM 9106697.9907924 m e Longitude (X) UTM 172399.24214779 m (Meridiano Central: -33 - UTM: 25) e o ponto V1 com Latitude (Y) UTM 9106728.9615222 m e Longitude (X) UTM 172395.70651443 m (Meridiano Central: -33 - UTM: 25), situada na COMUNIDADE DO JUÁ, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.537, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06536",
+   "short": "Lei 6536/2020",
+   "title": "Lei nº 6.536, de 29 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8440",
+   "first_law": "lei-2020-06536",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-29",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8440/lei_6.536-2020_pl_8.226-2019.pdf",
+     "sha256": "5454d81ca0292d80ac24a83668a6899aee9b3bf6553ef1360710baa6374ff22d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.536, DE 29 DE DEZEMBRO DE 2020.\nDenomina praça pública nesta cidade e dá outras providências - PRAÇA HORÁCIO BATISTA LEAL.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de PRAÇA HORÁCIO BATISTA LEAL, no entorno da Igreja de São Pedro, Localizada na Rua São Pedro, a qual fica delimitada georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto V1 com Latitude (Y) UTM 9085974.8533018 m e Longitude (X) UTM 182390.64589516 m (Meridiano Central: -33 - UTM: 25) e o ponto V2 de Latitude (Y) UTM 9085976.031964 m e Longitu-de (X) UTM 182400.56158862 m (Meridiano Central: -33 - UTM: 25), entre o ponto V2 com Latitude (Y) UTM 9085976.031964 m e Longitude (X) UTM 182388.11024804 m (Meridiano Central: -33 - UTM: 25) (Meridiano Central: -33 - UTM: 25) e o ponto V3 de Latitude (Y) UTM 9086172.9771071 m e Longitude (X) UTM 182383.69969459 m (Meridiano Central: -33 - UTM: 25), entre o ponto V3 de Latitude (Y) UTM 9086172.9771071 m e Longitude (X) UTM 182383.69969459 m (Meridiano Central: -33 - UTM: 25) e o ponto V4 de Latitude (Y) UTM 9086172.9452104 m e Longi-tude (X) UTM 182383.69969459 m (Meridiano Central: -33 - UTM: 25), entre o ponto V4 de Latitude (Y) UTM 9086172.9452104 m e Longitude (X) UTM 182383.69969459 m (Meridiano Central: -33 - UTM: 25) e o ponto V5 com La-titude (Y) UTM 9086119.7830009 m e Longitude (X) UTM 182379.67339327 m (Meridiano Central: -33 - UTM: 25), ente o ponto V5 com Latitude (Y) UTM 9086119.7830009 m e Longitude (X) UTM 182379.67339327 m (Meridiano Central: -33 - UTM: 25) e o ponto V6 com Latitude (Y) UTM 9086107.5833794 m e Longitude (X) UTM 182376.45354385 m (Meridia-no Central: -33 - UTM: 25), e finalizando o ponto V6 com Latitude (Y) UTM 9086107.5833794 m e Longitude (X) UTM 182376.45354385 m (Meridiano Central: -33 - UTM: 25) e o ponto V1 com Latitude (Y) UTM 9085974.8533018 m e Lon-gitude (X) UTM 182390.64589516 m (Meridiano Central: -33 - UTM: 25), situada na VILA DE GONÇALVES FERREI-RA, 3º DISTRITO DA ZONA RURAL, no município de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 29 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.536, de 29 de dezembro de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06533",
+   "short": "Lei 6533/2020",
+   "title": "Lei nº 6.533, de 7 de dezembro de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8439",
+   "first_law": "lei-2020-06533",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-08",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8439/lei_promulgada.pdf",
+     "sha256": "479b7c6261fa914d434f4156f492e81a0aa042ed0560fef8566ed3b8b2e84e8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6533, DE 07 DE DEZEMBRO DE 2020 Denomina artéria nesta cidade e dá outras providências - RUA MARIA DE LOURDES SAMPAIO CARNEIRO O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a CâmaraMunicipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA MARIA DE LOURDES SAMPAIO CARNEIRO, antiga Rua Projetada 03, a qual tem início entre o lote 38 da quadra 05 e o lote 01 da quadra 07 (Planta 357) e termina entre o lote 20 da quadra 05 e o lote 19 da quadra 07 (Planta 357), constante no loteamento RESIDENCIAL SERRAS DO VALE (Planta 357), localizada no Bairro SERRAS DO VALE, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada à Senhora Prefeita do Município de Caruaru, determinar ao órgão competente da Municipalidade, que proceda à confecção e posterior afixação da placa alusiva à denominação prevista no artigo anterior, bem como comunicar ao Correios, para o devido cadastramento no CEP - Código de Endereçamento Postal, à CELPE e à COMPESA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 07 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.533, de 7 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06529",
+   "short": "Lei 6529/2020",
+   "title": "Lei nº 6.529, de 20 de agosto de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8422",
+   "first_law": "lei-2020-06529",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-08-20",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8422/lei_6529_de_03_de_agosto_de_2020.pdf",
+     "sha256": "8b5e0d869cc58de8ab7b7349cc2d8053ef1041da78187e30b05853bcd332eeea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6529, DE 20 DE AGOSTO DE 2020.\nDispõe sobre a vedação de interrupção da prestação dos serviços privados dos planos de saúde no município de Caruaru, por inadimplemento, durante o período de calamidade pública do COVID-19, no município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica vedada, no âmbito do município de Caruaru, a interrupção da prestação dos serviços privados dos planos de saúde em decorrência de inadimplemento do usuário, enquanto permanecer decretada situação anormal, caracterizada como \"Estado de Calamidade Pública\", no âmbito do Município de Caruaru, em virtude da emergência de saúde pública de importância internacional decorrente do coronavírus, estabelecida pelo Decreto Municipal nº 027, de 26 de março de 2020, alterado pelo Decreto Municipal nº 039, de 20 de abril de 2020, ou pelos seus sucessivos atos normativos que prorrogarem a sua vigência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O descumprimento ao disposto na presente Lei ensejará a aplicação de multa pelo órgão responsável pela fiscalização.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação e terá vigência durante o período que vigorar a calamidade pública no município de Caruaru.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 20 de agosto de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.529, de 20 de agosto de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-06526",
+   "short": "Lei 6526/2020",
+   "title": "Lei nº 6.526, de 3 de agosto de 2020",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8419",
+   "first_law": "lei-2020-06526",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-08-03",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2020/8419/lei_6526_de_03_de_agosto_de_2020.pdf",
+     "sha256": "ace8968f1892eed6f736a31ee3308d711472a45797b8c19fde70e49073482196",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6526, DE 03 DE AGOSTO DE 2020.\nDispõe sobre a suspensão do corte de água e energia enquanto permanecer decretada situação anormal, caracterizada como \"Estado de Calamidade Pública\", no âmbito do Município de Caruaru, em virtude da emergência de saúde pública de importância internacional decorrente do coronavírus.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam suspensos os cortes, por falta de pagamento, no fornecimento dos serviços de água e energia elétrica no Município de Caruaru enquanto permanecer decretada situação anormal, caracterizada como \"Estado de Calamidade Pública\", no âmbito do Município de Caruaru, em virtude da emergência de saúde pública de importância internacional decorrente do coronavírus, estabelecida pelo Decreto Municipal nº 027, de 26 de março de 2020, alterado pelo Decreto Municipal nº 039, de 20 de abril de 2020.\n§ 1º O período de suspensão dos cortes será igual ao estabelecido para a situação anormal caracterizada como \"Estado de Calamidade Pública\", conforme disposto no Decreto Municipal.\n§2º Havendo prorrogação da situação anormal caracterizada como \"Estado de Calamidade Pública\", a suspensão de que trata este artigo será renovada por igual período ao fixado em novo Decreto da Chefe do Poder Executivo Municipal.\n§3º Após o fim da suspensão prevista no caput, as concessionárias de serviço público, antes de proceder a interrupção do serviço em razão da inadimplência, deverão possibilitar a renegociação dos débitos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 03 de agosto de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.526, de 3 de agosto de 2020; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
