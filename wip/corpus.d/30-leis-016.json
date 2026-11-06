@@ -1,0 +1,752 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "14 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-06900": {
+   "label": "Lei nº 6.900, de 26 de setembro de 2022",
+   "title": "Institui no Município de Caruaru o \"Dia Municipal do Tradutor/intérprete de língua Brasileira de Sinais - Libras\".",
+   "kind": "law",
+   "enacted": "2022-09-26",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9038",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06897": {
+   "label": "Lei nº 6.897, de 19 de agosto de 2022",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA VENCESLAU VASCONCELOS.",
+   "kind": "law",
+   "enacted": "2022-08-19",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9019",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06896": {
+   "label": "Lei nº 6.896, de 19 de agosto de 2022",
+   "title": "Dispõe sobre a denominação de artéria desta cidade e dá outras providências - Rua Cidália Régia Pessoa e Santos Souto.",
+   "kind": "law",
+   "enacted": "2022-08-19",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9020",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06893": {
+   "label": "Lei nº 6.893, de 11 de agosto de 2022",
+   "title": "Denomina artéria nesta cidade e dá outras providências - RUA JOÃO MOTA.",
+   "kind": "law",
+   "enacted": "2022-08-11",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8996",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06879": {
+   "label": "Lei nº 6.879, de 1 de junho de 2022",
+   "title": "Institui o Dia para El Shaday Arquiteto do Universo, no município de Caruaru, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8947",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06878": {
+   "label": "Lei nº 6.878, de 1 de junho de 2022",
+   "title": "Dispõe sobre a proibição de homenagens a escravocratas, ou condenados com sentença transitado em julgado pela pratica de crimes contra direitos humanos, exploração do trabalho escravo, racismo e injúria racial, ou eventos históricos ligados a essas praticas, no âmbito da Administração Municipal direta e indireta.",
+   "kind": "law",
+   "enacted": "2022-06-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8945",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06877": {
+   "label": "Lei nº 6.877, de 1 de junho de 2022",
+   "title": "Institui o \"Dia do/a Profissional da Dança\", cria a \"Semana Cultural da Dança\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-06-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8944",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06876": {
+   "label": "Lei nº 6.876, de 1 de junho de 2022",
+   "title": "Denomina logradouro nesta cidade e dá outras providências - PRAÇA OS IGUAIS.",
+   "kind": "law",
+   "enacted": "2022-06-01",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8943",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06862": {
+   "label": "Lei nº 6.862, de 10 de maio de 2022",
+   "title": "Institui no Município de Caruaru a Semana de conscientização do descarte correto do lixo e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8915",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06861": {
+   "label": "Lei nº 6.861, de 10 de maio de 2022",
+   "title": "Institui no calendário de eventos oficiais do município de Caruaru-PE a Semana Municipal de Educação Física e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8914",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06860": {
+   "label": "Lei nº 6.860, de 10 de maio de 2022",
+   "title": "Institui a Semana de Prevenção e Combate ao AVC (Acidente Vascular Cerebral) no âmbito do Município de Caruaru.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8913",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06859": {
+   "label": "Lei nº 6.859, de 10 de maio de 2022",
+   "title": "Inclui o Dia em Memória às Vítimas da Covid-19 no Calendário Oficial do Município de Caruaru e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06858": {
+   "label": "Lei nº 6.858, de 10 de maio de 2022",
+   "title": "Fica assegurada a livre circulação de voluntários em ação individual ou vinculada a alguma instituição para prestação de auxílio à população e aos animais.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8911",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-06857": {
+   "label": "Lei nº 6.857, de 10 de maio de 2022",
+   "title": "Institui a \"Semana Roxa\", destinada ao conhecimento e conscientização sobre a síndrome de \"Fibromialgia\", no Município de Caruaru e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8910",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-06900",
+   "short": "Lei 6900/2022",
+   "title": "Lei nº 6.900, de 26 de setembro de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9038",
+   "first_law": "lei-2022-06900",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-26",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9038/lo_6900-2022-pl9082-2021.pdf",
+     "sha256": "8ada603338fc90dc27674b184c1b0c57b7da18e4e00df1a1168e87effbbb0c49",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.900, DE 26 DE SETEMBRO DE 2022.\nPROMULGADA Institui no Município de Caruaru o \"Dia Municipal do Tradutor/intérprete de língua Brasileira de Sinais - Libras.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art 1º",
+       "kind": "article",
+       "text": "Art 1º Fica instituído no Município de Caruaru o \"Dia Municipal do tradutor/intérprete da Língua Brasileira de Sinais - Libras\", que será comemorado anualmente no dia 30 de setembro.\nParágrafo Único - O referido dia será incluído no calendário Oficial do Município, sendo uma data marcada para a realização de eventos com a finalidade de valorizar e divulgar a importância do trabalho desses profissionais, que são responsáveis pela comunicação entre surdos, e ouvintes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, segunda-feira, 26 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.900, de 26 de setembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06897",
+   "short": "Lei 6897/2022",
+   "title": "Lei nº 6.897, de 19 de agosto de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9019",
+   "first_law": "lei-2022-06897",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9019/autografo_do_pl__6897_pl_8041.pdf",
+     "sha256": "3cc3d02ae4aa32d9f872ee871a30bfda5ddecc8eee8e97337759e5ea0b00ca2a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.897, DE 19 DE AGOSTO DE 2022.\nPROMULGADA Denomina artéria no Município de Caruaru e dá outras providências - RUA VENCESLAU VASCONCELOS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA VENCESLAU VASCONCELOS a antiga Rua Projetada 10, a qual tem início entre o lote 09 da quadra Q.F e o lote 12 da quadra Q.G e término no Equipamento Comunitário 01 da quadra Q.K (Planta 507) e o lote 06 da quadra B (Planta 512), constante no loteamento PARQUE RESIDENCIAL ALDAGISA NUNES III (PLANTA 507) e PARQUE RESIDENCIAL ALDAGISA NUNES III (Planta 512), situada no Bairro CIDADE ALTA, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 19 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.897, de 19 de agosto de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06896",
+   "short": "Lei 6896/2022",
+   "title": "Lei nº 6.896, de 19 de agosto de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/9020",
+   "first_law": "lei-2022-06896",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-19",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/9020/lei_6896_2022_pl_5218-2004.pdf",
+     "sha256": "57b7db1ea98255c2c315ef0c0df4b2119b276837b9486425c8d9ff35ad182ce1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.896, DE 19 DE AGOSTO DE 2022.\nPROMULGADA Dispõe sobre a denominação de artéria desta cidade e dá outras providências - Rua Cidália Régia Pessoa e Santos Souto.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de Rua Cidália Régia Pessoa e Santos Souto a atual Rua Projetada 03, no Loteamento Serranópolis, nesta Cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica ainda autorizado o Chefe do Poder Executivo a determinar ao setor competente da municipalidade, à confecção e posterior afixação da placa alusiva que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogem-se as disposições em contrário.\nCâmara Municipal de Caruaru, Estado de Pernambuco, sexta-feira, 19 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.896, de 19 de agosto de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06893",
+   "short": "Lei 6893/2022",
+   "title": "Lei nº 6.893, de 11 de agosto de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8996",
+   "first_law": "lei-2022-06893",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-11",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8996/lei_6893-2022_pl_7398-2017.pdf",
+     "sha256": "e5fcc5f68c59adadc62676a88bd40e4f2fc58cb68bec771b4628c79e679ef989",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.893, DE 11 DE AGOSTO DE 2022.\nPROMULGADA Denomina artéria nesta cidade e dá outras providências - RUA JOÃO MOTA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Rua João Mota, a atual Rua Projetada a qual que tem início entre o lote 18 da quadra F e o lote 1 da quadra T e termina entre o lote 33 da quadra F e a quadra T, constante no loteamento Zefinha Mota (planta 301), localizada no Bairro João Mota, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Senhora Prefeita do Município de Caruaru, determinar ao órgão competente da Municipalidade, que proceda à confecção e posterior afixação d aplaca alusiva à denominação de que trata o artigo anterior, bem como comunicar aos Correios para o devido cadastramento no CEP-Código de Endereçamento Postal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quinta-feira, 11 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.893, de 11 de agosto de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06879",
+   "short": "Lei 6879/2022",
+   "title": "Lei nº 6.879, de 1 de junho de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8947",
+   "first_law": "lei-2022-06879",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8947/lei_6879_2022_pl_9161-2021.pdf",
+     "sha256": "9d54dea2488387a25c13ca9f8948c3b2c20ca89ab32ecad0653ba2f47d3bab4b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.879, DE 01 DE JUNHO DE 2022.\nPROMULGADA Institui o Dia para El Shaday Arquiteto do Universo, no município de Caruaru, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído, no calendário oficial do município de Caruaru, o Dia Municipal para El Shaday Arquiteto do Universo, a ser comemorado no terceiro domingo de outubro, de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A data ora instituída tem como propósito estimular, no âmbito local, ações com a propagação do Evangelho de Deus.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 01 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.879, de 1 de junho de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06878",
+   "short": "Lei 6878/2022",
+   "title": "Lei nº 6.878, de 1 de junho de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8945",
+   "first_law": "lei-2022-06878",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8945/lei_6878_2022_pl_9089-2021.pdf",
+     "sha256": "b40831195a42227c999c9e17fbd2a3a034a04214e8d3b4262b99749dffcbf912",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.878, DE 01 DE JUNHO DE 2022.\nPROMULGADA Dispõe sobre a proibição de homenagens a escravocratas, ou condenados com sentença transitado em julgado pela pratica de crimes contra direitos humanos, exploração do trabalho escravo, racismo e injúria racial, ou eventos históricos ligados a essas praticas, no âmbito da Administração Municipal direta e indireta.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam proibidas as homenagens a escravocratas e a eventos históricos ligados ao exercício da prática escravista, no âmbito da Administração Municipal Direta e Indireta.\n§ 1º- Para efeito desta Lei, consideram-se escravocratas todos agentes sociais individuais ou coletivos envolvidos com a ordem escravista no Brasil, inclusive:\nI. - Os detentores de escravos;\nII. - Os defensores da ordem escravista.\n§ 2º- A vedação descrita no caput deste artigo aplica-se, tanto a denominação de logradouros públicos, de prédios municipais, locais públicos em geral, como a edificação e instalação de bustos, estátuas e monumentos pelo Poder Público Municipal da Cidade de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- A vedação que dispõe esta lei se estende também às pessoas que tenham sido condenadas com sentenças transitadas em julgado pela prática de crimes contra os direitos humanos, exploração do trabalho escravo, racismo e injúria racial.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A não observação do disposto nesta lei ensejará ato de improbidade administrativa.\nParágrafo único - Os responsáveis pelos atos de improbidade ficarão sujeitos às cominações previstas no art. 12, inciso III da Lei nº 8.429 de 02 de Junho de 1992.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 01 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.878, de 1 de junho de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06877",
+   "short": "Lei 6877/2022",
+   "title": "Lei nº 6.877, de 1 de junho de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8944",
+   "first_law": "lei-2022-06877",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8944/lei_6877_2022_pl_8929-2021.pdf",
+     "sha256": "7fa51486176b7cabfbf32abae37da5ed1ac003c8bb9593ccd6c4c8e616908473",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.877, DE 01 DE JUNHO DE 2022.\nPROMULGADA Institui o \"Dia do/a Profissional da Dança\", cria a \"Semana Cultural da Dança\" e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica reconhecido no Município de Caruaru o \"Dia do/a Profissional da Dança\" e a \"Semana Cultural de Dança\" a serem comemorados anualmente no dia 29 de abril e na semana do dia 29 de abril, respectivamente, tendo a última o objetivo de estimular e aprimorar a arte da dança no município, contemplando toda a sua diversidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São objetivos da Semana Cultural da dança:\nI - valorização dos/as profissionais da dança e todos/as os/as integrantes de grupos de danças do município de Caruaru;\nII - oportunizar experiências múltiplas para a população de todas as faixas etárias, promovendo a descoberta da arte da dança em suas variadas modalidades, como prática integrativa e inclusiva;\nIII - promover espaços de valorização troca de experiências e cooperação entre grupos de danças;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 01 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.877, de 1 de junho de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06876",
+   "short": "Lei 6876/2022",
+   "title": "Lei nº 6.876, de 1 de junho de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8943",
+   "first_law": "lei-2022-06876",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-01",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8943/lei_6876_2022_pl_8751-2021.pdf",
+     "sha256": "46b9c5a056a9c404247c9ed1fbb6b1b10246bad1b5937d0d90559d5494ad9160",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.876, DE 01 DE JUNHO DE 2022.\nPROMULGADA Denomina logradouro nesta cidade e dá outras providências - PRAÇA OS IGUAIS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de PRAÇA OS IGUAIS, antiga Praça Alberto Guilherme de Azevedo Lira, ao qual fica delimitado georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto V1comLatitude(Y) UTM 9082489,54 m e Longitude (X) UTM 171951,74 m (Meridiano Central: -33- UTM:25) e o ponto V2 de Latitude (Y) UTM 9082464,12 m e Longitude (X) UTM171956,35m(Meridiano Central: -33 - UTM: 25), entre o ponto V2 de Latitude (Y) UTM9082464,12meLongitude (X) UTM 171956,35 m (Meridiano Central: -33 - UTM: 25) e o ponto V3deLatitude(Y) UTM 9082461,81 m e Longitude (X) UTM 171944,23 m (Meridiano Central: -33-UTM:25), entre o ponto V3 de Latitude (Y) UTM 9082461,81 m e Longitude (X) UTM171944,23m(Meridiano Central: -33 - UTM: 25) e o ponto V4 de Latitude (Y) UTM9082483,92meLongitude (X) UTM 171939,66 m (Meridiano Central: -33 - UTM: 25), e por fimentreopontoV4 de Latitude (Y) UTM 9082483,92 m e Longitude (X) UTM 171939,66 m(Meridiano Central:-33 - UTM: 25) e o ponto V1 com Latitude (Y) UTM 9082489,54 me Longitude(X)UTM171951,74 m (Meridiano Central:-33 - UTM: 25), localizado no Bairro SÃO FRANCISCO, nesta cidade de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo do Município de Caruaru determinará ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 01 de junho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.876, de 1 de junho de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06862",
+   "short": "Lei 6862/2022",
+   "title": "Lei nº 6.862, de 10 de maio de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8915",
+   "first_law": "lei-2022-06862",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8915/lei_6862-2022_pl_9093-2021.pdf",
+     "sha256": "4b6a8a0289e2f0785e0f7f00dee04ccea4c2b3bb0058270a77e3d7260ac4a358",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.862, DE 10 DE MAIO DE 2022.\nPROMULGADA Institui no Município de Caruaru a Semana de conscientização do descarte correto do lixo e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica instituída no município de Caruaru a semana de conscientização do descarte correto do lixo, que ocorrerá todos os anos na semana do dia 16 de maio, quando se comemora o Dia do Gari.\nParágrafo Único. Definem-se como materiais perfurocortantes, segundo a Resolução nº 5/93 do CONAMA (Conselho Nacional do Meio Ambiente), as seringas, agulhas, escalpes, ampolas, vidros de um modo geral, ou qualquer material pontiagudo ou que contenha fios de corte capazes de causar perfurações ou cortes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - A semana de conscientização do descarte correto do lixo tem como objetivo promover campanhas de esclarecimento para conscientizar a população sobre o descarte adequado dos materiais perfurocortantes e outros correlatos de forma regular, buscando-se evitar acidentes com os coletores de resíduos (gari).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.862, de 10 de maio de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06861",
+   "short": "Lei 6861/2022",
+   "title": "Lei nº 6.861, de 10 de maio de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8914",
+   "first_law": "lei-2022-06861",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8914/lei_6861-2022_pl_9090-2021.pdf",
+     "sha256": "0d66b61fed835a648699e4465de73286af80125614ebe3665b1237eaa8033a37",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.861, DE 10 DE MAIO DE 2022.\nPROMULGADA Institui no calendário de eventos oficiais do município de Caruaru-PE a Semana Municipal de Educação Física e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída e incluída no Caledário Oficial de Eventos do Município de Caruaru- PE a \"Semana Municipal de Educação Física\", que será realizada anualmente, na semana do dia 1º de setembro, de modo a coincidir com o Dia do Profissional de Educação Física, previsto na Lei Federal nº 11.342, de 18 de agosto de 2006.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Constituem objetivos da Semana Municipal de Educação Física:\nI- expor, trocar e difundir conhecimentos teóricos e práticos sobre as mais variadas questões de educação física, por meio do planejamento, programação e realização de campanhas educativas, cursos, exposições, pesquisas, publicações, reuniões e seminários;\nII- conscientizar sobre a importância da prática de atividades físicas regularmente de forma sistematizada e orientada;\nIII- contribuir para valorização do profissional de educação física.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Na Semana Municipal de Educação Física serão promovidas atividades esportivas junto aos estabelecimentos de ensino, incentivando os alunos a praticarem esportes e a desenvolverem relação interpessoal de respeito mútuo, mostrando-lhes a importância do esporte, visando à promoção de saúde, integração social e capacitando a criança e o adolescente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Semana Municipal de Educação Física será organizada pelos órgãos, entidades e profissionais atuantes na prática desportiva, podendo realizar parcerias com associações civis, sindicatos, conselhos, entre outros.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Essa Lei entrará em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.861, de 10 de maio de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06860",
+   "short": "Lei 6860/2022",
+   "title": "Lei nº 6.860, de 10 de maio de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8913",
+   "first_law": "lei-2022-06860",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8913/lei_6860-2022_pl_9075-2021.pdf",
+     "sha256": "0b6b302548170323f3b7d34b40c333f9ff38be80d75b1828715040ae2f7d3f67",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.860, DE 10 DE MAIO DE 2022.\nPROMULGADA Institui a Semana de Prevenção e Combate ao AVC (Acidente Vascular Cerebral) no âmbito do Município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída a \"Semana de Prevenção e Combate ao AVC\", que deverá coincidir com o dia 29 de outubro, data comemorativa ao dia mundial de combate ao AVC, com o objetivo de conscientizar, informar e esclarecer à população sobre a importância da saúde cerebrovascular.\nParágrafo Único. A Semana Municipal de Prevenção ao AVC será incluída no Calendário Oficial de eventos do Município de Caruaru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A Semana instituída no caput do artigo terá programação específica de atividades voltadas ao tema, as quais poderão incluir distribuição de folders informativos, aplicação de questionário para obtenção de uma amostra da saúde da população, medição de fatores de risco relacionados a problemas vasculares, palestra com médico especialista em neurologia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para finalizar a semana, será realizada caminhada e corrida pelas ruas centrais da cidade como forma de incentivar a pratica de exercícios físicos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.860, de 10 de maio de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06859",
+   "short": "Lei 6859/2022",
+   "title": "Lei nº 6.859, de 10 de maio de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8912",
+   "first_law": "lei-2022-06859",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8912/lei_6859-2022_pl_9063-2021.pdf",
+     "sha256": "4d9b4e39b0e0a6f79a36d2e309e269469c2926a3360acce655351e9ced2a3c44",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.859, DE 10 DE MAIO DE 2022.\nPROMULGADA Inclui o Dia em Memória às Vítimas da Covid-19 no Calendário Oficial do Município de Caruaru e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no calendário do município de Caruaru, o seguinte evento: o Dia em memória às vítimas da Covid-19, a ser realizado anualmente no dia 10 de abril.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo Municipal fará constar no calendário oficial de datas e eventos do Município o \"Dia em memória às vítimas da Covid-19, a ser realizado anualmente no dia 10 de abril.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.859, de 10 de maio de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06858",
+   "short": "Lei 6858/2022",
+   "title": "Lei nº 6.858, de 10 de maio de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8911",
+   "first_law": "lei-2022-06858",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8911/lei_6858-2022_pl_8778-2021.pdf",
+     "sha256": "784552f723963572e6a993acdea30da1a97fad8fbe86518a1a383e865b974250",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.858, DE 10 DE MAIO DE 2022.\nPROMULGADA Fica assegurada a livre circulação de voluntários em ação individual ou vinculada a alguma instituição para prestação de auxílio à população e aos animais.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica assegurada a livre circulação de voluntários em ação individual ou vinculada a alguma instituição para prestação de auxílio à população e aos animais em situação de rua no âmbito do Município de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Integram o elenco de assistência para usufruir o direito de que trata esta Lei, as seguintes iniciativas:\nI - assistência médica, terapêutica e médico veterinária;\nII - promoção da saúde e cuidados de higiene;\nIII - fornecimento de alimentos, assegurado a limpeza do local, pelo protetor, após o guarnecimento;\nIV - acolhimento e abrigamento;\nV - fornecimento de roupas e agasalhos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.858, de 10 de maio de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-06857",
+   "short": "Lei 6857/2022",
+   "title": "Lei nº 6.857, de 10 de maio de 2022",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8910",
+   "first_law": "lei-2022-06857",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-10",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2022/8910/lei_6857-2022_pl_8763-2021.pdf",
+     "sha256": "5688fe602d41202234c1a098c2dfbb225a51012501c8c56ce03a5837474980da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.857, DE 10 DE MAIO DE 2022.\nPROMULGADA Institui a \"Semana Roxa\", destinada ao conhecimento e conscientização sobre a síndrome de \"Fibromialgia\", no Município de Caruaru e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica oficialmente instituída no município de Caruaru a \"Semana Roxa\", destinada ao conhecimento e conscientização da síndrome nomeada de \"FIBROMIALGIA\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A \"Semana Roxa\" passa a compor o Calendário Oficial de Datas e Eventos do município de Caruaru, fazendo-se presente na terceira semana do mês de maio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Durante a \"Semana Roxa\" poderá a sociedade civil organizada, entidades públicas e privadas e grupos organizados, através de ações, promover ações com os seguintes objetivos:\nI - Desenvolver debates sobre o tema.\nII - Alertar sobre a referida síndrome e estimular a busca pelo tratamento precoce.\nIII - Realizar palestras no âmbito das escolas municipais a fim de conscientizar a população.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, terça-feira, 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.857, de 10 de maio de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
