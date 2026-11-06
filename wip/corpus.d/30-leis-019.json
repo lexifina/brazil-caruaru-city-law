@@ -1,0 +1,1345 @@
+{
+ "country": {
+  "code": "BR-PE-CARUARU",
+  "name": "Caruaru",
+  "slug": "brazil-caruaru-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Caruaru (SAPL)",
+   "email": "sapl@caruaru.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Caruaru, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Caruaru, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.caruaru.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "26 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2021-06739": {
+   "label": "Lei nº 6.739, de 18 de agosto de 2021",
+   "title": "Denomina Centro de Educação Infantil no Município de Caruaru e dá outras providências - ARTESÃO SEVERINO VITALINO.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8696",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06738": {
+   "label": "Lei nº 6.738, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA ALAMANDA.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8695",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06737": {
+   "label": "Lei nº 6.737, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - RUA EUDOCIA BEZERRA DE LIMA.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8694",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06736": {
+   "label": "Lei nº 6.736, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - AMBIENTALISTA ALFREDO SIRKIS.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8693",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06735": {
+   "label": "Lei nº 6.735, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA IOZANI DE OLIVEIRA SANTOS.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8692",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06734": {
+   "label": "Lei nº 6.734, de 18 de agosto de 2021",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA GONÇALO DE CARVALHO.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8691",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06733": {
+   "label": "Lei nº 6.733, de 18 de agosto de 2021",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA AMARA MARIA GOMES.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8690",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06732": {
+   "label": "Lei nº 6.732, de 18 de agosto de 2021",
+   "title": "Denomina artéria nesta cidade e dá outras providências. - RUA JOSÉ CARNEIRO FILHO.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8689",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06731": {
+   "label": "Lei nº 6.731, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - RUA FERNANDO ANTÔNIO SOUTO DE OLIVEIRA (FERNANDO DA CASA DO CAMPONÊS)",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06730": {
+   "label": "Lei nº 6.730, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências. - AVENIDA DO CAJÁ.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06729": {
+   "label": "Lei nº 6.729, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA DO PINHEIRO.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8686",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06728": {
+   "label": "Lei nº 6.728, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA DO EUCALIPTO.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8681",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06727": {
+   "label": "Lei nº 6.727, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA DO CARVALHO.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8680",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06726": {
+   "label": "Lei nº 6.726, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA DA MANGUEIRA.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8679",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06725": {
+   "label": "Lei nº 6.725, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA DO CAJUEIRO.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8678",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06724": {
+   "label": "Lei nº 6.724, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA LARANJEIRA.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8677",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06723": {
+   "label": "Lei nº 6.723, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências- RUA FIGUEIRA.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8676",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06722": {
+   "label": "Lei nº 6.722, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA JABUTICABEIRA.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8675",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06721": {
+   "label": "Lei nº 6.721, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA DO CACTO.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8674",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06720": {
+   "label": "Lei nº 6.720, de 18 de agosto de 2021",
+   "title": "Denomina artéria neste Município e dá outras providências- AVENIDA JOÃO CARLOS DE LIRA LINS.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8673",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06719": {
+   "label": "Lei nº 6.719, de 18 de agosto de 2021",
+   "title": "Denomina praça pública neste Município e dá outras providências- PRAÇA DOS POETAS.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8672",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06718": {
+   "label": "Lei nº 6.718, de 18 de agosto de 2021",
+   "title": "Denomina artéria no Município de Caruaru e dá outras providências - RUA DOM JOSÉ LAMARTINE SOARES.",
+   "kind": "law",
+   "enacted": "2021-08-18",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8671",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06717": {
+   "label": "Lei nº 6.717, de 4 de agosto de 2021",
+   "title": "Institui a Semana da Cultura Evangélica no Município de Caruaru.",
+   "kind": "law",
+   "enacted": "2021-08-04",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8664",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06716": {
+   "label": "Lei nº 6.716, de 4 de agosto de 2021",
+   "title": "PROÍBE, NO MUNICÍPIO DE CARUARU, AS CIRURGIAS ESPECIFICADAS QUE CAUSEM DOR E SOFRIMENTO AOS ANIMAIS, EM CÃES E GATOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2021-08-04",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8663",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06715": {
+   "label": "Lei nº 6.715, de 4 de agosto de 2021",
+   "title": "Instituir no âmbito do município de Caruaru a \"Semana de Conscientização da Síndrome de Down\" e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-08-04",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8662",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-06714": {
+   "label": "Lei nº 6.714, de 4 de agosto de 2021",
+   "title": "Institui no município de Caruaru O ''Dia Municipal do Gari ou Coletor de Lixo''.",
+   "kind": "law",
+   "enacted": "2021-08-04",
+   "published": null,
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8661",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2021-06739",
+   "short": "Lei 6739/2021",
+   "title": "Lei nº 6.739, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8696",
+   "first_law": "lei-2021-06739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8696/lei_6739_projeto_8608_1.pdf",
+     "sha256": "2ad946f7a2c8ed3d6eb5ab96251032b43e6321c4d9c6fc97c74eda990d742903",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.739, DE 18 DE AGOSTO DE 2021.\nDenomina Centro de Educação Infantil no Município de Caruaru e dá outras providências - ARTESÃO SEVERINO VITALINO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de CMEI ARTESÃO SEVERINO VITALINO, localizada ao lado do IFPE Campus Carurau, a qual fica delimitada georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), entre o ponto V1 com Latitude (Y) UTM 9082470.9282711 m e Longitude (X) UTM 828316.07265161 m (Meridiano Central: -39 - UTM: 24) e o ponto V2 de Latitude (Y) UTM 9082472.7945958 m e Longitude (X) UTM 828362.40013617 m (Meridiano Central: -39 - UTM: 24), entre o ponto V2 com Latitude (Y) UTM 9082472.7945958 m e Longitude (X) UTM 828362.40013617 m (Meridiano Central: -39 - UTM: 24) e o ponto V3 de Latitude (Y) UTM 9082528.1516757 m e Longitude (X) UTM 828361.7129805 m (Meridiano Central: -39 - UTM: 24), entre o ponto V3 de Latitude (Y) UTM 9082528.1516757 m e Longitude (X) UTM 828361.7129805 m (Meridiano Central: -39 - UTM: 24) e o ponto V4 de Latitude (Y) UTM 9082528.491005 m e Longitude (X) UTM 828316.50469601 m (Meridiano Central: -39 - UTM: 24), e finalizando entre o ponto V4 de Latitude (Y) UTM 9082528.491005 m e Longitude (X) UTM 828316.50469601 m (Meridiano Central: -39 - UTM: 24) e o ponto V1 com Latitude (Y) UTM 9082470.9282711 m e Longitude (X) UTM 828316.07265161 m (Meridiano Central: -39 - UTM: 24), localizada no bairro ALTO DO MOURA, nesta cidade de Caruaru - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica revogada a Lei Municipal nº 6.026, de 13 de abril de 2018.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Fica autorizado o Poder Executivo do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.739, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06738",
+   "short": "Lei 6738/2021",
+   "title": "Lei nº 6.738, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8695",
+   "first_law": "lei-2021-06738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8695/lei_6738_projeto_8716.pdf",
+     "sha256": "82b59d91b45477729c79f37ff8340d1dd43cfbead58d249ed76788367c08c407",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.738, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências. - RUA ALAMANDA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA ALAMANDA, antiga Rua Projetada - 23, a qual tem início entre o lote único - 16 da quadra 16 e a Área verde - 02 (Planta 515), e término entre o lote único - 18 da quadra 18 e o lote único - 20 da quadra 20 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.738, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06737",
+   "short": "Lei 6737/2021",
+   "title": "Lei nº 6.737, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8694",
+   "first_law": "lei-2021-06737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8694/lei_6737_projeto_8765.pdf",
+     "sha256": "40371f6f823ff1f82628b4bd763312bbd7f46044ec6a27b0c32a21d154b9e3f0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.737, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências. - RUA EUDOCIA BEZERRA DE LIMA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA EUDOCIA BEZERRA DE LIMA, antiga Rua Projetada R-08, a qual tem início entre o lote 02 da quadra C e o lote 18 da quadra H (Planta 182) e termina entre o lote 05 da quadra E e a Praça 1 (Planta 182), constante no loteamento ALPES DE BELO HORIZONTE (Planta 182), localizada no Bairro SANTA ROSA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.737, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06736",
+   "short": "Lei 6736/2021",
+   "title": "Lei nº 6.736, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8693",
+   "first_law": "lei-2021-06736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8693/lei_6736_projeto_8676_1.pdf",
+     "sha256": "a55ca00dc0c97531b50f52eee6ce0c19de68591c460be9e8b671c5dfb4725032",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.736, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - AMBIENTALISTA ALFREDO SIRKIS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA AMBIENTALISTA ALFREDO SIRKIS, antiga Rua Projetada, a qual tem início entre o lote 2 da quadra H1 (Planta 24) e lote 1 da quadra X (Planta 24) e termina entre o lote 21 da quadra X (Planta 24) e o lote 01 da quadra E (Planta 207), constante nos loteamentos ALTAIR NUNES PORTO - 4ª ETAPA (Planta 24) e PARQUE RESIDENCIAL JARDIM DAS BROMÉLIAS (Planta 207), localizada no Bairro MAURÍCIO DE NASSAU, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.736, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06735",
+   "short": "Lei 6735/2021",
+   "title": "Lei nº 6.735, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8692",
+   "first_law": "lei-2021-06735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8692/lei_6735_projeto_8826.pdf",
+     "sha256": "e5f328bdc955863ccef945a5827fc00685f6f60b0d78e8d51f6b7a762c29bd21",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.735, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências.\n- RUA IOZANI DE OLIVEIRA SANTOS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA IOZANI DE OLIVEIRA SANTOS, antiga Rua Projetada R-8, a qual tem início entre o lote 15 da quadra L e o lote 01 da quadra N (Planta 164) e termina entre o lote 43 da quadra M e a lote 23 da quadra O (Planta 164), constante no loteamento JARDIM OCIDENTAL (Planta 164), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.735, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06734",
+   "short": "Lei 6734/2021",
+   "title": "Lei nº 6.734, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8691",
+   "first_law": "lei-2021-06734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8691/lei_6734_projeto_8952.pdf",
+     "sha256": "49e5b8e85b725d08b284ba9aff83dffc306f2358fb35737e2ac24de623fa963a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.734, DE 18 DE AGOSTO DE 2021.\nDenomina artéria nesta cidade e dá outras providências - RUA GONÇALO DE CARVALHO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA GONÇALO DE CARVALHO, antiga Rua Projetada 06, a qual tem início entre o lote 22 da quadra 08 e o lote 01 da quadra 10 (Planta 357) e termina entre o lote 12 da quadra 08 e o lote 11 da quadra 10 (Planta 357), constante no loteamento RESIDENCIAL SERRAS DO VALE (Planta 357), localizada no Bairro SERRAS DO VALE, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.734, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06733",
+   "short": "Lei 6733/2021",
+   "title": "Lei nº 6.733, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8690",
+   "first_law": "lei-2021-06733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8690/lei_6733_projeto_8595.pdf",
+     "sha256": "1bf077f1ac80dfd9fd0c6b495485f25a40b1beac5552df6642d3ad4a9f023193",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.733, DE 18 DE AGOSTO DE 2021.\nDenomina artéria nesta cidade e dá outras providências. - RUA AMARA MARIA GOMES.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA AMARA MARIA GOMES, antiga Rua Projetada 01, a qual tem início entre o lote 30 da quadra 01 e o lote 01 da quadra 03 (Planta 357) e termina entre o lote 22 da quadra 02 e o lote 21 da quadra 04 (Planta 357), constante no loteamento RESIDENCIAL SERRAS DO VALE (Planta 357), localizada no Bairro SERRAS DO VALE, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizada a Prefeita do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.733, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06732",
+   "short": "Lei 6732/2021",
+   "title": "Lei nº 6.732, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8689",
+   "first_law": "lei-2021-06732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8689/lei_6732_projeto_8598.pdf",
+     "sha256": "a03f5e6413ac2e913f4aa5860f1e6618464dc2a39e3ba19f75e1f6fc4cd43966",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.732, DE 18 DE AGOSTO DE 2021.\nDenomina artéria nesta cidade e dá outras providências. - RUA JOSÉ CARNEIRO FILHO O PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA JOSÉ CARNEIRO FILHO, antiga Rua Projetada 02, a qual tem início entre o lote 36 da quadra 03 e o lote 01 da quadra 05 (Planta 357) e termina entre o lote 22 da quadra 04 e o lote 11 da quadra 06 (Planta 357), constante no loteamento RESIDENCIAL SERRAS DO VALE (Planta 357), localizada no Bairro SERRAS DO VALE, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Fica autorizada a Prefeita do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.732, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06731",
+   "short": "Lei 6731/2021",
+   "title": "Lei nº 6.731, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8688",
+   "first_law": "lei-2021-06731",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8688/lei_6731_projeto_8680.pdf",
+     "sha256": "c6e89b8ce81998d8baf140b03e1278582b62005258e0e77b42388996644cd838",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.731, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências. - RUA FERNANDO ANTÔNIO SOUTO DE OLIVEIRA (FERNANDO DA CASA DO CAMPONÊS).\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA ANTÔNIO FERNANDO SOUTO DE OLIVEIRA (FERNANDO DA CASA DO CAMPONÊS), antiga Via Local 04, a qual tem início entre o lote 15 da quadra D e o lote 09 da quadra E (Planta 207) e termina entre o lote 01 da quadra D e o lote 01 da quadra E (Planta 207), constante no loteamento PARQUE RESIDENCIAL JARDIM DAS BROMÉLIAS (Planta 207), localizada no Bairro MAURÍCIO DE NASSAU, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.731, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06730",
+   "short": "Lei 6730/2021",
+   "title": "Lei nº 6.730, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8687",
+   "first_law": "lei-2021-06730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8687/lei_6730_projeto_8715.pdf",
+     "sha256": "655a7d6e2ab2dbb035de6b3f83bbc4e7b28fb038c0f5cc5bba62017502878acf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.730, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências. - AVENIDA DO CAJÁ.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de AVENIDA DO CAJÁ, antiga Avenida Projetada 02, a qual tem início entre o lote único - 15 da quadra 15 e a Área verde - 03 (Planta 515), e término entre a Área verde - 08 e o lote único - 18 da quadra 18 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.730, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06729",
+   "short": "Lei 6729/2021",
+   "title": "Lei nº 6.729, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8686",
+   "first_law": "lei-2021-06729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8686/lei_6729_projeto_8688.pdf",
+     "sha256": "c0f5bad0b876758d4292e124531d6ffe7465515e5f4835500342d36b4e47390f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.729, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - RUA DO PINHEIRO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DO PINHEIRO, antiga Rua Projetada - 04, a qual fica localizada entre o lote único - 03 da quadra 03 e o lote único - 04 da quadra 04 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de CaruaruPE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru, a determinar ao órgão competente da municipalidade, que proceda à confecção e posterior afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.729, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06728",
+   "short": "Lei 6728/2021",
+   "title": "Lei nº 6.728, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8681",
+   "first_law": "lei-2021-06728",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8681/lei_6728-projeto_8689.pdf",
+     "sha256": "20babeb9150f5f0acb75d30dc0ab506c60f0d847c5c7b2a3d2269a6a9d5a2680",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.728, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - RUA DO EUCALIPTO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DO EUCALIPTO, antiga Rua Projetada - 05, a qual fica localizada entre o lote único - 04 da quadra 04 e o lote único - 05 da quadra 05 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda à sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.728, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06727",
+   "short": "Lei 6727/2021",
+   "title": "Lei nº 6.727, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8680",
+   "first_law": "lei-2021-06727",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8680/lei_6727-projeto_8691.pdf",
+     "sha256": "2a21f591c6def5ca24201906e6b7f4cb32ccd4efe8e4c69840d9124f6e3657b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.727, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - RUA DO CARVALHO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DO CARVALHO, antiga Rua Projetada - 07, a qual fica localizada entre o lote único - 06 da quadra 06 e o lote único - 07 da quadra 07 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda à sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.727, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06726",
+   "short": "Lei 6726/2021",
+   "title": "Lei nº 6.726, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8679",
+   "first_law": "lei-2021-06726",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8679/lei_6726-projeto_8692.pdf",
+     "sha256": "18631eca819feffaf56ba7c973874c1d93753aaab7abdacb35adf9cbc7d1b80f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.726, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - RUA DA MANGUEIRA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DA MANGUEIRA, antiga Rua Projetada - 08, a qual fica localizada entre o lote único - 07 da quadra 07 e o lote único - 08 da quadra 08 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda à sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.726, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06725",
+   "short": "Lei 6725/2021",
+   "title": "Lei nº 6.725, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8678",
+   "first_law": "lei-2021-06725",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8678/lei_6725-projeto_8693.pdf",
+     "sha256": "f78f7e4adfe31ce8f79d07e3881f3a8bb396ec96e94effb4ab9e7ce996e25dc5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.725, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - RUA DO CAJUEIRO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DO CAJUEIRO, antiga Rua Projetada - 09, a qual fica localizada entre o lote único - 08 da quadra 08 e o lote único - 09 da quadra 09 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda à sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.725, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06724",
+   "short": "Lei 6724/2021",
+   "title": "Lei nº 6.724, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8677",
+   "first_law": "lei-2021-06724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8677/lei_6724-projeto_8694.pdf",
+     "sha256": "dc072f10648b63177781e2f33a6ba0afdb95d164da21d1da827e7cea6e9012b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.724, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - RUA LARANJEIRA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA LARANJEIRA, antiga Rua Projetada - 10, a qual fica localizada entre o lote único - 09 da quadra 09 e o lote único - 10 da quadra 10 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda à sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.724, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06723",
+   "short": "Lei 6723/2021",
+   "title": "Lei nº 6.723, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8676",
+   "first_law": "lei-2021-06723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8676/lei_6723-projeto_8702.pdf",
+     "sha256": "a9f7a4a1ef52b246e7e6f03712cf799536bcc9abfacb9b34462ab4ffd0700371",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.723, DE 18 DE AGOSTO DE 2021.\nDenomina de Rua Figueira, artéria localizada no Bairro Luiz Gonzaga.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA FIGUEIRA a Rua Projetada 14, localizada no Bairro Luiz Gonzaga, empreendimento Neusa Garcia, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente que proceda à sinalização da nomenclatura prevista no artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.723, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06722",
+   "short": "Lei 6722/2021",
+   "title": "Lei nº 6.722, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8675",
+   "first_law": "lei-2021-06722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8675/lei_6722-projeto_8703.pdf",
+     "sha256": "1a7dca69c460eef273ea31c5e6c1926d1e4e2b83530d791b1cf78f19aaaa53fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.722, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - RUA JABUTICABEIRA.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA JABUTICABEIRA, antiga Rua Projetada - 15, a qual fica localizada entre o lote único - 13 da quadra 13 e o lote único - 14 da quadra 14 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e, posteriormente, à afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.722, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06721",
+   "short": "Lei 6721/2021",
+   "title": "Lei nº 6.721, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8674",
+   "first_law": "lei-2021-06721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8674/lei_6721-projeto_8704.pdf",
+     "sha256": "28a1d30eb72baddf82aeeb8e9b5bd03d69e3badd4c553f2194e8cb8d9bf0a5d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.721, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no Município de Caruaru e dá outras providências - RUA DO CACTO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DO CACTO, antiga Rua Projetada - 16, a qual fica localizada entre o lote único - 14 da quadra 14 e o lote único - 15 da quadra 15 (Planta 515), constante no loteamento RESIDENCIAL NEUSA GARCIA (Planta 515), localizada no Bairro LUIZ GONZAGA, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e, posteriormente, à afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.721, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06720",
+   "short": "Lei 6720/2021",
+   "title": "Lei nº 6.720, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8673",
+   "first_law": "lei-2021-06720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8673/lei_6720-projeto_8677.pdf",
+     "sha256": "282725c5f60d3d13fd9dd0a8c4e461e43b6665721ff9603d235f6d6031bf07c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.720, DE 18 DE AGOSTO DE 2021.\nDenomina artéria no município de Caruaru e dá outras providências - AVENIDA JOÃO CARLOS DE LIRA LINS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de AVENIDA JOÃO CARLOS DE LIRA LINS, antiga Estrada para Agrestina, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), no ponto de Latitude (Y) UTM 9080634.4958325 m e Longitude (X) UTM 173326.33570648 m (Meridiano Central: -33 - UTM: 25), e término no ponto de Latitude (Y) UTM 9078175.4283821 m e Longitude (X) UTM 171365.6185461 m (Meridiano Central: -33 - UTM: 25), localizada nos Bairros CIDADE ALTA e VERDE, nesta cidade de Caruaru-PE.Agrestina, a qual tem início georreferenciado no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), no ponto de Latitude (Y) UTM 9080634.4958325 m e Longitude (X) UTM 173326.33570648 m (Meridiano Central: -33 - UTM: 25), e término no ponto de Latitude (Y) UTM 9078175.4283821 m e Longitude (X) UTM 171365.6185461 m (Meridiano Central: -33 - UTM: 25), localizada nos Bairros CIDADE ALTA e VERDE, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e, posteriormente, à afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.720, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06719",
+   "short": "Lei 6719/2021",
+   "title": "Lei nº 6.719, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8672",
+   "first_law": "lei-2021-06719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8672/lei_6719-projeto_8674.pdf",
+     "sha256": "771d9474c8da7be15ab8984514f905da8d9c0636cf0f6f7ba25f39f5f655cb87",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.719, DE 18 DE AGOSTO DE 2021.\nDenomina praça pública no Município de Caruaru e dá outras providências - PRAÇA DOS POETAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de PRAÇA DOS POETAS, localizada em área destinada à Praça (Planta 17), a qual fica delimitada georreferenciada no Sistema Geodésico Brasileiro (Sistema de Projeção UTM e DATUM SIRGAS 2000), na AV. GUADALAJARA entre o ponto V1 com Latitude (Y) UTM 9085638,60 m e Longitude (X) UTM 172335,09m (Meridiano Central: -33 - UTM: 25) e o ponto V2 de Latitude (Y) UTM 9085634,57 m e Longitude (X) UTM 172389,16 m (Meridiano Central: -33 - UTM: 25), na RUA SALDANHA MARINHO entre o ponto V2 de Latitude (Y) UTM 9085634,57 m e Longitude (X) UTM 172389,16 m (Meridiano Central: -33 - UTM: 25) e o ponto V3 de Latitude (Y) UTM 9085785,22 m e Longitude (X) UTM 172401,27 m (Meridiano Central: -33 - UTM: 25), na AV.VIGILANTES RODOVIÁRIOS entre o ponto V3 de Latitude (Y) UTM 9085785,22 m e Longitude (X) UTM 172401,27 m (Meridiano Central: - 33 - UTM: 25) e o ponto V4 de Latitude (Y) UTM 9085790,37 m e Longitude (X) UTM 172349,40 m (Meridiano Central: -33 - UTM: 25), e na RUA LEOCÁDIA MARIA entre o ponto V4 de Latitude (Y) UTM 9085790,37 m e Longitude (X) UTM 172349,40 m (Meridiano Central: -33 - UTM: 25) e o ponto V1 com Latitude (Y) UTM 9085638,60 m e Longitude (X) UTM 172335,09 m (Meridiano Central: -33 - UTM: 25), constante no loteamento NOVA CARUARU (Planta 17), localizada no Bairro MAURÍCIO DE NASSAU, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e, posteriormente, à afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.719, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06718",
+   "short": "Lei 6718/2021",
+   "title": "Lei nº 6.718, de 18 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8671",
+   "first_law": "lei-2021-06718",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-18",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8671/lei_6718-projeto_8663.pdf",
+     "sha256": "3f3ddc3f616c033a29c694f5145d0beb0017709e3bd9c0d946c0dac161d2c018",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.718, DE 18 DE AGOSTO DE 2021.\nDenomina de \"Dom José Lamartine Soares\" a via adjacente ao Norte da área verde paralela à Avenida Dom Elder Câmara, no Bairro Maurício de Nassau, nesta Urbe.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de RUA DOM JOSÉ LAMARTINE SOARES, antiga Rua Projetada, na qual fica localizada entre a Área destinada a Escola e a Área Verde (Planta 24), constante no loteamento ALTAIR NUNES PORTO - 4ª ETAPA (Planta 24), localizada no Bairro MAURÍCIO DE NASSAU, nesta cidade de Caruaru-PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado o Poder Executivo do Município de Caruaru a determinar ao órgão competente da municipalidade que proceda à confecção e, posteriormente, à afixação de placa alusiva à denominação prevista no artigo 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 18 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.718, de 18 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06717",
+   "short": "Lei 6717/2021",
+   "title": "Lei nº 6.717, de 4 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8664",
+   "first_law": "lei-2021-06717",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-04",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8664/lei_6717-projeto_8724.pdf",
+     "sha256": "a3f97207a7b5784ba73102518f3e77d65c87fd2e0c61a12fd96690f886e6f6ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.717, DE 4 DE AGOSTO DE 2021.\nInstitui a Semana da Cultura Evangélica no Município de Caruaru.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no âmbito do município de Caruaru a Semana da Cultura Evangélica a ser comemorada anualmente entre o primeiro e o terceiro domingo do mês de dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na semana da Cultura Evangélica serão realizadas atividades de integração entre as instituições religiosas interessadas, bem como destas com a comunidade em geral, com a finalidade de potencializar e homenagear o culto evangélico local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A semana da Cultura Evangélica deverá constar no calendário oficial do município e será administrada pelo Conselho Municipal Dos Pastores Evangélicos de Caruaru.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Durante a Semana da Cultura Evangélica serão promovidos eventos pela comunidade evangélica, tais como: ações sociais, peças teatrais, exposições, simpósios, palestras, seminários, cruzadas evangelísticas e outros acontecimentos semelhantes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 4 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.717, de 4 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06716",
+   "short": "Lei 6716/2021",
+   "title": "Lei nº 6.716, de 4 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8663",
+   "first_law": "lei-2021-06716",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-04",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8663/lei_6716-projeto_8722.pdf",
+     "sha256": "a0029ff7dc4a5eb4557532aab44b65c9c29a577ee3401d55d14ddc25a08a3fe3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.716, DE 4 DE AGOSTO DE 2021.\nPROÍBE, NO MUNICÍPIO DE CARUARU, AS CIRURGIAS ESPECIFICADAS QUE CAUSEM DOR E SOFRIMENTO AOS ANIMAIS, EM CÃES E GATOS, E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º- Ficam proibidas, no Município de Caruaru, cirurgias de cordoblastia, cordotomia ou cordectomia, caudectomia, ergotectomia, conchectomia, onicoplastia ou onicotomia.\n§1º - Entende-se por:\nI - Cordoblastia, cordotomia ou cordectomia - Eliminação do latido de cães ou miado de gatos.\nII - Caudectomia - Remoção de pedaço da cauda dos cães e gatos que se encontram \"FORA DOPADRÃO.\"\nIII - Ergotectomia - Retirada das unhas dos gatos\nIV - Conchectomia - Remoção de parte das orelhas dos cães\nV - Onicoplastia ou onicotomia - Chamada cirurgia no canto da unha.\n§2º - Fica proibida qualquer outra cirurgia que vise alguma das providências enumeradas no parágrafo anterior, salvo nos casos em que o procedimento cirúrgico seja vital para salvar a vida do animal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Ficam os consultórios veterinários, clínicas veterinárias e hospitais veterinários particulares obrigados a afixar, na sala de recepção, cartazes com os seguintes dizeres: \"É terminantemente proibida a prática da cirurgia de cordoblastia, cordotomia ou cordectomia, caudectomia, ergotectomia, conchectomia e onicoplastia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O descumprimento do que dispõe a presente Lei acarretará ao responsável multa no valor de R$ 1.000,00 (mil reais), sujeitando o estabelecimento e o profissional às medidas cabíveis pelo Poder Público.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 4 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.716, de 4 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06715",
+   "short": "Lei 6715/2021",
+   "title": "Lei nº 6.715, de 4 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8662",
+   "first_law": "lei-2021-06715",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-04",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8662/lei_6715_projeto_8768.pdf",
+     "sha256": "b2a7be44d3f9d25fb2fc474a78dd8978af571936dd78a5026e16c15db681761c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.715, DE 4 DE AGOSTO DE 2021.\nInstitui, no âmbito do município de Caruaru, a \"Semana de conscientização da Síndrome de Down\" e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do município de Caruaru, a Semana de Conscientização da Síndrome de Down, cuja realização deverá coincidir com o dia 21 de março- Dia Internacional da Síndrome de Down.\nParágrafo Único - As comemorações referidas no \"caput\" deste artigo compreenderão, entre outras, ações que divulguem os mecanismos para a conscientização e a inclusão das pessoas com Síndrome de Down.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Durante a semana, poderá ser feita divulgação referente à conscientização da Síndrome de Down junto aos estabelecimentos de ensino na rede pública e privada do município de Caruaru, com ações de esclarecimento e palestras sobrea Síndrome de Down, bem como o combate ao preconceito, visando à inclusão nas escolas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A \"Semana de Conscientização da Síndrome de Down\" passará a fazer parte do calendário oficial do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º São objetivos da \"Semana de Conscientização da Síndrome de Down\":\nI.\nEsclarecer à população do nosso município sobre a importância da \"Semana de Conscientização da Síndrome de Down\";\nII.\nEstimular atividades de promoção e apoio à \"Conscientização da Síndrome de Down\" em geral, inclusive nas faculdades e demais estabelecimentos de ensino do município;\nIII.\nSensibilizar a sociedade, objetivando o apoio às campanhas de \"Conscientização da Síndrome de Down\".\nIV. Informar à população por intermédio de ações de esclarecimento e coibição de preconceitos relacionados aos cidadãos com Síndrome de Down.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Caberá ao Poder Público regulamentar a aplicação da presente lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entrará em vigor na data de sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, quarta-feira, 4 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.715, de 4 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-06714",
+   "short": "Lei 6714/2021",
+   "title": "Lei nº 6.714, de 4 de agosto de 2021",
+   "url": "https://sapl.caruaru.pe.leg.br/norma/8661",
+   "first_law": "lei-2021-06714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-04",
+     "source_url": "https://sapl.caruaru.pe.leg.br/media/sapl/public/normajuridica/2021/8661/lei_6714_projeto_8785.pdf",
+     "sha256": "3e017fc7f622c92f5cb0aa9f1ba210511a17e17e6c2d92bef37368347d16ca43",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.714, DE 4 DE AGOSTO DE 2021.\nInstitui no município de Caruaru O Dia Municipal do Gari ou Coletor de Lixo.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CARUARU, Estado de Pernambuco, faz saber que a Câmara Municipal aprovou, e ele PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no Município de Caruaru, o \"Dia Municipal do Gari ou Coletor de lixo\", a ser realizado anualmente no dia dezesseis de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data da sua publicação.\nCâmara Municipal de Caruaru, Estado de Pernambuco, 4 de agosto de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.714, de 4 de agosto de 2021; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
