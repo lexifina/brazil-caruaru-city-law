@@ -1,0 +1,21 @@
+{
+ "corpus": "br/pernambuco/caruaru/acts",
+ "path": "brazil/pernambuco/caruaru/acts",
+ "acts": 607,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Caruaru (SAPL)",
+ "name": "Caruaru",
+ "code": "BR-PE-CARUARU",
+ "language": "pt",
+ "coverage": "607 acts, 607 dated versions from 2020-05-28 to 2026-10-15; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2020-05-28",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Caruaru (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
